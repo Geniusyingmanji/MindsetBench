@@ -1,0 +1,71 @@
+{
+  "description": "Separate research tracks; not a Case dataset bundle and not an accuracy denominator.",
+  "tracks": [
+    {
+      "id": "open-interpretation-depth",
+      "entry": "open/depth-open-interpretation2.json",
+      "loader": "mindsetbench.open_tasks.load_open_suite",
+      "evaluation": "translation modelling and collective agency; frozen matched cohorts total 40 stages at 16384 tokens, five complete episodes per task/condition; original 16 stages and one supplement initial have saved author diagnostics, remaining 23 supplement stages await semantic reading; sample gate met, independent semantic screening pending, no automatic accuracy or difficulty certification"
+    },
+    {
+      "id": "open-synthesis-depth",
+      "entry": "open/depth-open-synthesis2.json",
+      "loader": "mindsetbench.open_tasks.load_open_suite",
+      "evaluation": "new target families: historical explanations and criteria for responding to criticism; solver-generated methods and artifacts, same physical sources and public rubric; frozen matched cohorts total 40 stages at 16384 tokens, five complete episodes per task/condition, all author-audited; sample gate met but independent semantic screening pending, no automatic accuracy or difficulty certification"
+    },
+    {
+      "id": "open-inquiry-synthesis-depth",
+      "entry": "open/depth-open-inquiry2.json",
+      "loader": "mindsetbench.open_tasks.load_open_suite",
+      "evaluation": "new-ID development variants: usable literary contrasts and teaching-versus-script discrimination, unchanged resources across waves; frozen matched cohorts total 40 stages at 16384 tokens, five complete episodes per task/condition, all author-audited; sample gate met but independent semantic screening pending, no automatic accuracy"
+    },
+    {
+      "id": "executable-depth",
+      "entry": "manifests/current-research.json",
+      "loader": "mindsetbench.data.load_cases",
+      "evaluation": "versioned semantic verifier"
+    },
+    {
+      "id": "open-modelling-depth",
+      "entry": "open/depth-open2.yaml",
+      "loader": "mindsetbench.open_tasks.load_open_suite",
+      "evaluation": "two-wave collection followed by evidence-anchored review; no automatic accuracy"
+    },
+    {
+      "id": "open-modelling-frontier",
+      "entry": "open/depth-open-frontier2.json",
+      "loader": "mindsetbench.open_tasks.load_open_suite",
+      "evaluation": "new development cases: unit choice, observation intervention, downstream label effects; no automatic accuracy"
+    },
+    {
+      "id": "open-generative-depth",
+      "entry": "open/depth-open-generative2.json",
+      "loader": "mindsetbench.open_tasks.load_open_suite",
+      "evaluation": "new development families: generative cultural explanation and rule-following institutional counterexamples; no automatic accuracy"
+    },
+    {
+      "id": "open-commitment-depth",
+      "entry": "open/depth-open-commitment2.json",
+      "loader": "mindsetbench.open_tasks.load_open_suite",
+      "evaluation": "depth variants: irreversible audience exposure and support tied to substantive proposal versions; commitments and counterexamples reviewed together, no automatic accuracy"
+    },
+    {
+      "id": "open-conceptual-depth",
+      "entry": "open/depth-open-conceptual2.json",
+      "loader": "mindsetbench.open_tasks.load_open_suite",
+      "evaluation": "new target families: competing literary interpretations and cultural continuity concepts must generate artifacts and survive evidence-driven revisions; no automatic accuracy"
+    },
+    {
+      "id": "open-constitutive-depth",
+      "entry": "open/depth-open-constitutive2.json",
+      "loader": "mindsetbench.open_tasks.load_open_suite",
+      "evaluation": "new-ID depth variants: concepts change institutions and verification can conflict with autonomy; frozen matched cohorts total 40 stages, five complete episodes per task/condition, all author-audited; sample gate met but independent semantic screening pending, no automatic accuracy"
+    },
+    {
+      "id": "open-reflexive-depth",
+      "entry": "open/depth-open-reflexive2.json",
+      "loader": "mindsetbench.open_tasks.load_open_suite",
+      "evaluation": "new development families: concept construction and normative repair; principles must survive self-generated counterexamples, membership changes and full regression against old cases; 16 stages collected and author-audited, independent review pending, no automatic accuracy"
+    }
+  ]
+}

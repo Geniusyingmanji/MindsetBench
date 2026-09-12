@@ -30,6 +30,9 @@ class GradeResult(BaseModel):
     parse_error: str | None = None
     matched_copy_probe: bool = False
     matched_lure_answer: bool = False
+    # Semantic objectives remain separate: e.g. expected payoff and minimax regret
+    # have different units and must not be averaged across unrelated tasks.
+    artifact_metrics: dict[str, float] = Field(default_factory=dict)
 
 
 class ModelRequest(BaseModel):
@@ -72,4 +75,7 @@ class TrialRecord(BaseModel):
     response: ModelResponse
     grade: GradeResult
     has_copy_probe: bool = False
+    difficulty_family: str | None = None
+    intended_difficulty_band: str | None = None
+    calibrated_difficulty_band: str | None = None
     created_at: datetime = Field(default_factory=lambda: datetime.now(UTC))

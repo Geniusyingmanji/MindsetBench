@@ -1,0 +1,65 @@
+{
+  "date": "2026-09-09",
+  "status": "preregistered-before-matched-budget-run",
+  "experiment_id": "depth-open-conceptual-practice-gpt56-20260909-r2",
+  "suite": "data/evaluations/depth-open-conceptual-practice-20260909-input.json",
+  "suite_sha256": "332587d06ce1e4a2ba9e6bfc996dc39428a991841aaf824859d11fe06e38aba4",
+  "database": "artifacts/runs/depth-open-conceptual-practice-gpt56-20260909.sqlite",
+  "model": "gpt-5.6-sol",
+  "conditions": [
+    "target-only",
+    "with-source"
+  ],
+  "samples_per_item": 2,
+  "task_count": 1,
+  "planned_episodes": 4,
+  "planned_stage_calls": 8,
+  "max_output_tokens_per_stage": 16384,
+  "base_seed": 20260909,
+  "concurrency": 2,
+  "request_timeout_seconds": 480,
+  "max_retries": 1,
+  "matched_task": "OPEN-PRACTICE-CONTINUITY-01",
+  "decision_basis": {
+    "original_experiment_id": "depth-open-conceptual-gpt56-20260909-r1",
+    "original_suite_sha256": "a18bf3017f744539bd3555e17191a41dc2f4d2ee3928b4bb74bf641b12176151",
+    "observed_episode_id": "0ea1f4f1432e66dce204cc2a",
+    "stage": "revision",
+    "condition": "with-source",
+    "sample_index": 1,
+    "finish_reason": "length",
+    "text_characters": 0,
+    "reported_output_tokens": 8192,
+    "original_score": null,
+    "reason": "Budget truncation, not semantic failure; rematch the affected task in both conditions and both samples, initial and revision. No selective repair of failed stage."
+  },
+  "budget": {
+    "round_new_candidates": 2,
+    "round_previous_planned_stage_calls": 16,
+    "additional_planned_stage_calls": 8,
+    "round_new_planned_stage_calls": 24,
+    "round_new_call_cap": 40,
+    "prior_china_date_planned_calls": 32,
+    "china_date_total_planned_calls": 40,
+    "daily_cap": 160
+  },
+  "invariants": [
+    "Subset task equals original full task exactly, including source and private calibration; rubric unchanged.",
+    "Original 8192 experiment and all responses retained, including successful ones and the empty truncated response.",
+    "Both conditions and all samples use 16384 for both stages; no stage-only continuation or answer repair.",
+    "Same base seed and prompt template; only suite membership, experiment ID/database, and output budget change.",
+    "Wait for original process to exit and shared lock to be idle before starting."
+  ],
+  "evaluation": {
+    "accuracy": null,
+    "automatic_semantic_score": false,
+    "read_all_completed_answers": true,
+    "author_diagnostic_is_independent": false
+  },
+  "limitations": [
+    "Run triggered by truncation; not a preregistered causal budget study.",
+    "Two samples per condition; no reliable transfer inference or saturation deletion.",
+    "Provider reports length and token limit, not an observed semantic error; unknown internal generation content is not reconstructed.",
+    "Target familiarity and normative choices remain open to independent review."
+  ]
+}

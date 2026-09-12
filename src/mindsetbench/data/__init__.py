@@ -9,6 +9,7 @@ from mindsetbench.data.surface import (
 from mindsetbench.data.validate import (
     ValidationReport,
     validate_dataset,
+    validate_difficulty_design,
     validate_schema_cards,
     validate_transfer_design,
 )
@@ -25,6 +26,7 @@ __all__ = [
     "load_schema_cards",
     "surface_metrics",
     "validate_dataset",
+    "validate_difficulty_design",
     "validate_schema_cards",
     "validate_transfer_design",
 ]

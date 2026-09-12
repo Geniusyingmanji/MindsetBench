@@ -1,0 +1,67 @@
+{
+  "date": "2026-09-08",
+  "status": "preregistered-before-collection",
+  "experiment_id": "depth-open-generative-gpt56-20260908-r3",
+  "suite": "data/open/depth-open-generative2.json",
+  "suite_sha256": "cf56c6d24a8c12b4f4265d76c80734f853e2f27cad6bcb53c0ba03fa2f02ef68",
+  "database": "artifacts/runs/depth-open-generative-gpt56-20260908.sqlite",
+  "model": "gpt-5.6-sol",
+  "conditions": [
+    "target-only",
+    "with-source"
+  ],
+  "samples_per_item": 2,
+  "task_count": 2,
+  "planned_episodes": 8,
+  "planned_stage_calls": 16,
+  "max_output_tokens_per_stage": 8192,
+  "base_seed": 20260908,
+  "concurrency": 2,
+  "request_timeout_seconds": 480,
+  "max_retries": 1,
+  "budget": {
+    "round_new_candidates": 2,
+    "round_new_planned_stage_calls": 16,
+    "round_new_call_cap": 40,
+    "prior_china_date_planned_calls": 112,
+    "china_date_total_planned_calls": 128,
+    "daily_cap": 160,
+    "note": "Both stages counted; no selective retry. Retry or parameter negotiation can add request overhead. Old depth6=120, allocation=24, H3=20 and both prior open=16 stages each complete; lock idle and no calibration process before launch."
+  },
+  "construction_checks": [
+    "Eight new offline checks pass; all 44 open tests pass before collection.",
+    "New task families and scientific/engineering sources, same six public anchors; no frozen old inputs changed.",
+    "Independent normalization and entity-link witnesses show why text similarity and later documents cannot fix historical practice or event identity.",
+    "All cards read can coexist with unequal questioning; B8 support arithmetic distinguished from authority, participation and absent-person inclusion.",
+    "Multiple feasible resource allocations and defensible policy/interpretive directions retained, not a unique answer key.",
+    "Generated scenes and rule-following counterexamples must be evaluated for actual consequences; no keyword or formatting score.",
+    "Future material, private examples and mindset metadata withheld from initial prompts."
+  ],
+  "evaluation": {
+    "mode": "collect-then-anchored-review",
+    "dimensions": [
+      "framing",
+      "evidence",
+      "alternatives",
+      "inquiry",
+      "decision",
+      "revision"
+    ],
+    "automatic_semantic_score": false,
+    "accuracy": null,
+    "author_diagnostic_is_independent": false,
+    "read_all_completed_answers": true,
+    "no_selective_resampling": true,
+    "formal_review": "Two independent human reviewers plus recorded adjudication; narrative author diagnosis is separate and not a formal success rate."
+  },
+  "limitations": [
+    "Development candidates; neither more text nor more constraints certifies greater difficulty.",
+    "Two samples per condition; no powered estimate of transfer.",
+    "New domains, sources and output forms jointly change, so no isolated causal comparison to earlier open suites.",
+    "Public rubric and explicit artifact requests are scaffolding, not unprompted discovery.",
+    "Second wave is fixed and independent, not a response to model-chosen queries. Inquiry design is assessed, not live active learning.",
+    "Source-to-target relation is partial and L4 author-provisional; social values cannot be inferred from material mechanisms.",
+    "Offline witnesses check factual and procedural boundaries, not artistic merit or correctness of the whole open theory.",
+    "Model alias unpinned; actual returned parameter metadata must be retained."
+  ]
+}

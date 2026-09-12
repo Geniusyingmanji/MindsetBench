@@ -1,0 +1,12 @@
+{
+  "date": "2026-09-08",
+  "action": "exclude-from-current-research-preserve-frozen-evaluation-snapshot",
+  "case_ids": ["DEPTH-ARCHIVE-L4-01"],
+  "experiment_id": "depth-archive-gpt56-20260908-r1",
+  "model": "gpt-5.6-sol",
+  "completion_token_budget": 16384,
+  "reason": "Target-only 5/5, all finish_reason=stop. Every response achieved all seven criteria, including minimum repair, all necessary/possible claims, valid countermodels and optimal inquiry. The richer representation still has no observed cold-start headroom.",
+  "snapshot_manifest": "data/manifests/depth-archive2.json",
+  "restore": "Add the case ID back to depth-archive-active.json; do not modify the frozen two-case input used by the running evaluation.",
+  "caveat": "The source condition had no saved responses when this decision was made; no claim about source gain is made. An intervening HTTP proxy tunnel 503 is an infrastructure failure, not an incorrect model answer."
+}

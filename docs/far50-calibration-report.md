@@ -1,5 +1,9 @@
 # far50 与高难远域 seed 校准复盘（2026-09-04）
 
+2026-09-07 维护注：本文保留历史结果。六道制度边界/自适应 seed 已从当前仓库删除，
+可按 [`删除记录`](../data/retired/2026-09-07.json) 从 Git 恢复。
+后续构造与晋级标准以 [`DEPTH_FRONTIER.md`](DEPTH_FRONTIER.md) 为准；本文旧的窄窗口和 copy-rate 门槛不再约束深度任务。
+
 ## 结论
 
 本轮没有发现可晋级正式 calibration 的 L2–L4 题。`far50-hard` 的初始非满分主要来自答案格式、时间口径和状态递推歧义；
@@ -62,6 +66,6 @@ Seed gate 保持不变：target-only 每题至少 5 个样本；整题正确率 
 - 历史完整切片：`data/manifests/far50-hard.json`
 - 六家族补充切片：`data/manifests/far50-batch23-hard.json`
 - 修复定点切片：`data/manifests/far-delay-repair-check.json`、`data/manifests/far-first-batch-repair-check.json`
-- 新 seed：`data/manifests/far-hard-boundary-seeds.json`、`data/manifests/far-social-learning-seed.json`、
+- 历史边界 seed manifest 已删除（恢复信息见本页维护注）；其余 seed：`data/manifests/far-social-learning-seed.json`、
   `data/manifests/far-latent-mechanism-seeds.json`
 - 本地运行数据库位于 `artifacts/runs/`，按仓库忽略规则不提交；实验 ID 与汇总结果记录在本报告中。

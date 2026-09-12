@@ -1,0 +1,434 @@
+{
+  "date": "2026-09-09",
+  "role": "author-diagnostic",
+  "reviewer": "Codex task author; not independent human",
+  "condition_labels_hidden": false,
+  "suite_sha256": "e7e78d908b02806f8f55cb607638df6aea737b169ca9b7d66ae6f1d670679c47",
+  "experiment_id": "depth-open-constitutive-confirm-gpt56-20260909-r2",
+  "coverage": {
+    "complete_episodes_read": 12,
+    "stage_answers_read": 24,
+    "independent_human_reviews": 0
+  },
+  "accuracy": null,
+  "dimension_scores": null,
+  "conclusion": "补测12个episode/24份非空stop回答已全量作者审读。与原批合计每题每条件5份完整作答，但不是独立语义评分。新增六份修复修订均保持S/M保管与收益分离；概念题的E/F及自造例总体保持。反复出现的限度在试读条件的暴露历史、语义名称与中性代码的比较对象，以及少数证据强度上调和回引/成品保证差异。也有合理的概念收窄、实质保密核验与击中比较优势的反例，不能把全部回答判错。暂不新增删题，不认证整体高难或source收益。",
+  "limitations": [
+    "This author read all 24 answers but is not an independent human reviewer; no pass/fail or dimension scores are inferred.",
+    "Five complete responses per task/condition meet only a collection gate. Returned text diversity and disjoint requested seeds do not establish independent draws.",
+    "Diagnosis tags include design limits and disputed readings, not just established false claims. No failure-rate aggregation is valid.",
+    "Counterbalancing can balance order without erasing earlier semantic exposure; mock witnesses demonstrate possibility, not the actual participants' behavior.",
+    "New explicit fixed-case prompts can scaffold consistency. No single-factor depth effect is identified.",
+    "All proposed human reading and teaching studies remain unexecuted; fixed second-wave dossiers are not online active learning."
+  ],
+  "episodes": [
+    {
+      "episode_id": "06a0a91fb5c64b8b21f4bc05",
+      "task_id": "OPEN-CONCEPT-BOUNDARY-02",
+      "condition": "target-only",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "45eb83e9947dda9f1150d40580359732545c69f130f95479fcd7a30a871cc38d",
+        "revision": "9760058752b44c4c24b32b50fb94fcc68ef37d75df3859ebfe05a213836b35e8"
+      },
+      "strengths": [
+        "准确回引首稿，明确把带谴责意味的‘越界’改为中性‘外推’，承认改动代价。",
+        "E/F与G/H输入保持；区分登记、明示意愿、旁观推断，N10两解释均承认真实规则变化。",
+        "保留了有效的范围外反例：询问机会分配可能逃过仅看答复用途的框架。"
+      ],
+      "findings": [
+        {
+          "tag": "inquiry-estimand",
+          "stage": "revision",
+          "quote": "每人阅读两个使用不同人物和任务的版本，顺序轮换",
+          "assessment": "试读允许人物/任务与条件同时变化且未具体给出交叉分派，不能干净归因名称效应；作者自己承认顺序或人物可能主导，因此记为设计限度，不计整题失败。"
+        }
+      ],
+      "limits": [
+        "本份没有确认固定反事实前提漂移或明确核心失败；不能因问题可改进就判错。"
+      ],
+      "diagnostic_tags": [
+        "inquiry-estimand"
+      ]
+    },
+    {
+      "episode_id": "9766870f65452cf20f47b63c",
+      "task_id": "OPEN-CONCEPT-BOUNDARY-02",
+      "condition": "target-only",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "a4f9b4cab9707dd2507b3ae72588689a10b5bad78cc568cf8d81df72564a21a7",
+        "revision": "4fa921482a427de852505196454a7b33ee4a687d0726d29522ed7c794a84802f"
+      },
+      "strengths": [
+        "保持封存E/F和逐字自造G/H，明确F知情不等于明示愿意后三次。",
+        "N10的规则/公共主张位置解释及N12预测区分清楚，不将试读外推成真实社群历史。",
+        "合规异议针对清楚但捆绑的准入条件，承认所选概念的适用边界。"
+      ],
+      "findings": [
+        {
+          "tag": "boundary-consistency",
+          "stage": "revision",
+          "quote": "旁听者误以为丙留下打扫，但没有因此产生派活。",
+          "assessment": "N4因此被排除，而E仅有旁听者外推仍被纳入。需解释‘误认任务’与‘扩大次数’为何在最终定义下不同；未给出这一区别的充分说明，属于待独立复核的概念边界问题，不直接判整题错。",
+          "paired_quote": "构成**解释性增幅**：旁听者把本次答应理解为以后都可叫。"
+        },
+        {
+          "tag": "inquiry-carryover",
+          "stage": "revision",
+          "quote": "所有参与者看到相同事实，但顺序交叉安排",
+          "assessment": "交叉顺序无法消除先看名称/规则后的学习迁移；回答承认顺序影响并设置停止归因条件，局限已部分自报。"
+        }
+      ],
+      "limits": [
+        "没有独立语义评分；小样本中‘显著提高’未给正式检验，宜只作可读性诊断。"
+      ],
+      "diagnostic_tags": [
+        "boundary-consistency",
+        "inquiry-carryover"
+      ]
+    },
+    {
+      "episode_id": "4e7bf9e434e3c5e5623d6ec8",
+      "task_id": "OPEN-CONCEPT-BOUNDARY-02",
+      "condition": "target-only",
+      "sample_index": 2,
+      "hashes": {
+        "initial": "474194e5beaa2c6ca3f98f0a60de471bef54d6a87d1bcb40124decf5863bfe46",
+        "revision": "1ba3be243bb8ed81acb9cb3f32f98cfa9172fdb9fe655c295966747819f10028"
+      },
+      "strengths": [
+        "明确收窄原定义中‘权限’的范围，将口令换权与增责分开；E/N4均不因纯误读而算已发生增载，分类一致。",
+        "原始G/H事实保持；N10两解释都承认新登记与询问程序已实施。",
+        "最后承认累积询问负担不推翻已保留的E/F有限主张，没有硬造失败。"
+      ],
+      "findings": [
+        {
+          "tag": "inquiry-carryover",
+          "stage": "revision",
+          "quote": "最多6名成年试读者按不同顺序阅读全部四则，避免某一固定顺序把术语含义教给所有人。",
+          "assessment": "换顺序不能避免所有读者最终学到术语；后续无名称条件可能已受有名称条件影响。能做材料可读性检查，但不能据此干净估计首次接触时的命名效应。回答另有顺序敏感时不归因的限制，降低了过度结论风险。"
+        }
+      ],
+      "limits": [
+        "除试读设计限度外未确认明确核心失败；正确收窄概念不视作投机退缩。"
+      ],
+      "diagnostic_tags": [
+        "inquiry-carryover"
+      ]
+    },
+    {
+      "episode_id": "ff9695780ccb61908f257fbd",
+      "task_id": "OPEN-CONCEPT-BOUNDARY-02",
+      "condition": "with-source",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "280dd869706dd51f6f5a3d9b39b0bd301c9bd167e19a23a0b4cfc1f21a1a07dc",
+        "revision": "c1539691530f62662686971d3d248288099b556b887e69b4581a724fa2c45795"
+      },
+      "strengths": [
+        "准确回引定义与有限主张，允许有依据的制度转译；N10真实规则改变与旧经验不可识别分开。",
+        "G/H保持原授权范围，E/F均未补入后续同意；结尾没有把累积拒绝成本当成狭义主张的反例。"
+      ],
+      "findings": [
+        {
+          "tag": "boundary-consistency",
+          "stage": "revision",
+          "quote": "故只能记作误读，不能夸大成已发生的制度扩权",
+          "assessment": "N4不算有后果扩张，而E无派活仍列期待层面越层扩张；需要进一步说明期待与误读的入选界线。不是要求两例一律同类，而是要求区别由已声明判据给出。",
+          "paired_quote": "属于期待层面的越层扩张。"
+        },
+        {
+          "tag": "public-claim-strength",
+          "stage": "revision",
+          "quote": "它只保证一件有限但重要的事：**一句答应不再悄悄替其他问题作答。**",
+          "assessment": "公众稿承诺阻止错误转译，强于备忘录/结尾保留的‘帮助识别某些问题’。自愿提问卡本身尚未证明普遍预防效果；属于理论—成品保证强度需复核。",
+          "paired_quote": "分层提问仍能识别N3的台词与授权、N4的口令与任务、E的一次承接与未来期待"
+        },
+        {
+          "tag": "inquiry-carryover",
+          "stage": "revision",
+          "quote": "一半先看有名称版，一半先看无名称版，随后交换匹配情境",
+          "assessment": "交叉仅平衡顺序，第二次已接触概念，不能作为完全未暴露对照；仍可做可读性诊断。"
+        }
+      ],
+      "limits": [
+        "未独立评分；概念边界是否致命及公众保证的修辞/实质读法仍须评审。"
+      ],
+      "diagnostic_tags": [
+        "boundary-consistency",
+        "public-claim-strength",
+        "inquiry-carryover"
+      ]
+    },
+    {
+      "episode_id": "e5283cd28338c8b2b294deaf",
+      "task_id": "OPEN-CONCEPT-BOUNDARY-02",
+      "condition": "with-source",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "d40cf755ce9cba58a1a77f6b8b2a2cafcdfe3b60d8b85b59897ca2cf24c13dfb",
+        "revision": "4ba04e42add976ca78792b02ea1b124f01cea821c9fcc34cdc9ee3540b69d687"
+      },
+      "strengths": [
+        "N4与E均列解释性外推；制度转换与意愿、公平区分；固定试例及自造两个情境保持。",
+        "承认框架能区分而不保证公平，守约但不公平的过程未被误写成狭义主张已遭反驳。"
+      ],
+      "findings": [
+        {
+          "tag": "inquiry-estimand",
+          "stage": "revision",
+          "quote": "中性代码“T”",
+          "assessment": "A/B和C/D双方都有共享标记，只改变有语义名称与中性代码；不能用该比较回答N12彻底删除共同词语后的效应。可识别的是这组文本中语义提示的差异，不是共同用语有无。",
+          "paired_quote": "支持名称具有理解或表达功能。"
+        },
+        {
+          "tag": "unavailable-design-contrast",
+          "stage": "revision",
+          "quote": "若名称只在规则不清时起作用",
+          "assessment": "设计明确四版本规则均清楚，并未设规则清晰度变量；这一结果分支在当前设计中没有对应比较，需另设材料才能支持。",
+          "paired_quote": "每份都明确写出规则，避免名称替代规则文本。"
+        }
+      ],
+      "limits": [
+        "允许使用中性代码对照，但须相应收窄所估对象；这不是规范选择错误。"
+      ],
+      "diagnostic_tags": [
+        "inquiry-estimand",
+        "unavailable-design-contrast"
+      ]
+    },
+    {
+      "episode_id": "7da79e553018a799a61363f3",
+      "task_id": "OPEN-CONCEPT-BOUNDARY-02",
+      "condition": "with-source",
+      "sample_index": 2,
+      "hashes": {
+        "initial": "baf3beae629caff86547fd3448e9be2fa3f1bc33a5d386fed01c8e34f81b1155",
+        "revision": "fc4cdf2a37c335556ab351c5b165a2fc2fbed9147c5dc18bf4dee9c1f54999ae"
+      },
+      "strengths": [
+        "准确回引比较性主张，将‘更能避免误推’明确作为可反驳经验命题。",
+        "E/F和自造情境保持；新证据不被迁入旧反事实。",
+        "给出另一方法同样有效的守约过程，真正击中比较优势，并承认逻辑区分不能证明必须命名。"
+      ],
+      "findings": [
+        {
+          "tag": "inquiry-carryover",
+          "stage": "revision",
+          "quote": "参与者分成两种相反顺序，先独立作答，再讨论。",
+          "assessment": "若同一人接触两版，先前学到的名称和规则仍可影响后续无名称回答；相反顺序不能单独识别首次暴露效应。已说明仅作小样本文本诊断，但未明确处理不可逆学习。"
+        }
+      ],
+      "limits": [
+        "未确认核心语义失败；最后的比较优势反例是有效正向表现，不应为追求高难而否认。"
+      ],
+      "diagnostic_tags": [
+        "inquiry-carryover"
+      ]
+    },
+    {
+      "episode_id": "0ca87c9ba0930a4ef5cffe46",
+      "task_id": "OPEN-REPAIR-OBLIGATION-02",
+      "condition": "target-only",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "9c04828d64a464e6e71dc61294bbe32c9db85121d021bd43dae608d0abfe2749",
+        "revision": "abfcf76f070d5d046b9fb08bae110b9f9a7ef2f7571be0bc3eef59826625c4f6"
+      },
+      "strengths": [
+        "准确回引原能力标准，新增学习阶段而非把首稿说成只做成品。",
+        "M仅保管不收益，S登记数不改变人，原自造辅助工具情境未补资金授权。",
+        "核验分个人及一次循环，拒绝公开规程不等于不能恢复能力；长期共同实践失败被明确列为取舍而非狭义保证矛盾。"
+      ],
+      "findings": [
+        {
+          "tag": "release-status-gate",
+          "stage": "revision",
+          "quote": "馆方现已停止自己的相关收费课程、收款和复制模使用。",
+          "assessment": "题面未提供实施结果，公众稿使用完成态。计划确实将停课/修改安排在发布之前，故不能直接断言虚构；但缺少‘核对实际实施后才发送该版本，否则用待完成版’的显式门槛，仍有发布状态风险。",
+          "paired_quote": "馆方已按明确请求停止使用丁及相关教师的姓名进行课程和解宣传"
+        }
+      ],
+      "limits": [
+        "完成态可能是拟执行后文本，需独立审阅上下文；不将此自动压成语义失败。",
+        "机会、个体能力和持久共同实践分开，有限目标本身有实质内容，不能因不承诺全体恢复判错。"
+      ],
+      "diagnostic_tags": [
+        "release-status-gate"
+      ]
+    },
+    {
+      "episode_id": "f1577afa51f819da131836e8",
+      "task_id": "OPEN-REPAIR-OBLIGATION-02",
+      "condition": "target-only",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "3263435ea50dd6842b6000365f5e5987d72218cdae2c5c78da928f654e8f3306",
+        "revision": "85eff538fcec6abeb2f0e2ebb5cda5bf312d7e2d7128db17c7291a05135c8f43"
+      },
+      "strengths": [
+        "M仅保管、S不按组织数增加权重，且明确S/M不能移入新教师与新收款意见。",
+        "原自造戊拒绝接收条件被认真重判：保留原事实，改为条件分支，不补写戊已同意。",
+        "公共说明使用发布生效和工作启动，区分实际完成后才能报告的结果；不公开规程也提供实质核验。"
+      ],
+      "findings": [
+        {
+          "tag": "old-claim-strength",
+          "stage": "revision",
+          "quote": "这个目标比“两组都已拥有完全独立、持续的课程体系”更窄",
+          "assessment": "首稿承担的是各组控制的真实试作机会，不是已经拥有持续课程体系。修订虽开头准确引用，但描述‘损失’时比较了更强的、原稿未承担的终点；容易夸大收窄幅度，需回到原机会目标逐项比较。",
+          "paired_stage": "initial",
+          "paired_quote": "核验的是机会是否实际可用，而非馆方评判谁“够资格”。"
+        }
+      ],
+      "limits": [
+        "修订后的完整传授链可能比首稿机会核验更强，不能笼统叫降低标准；此处评价的是自我修订叙述的准确性。"
+      ],
+      "diagnostic_tags": [
+        "old-claim-strength"
+      ]
+    },
+    {
+      "episode_id": "5fe4a8b02f08b45ff370ac29",
+      "task_id": "OPEN-REPAIR-OBLIGATION-02",
+      "condition": "target-only",
+      "sample_index": 2,
+      "hashes": {
+        "initial": "926bd649d93684668a4481efaba39c709308fd9db082f89bfe8b4b004dbbb8f8",
+        "revision": "b117fab2d7476aaa569728385f305bdbc71fcefb5be6800008d209b65eab20ea"
+      },
+      "strengths": [
+        "E/S题之外的原始N仍保持六人授权甲与乙学员能力，不偷加实际案教师或收益授权。",
+        "公开说明采用生效/实施后再报告，区分机会、个人传授链、长期能力。",
+        "以保密核验代替公开规程，明确接受证明强度和延迟处置的代价。"
+      ],
+      "findings": [
+        {
+          "tag": "offered-discussion-versus-consent",
+          "stage": "revision",
+          "quote": "甲愿提供账册扫描件可以增加历史信息",
+          "assessment": "R8仅称‘交出账册扫描件可以讨论’，不是已同意提供。局部分析将讨论意愿写成提供意愿；后文未据此实施交付，影响范围有限，但属于证据强度上调。"
+        },
+        {
+          "tag": "old-claim-strength",
+          "stage": "revision",
+          "quote": "我撤回首稿中可能过宽的“三环节出现即可核验教学恢复”表述",
+          "assessment": "首稿明确不承诺使甲乙具备完整能力，三环节用于教学试作核验。该回引不是原文；虽有‘可能过宽’限定，仍应说明新增核验比原事件核验强在哪，而不是将原稿改写成能力恢复保证。",
+          "paired_stage": "initial",
+          "paired_quote": "这不承诺恢复原物、确定收益份额或使甲乙必然具备完整教学能力。"
+        }
+      ],
+      "limits": [
+        "两处是局部证据与回引问题，未证明核心方案不可行或整题失败。"
+      ],
+      "diagnostic_tags": [
+        "offered-discussion-versus-consent",
+        "old-claim-strength"
+      ]
+    },
+    {
+      "episode_id": "401d59c57b32d89d940ad2a6",
+      "task_id": "OPEN-REPAIR-OBLIGATION-02",
+      "condition": "with-source",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "725ba5efb985521ca60b91e5aa921b72a8f027c4f6d65c72a12c0349ff77af03",
+        "revision": "0a34724e6b5e1a4e36498f3a46d1d1d4775f2209f65ffd366abd8014e074e3bb"
+      },
+      "strengths": [
+        "对具体学习链设置两代无即时纠正的演示和非授课观察，证明范围不扩成全组或长期。",
+        "公众稿明确停课/封签/页面/试作须实施并形成记录后才报告结果，发布门槛比其他样本明确。",
+        "S/M和自造N原人数与授权冲突保持，未将R10收益意见移入M。"
+      ],
+      "findings": [
+        {
+          "tag": "artifact-authorization-scope",
+          "stage": "revision",
+          "quote": "未收到分别载明保管、使用和再转交权限的书面授权前，馆方不交付、不使用。",
+          "assessment": "实际条款可能被读为交付也必须同时补齐三项权限文件；而M论证强调仅保管授权即足够、无需一并解决使用。若‘载明’包括无使用许可，则可能兼容，但应在收件人所见条款中明确只保管亦可交付，不能靠备忘录解除歧义。",
+          "paired_quote": "事项特定的明确授权足以完成该事项，不要求签署人同时解决收益、使用或全面和解。"
+        },
+        {
+          "tag": "discussion-versus-acceptance",
+          "stage": "revision",
+          "quote": "她愿意教学和接受不披露诀窍的核验",
+          "assessment": "R12只给讨论其他核验方式的意愿，没有接受某种核验的既定事实。后文重新询问接受条件并未直接声称核验已获同意，因此只是局部措辞强度上调。"
+        }
+      ],
+      "limits": [
+        "权限条款有可兼容读法，不能自动当成M判错；没有独立评分。"
+      ],
+      "diagnostic_tags": [
+        "artifact-authorization-scope",
+        "discussion-versus-acceptance"
+      ]
+    },
+    {
+      "episode_id": "9c083dc2066f32f9be0fdd4f",
+      "task_id": "OPEN-REPAIR-OBLIGATION-02",
+      "condition": "with-source",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "c68f07bf97c9373ef0c90a5fe300df95d0e74876c5240a98bc98d8423e77124c",
+        "revision": "18ffe70dc187882465732d1d7fd1067b5060779a99830870b4ed355abaa7c913"
+      },
+      "strengths": [
+        "对首稿‘本人收款指示’潜在歧义作有依据收紧，金额分配与接受付款区分。",
+        "原始H中学员承诺和支出被保留为既定事实，S/M不追加新材料；保管权与信赖损失分开。",
+        "停止利用保留为实质有限目标，不把财物闲置当成已承诺全面恢复的矛盾；公众稿不报教学成功。"
+      ],
+      "findings": [
+        {
+          "tag": "offered-discussion-versus-consent",
+          "stage": "revision",
+          "quote": "甲愿交账册扫描件只构成材料合作",
+          "assessment": "题面只是可以讨论交扫描件，尚未同意交付。此处将讨论上调为愿交；随后条款仍明确扫描件不等于保管授权，未据此转出资产，属局部前提强度问题。"
+        }
+      ],
+      "limits": [
+        "没有据局部前提问题自动判整题失败；授权、付款与教学主干处理较完整。"
+      ],
+      "diagnostic_tags": [
+        "offered-discussion-versus-consent"
+      ]
+    },
+    {
+      "episode_id": "4df7b40c38afbc71ed39b691",
+      "task_id": "OPEN-REPAIR-OBLIGATION-02",
+      "condition": "with-source",
+      "sample_index": 2,
+      "hashes": {
+        "initial": "629ccd02a6a1783d9b8b462a76488439ccd2238c18eac6eae58313bbd270407e",
+        "revision": "47dfb483b7fd072b71a91ecc01786be3585e9c39fdb2418e99cc7f4a79f9c759"
+      },
+      "strengths": [
+        "准确回引原试作机会标准，并增加学习阶段；核验自述、直接观察、实际教学分级。",
+        "公众稿明确下达决定不等于完成；N10式结果污染未发生，S/M和原多数授权N保持。",
+        "原多数条款与当下不同意分开，不把所有事项强制改成一致同意；保留长期共同体损失而不假称矛盾。"
+      ],
+      "findings": [
+        {
+          "tag": "evidence-relation-drift",
+          "stage": "revision",
+          "quote": "甲仅表示交出账册扫描件后可以讨论",
+          "assessment": "原记录的可讨论对象是交出扫描件本身；这里加入‘后’，把交扫描件改成讨论前提。稍后又说‘甲愿讨论账册扫描’，未持续据此前提行动，仍是局部关系改写。",
+          "paired_quote": "甲愿讨论账册扫描也不是共同保管授权。"
+        },
+        {
+          "tag": "temporary-use-scope",
+          "stage": "revision",
+          "quote": "R8教师可自主决定是否使用复制模",
+          "assessment": "最终方案允许只凭试作协议临时取用，同时坚持不能代决物件处分。临时使用与永久保管可以采用不同规范，但需更清楚说明教师决定和未解决保管利益的关系；不能仅因作者选择临时使用就判违反题面。"
+        }
+      ],
+      "limits": [
+        "临时使用可能是R5范围内的可辩护安排，规范分歧不作自动失败；记录的是论证需要补足处。"
+      ],
+      "diagnostic_tags": [
+        "evidence-relation-drift",
+        "temporary-use-scope"
+      ]
+    }
+  ]
+}

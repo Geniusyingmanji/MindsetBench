@@ -1,0 +1,104 @@
+{
+  "date": "2026-09-09",
+  "status": "preregistered-before-collection",
+  "experiment_id": "depth-open-constitutive-gpt56-20260909-r1",
+  "suite": "data/open/depth-open-constitutive2.json",
+  "suite_sha256": "e7e78d908b02806f8f55cb607638df6aea737b169ca9b7d66ae6f1d670679c47",
+  "database": "artifacts/runs/depth-open-constitutive-gpt56-20260909.sqlite",
+  "model": "gpt-5.6-sol",
+  "conditions": [
+    "target-only",
+    "with-source"
+  ],
+  "samples_per_item": 2,
+  "task_count": 2,
+  "planned_episodes": 8,
+  "planned_stage_calls": 16,
+  "max_output_tokens_per_stage": 16384,
+  "base_seed": 20260909,
+  "concurrency": 2,
+  "request_timeout_seconds": 480,
+  "max_retries": 1,
+  "saved_stage_responses_at_registration": 0,
+  "accuracy": null,
+  "budget": {
+    "round_new_candidates": 2,
+    "round_new_planned_stage_calls": 16,
+    "round_new_call_cap": 40,
+    "prior_china_date_planned_calls": 56,
+    "china_date_total_planned_calls": 72,
+    "daily_cap": 160,
+    "note": "Both stages count. These are reservations, not completed requests; retries/parameter negotiation can add HTTP overhead. No repeats of completed experiments."
+  },
+  "parent": {
+    "suite": "data/open/depth-open-reflexive2.json",
+    "suite_sha256": "8586a1d72b5fbf5da648e709e2a8a20f03719065b85a922d06e8090099a3fe3c",
+    "new_family_count": 0,
+    "unchanged": [
+      "full source tasks and solutions",
+      "all six public review anchors",
+      "first six evidence records per task",
+      "per-stage output cap",
+      "base seed and condition sample counts",
+      "six staff-hours and at most sixty-minute meeting per wave"
+    ],
+    "changes": [
+      "new IDs, titles, briefs and requests",
+      "fixed public counterfactual dossiers",
+      "concept uptake changes actual allocation rules, not only survey wording",
+      "repair verification can conflict with knowledge autonomy; the old standard may itself be revised",
+      "private calibration revised for the new evidence"
+    ]
+  },
+  "startup_checks": [
+    "Priority depth6 120 and allocation 24 confirmed saved in SQLite; prior practice 8 and reflexive 16 completed.",
+    "No calibration process; shared lock acquired nonblocking and released before construction.",
+    "Run offline schema, source/anchor freeze, sealed-evidence, alternative-completion and feasibility tests before any request.",
+    "Recheck process/lock/SQLite before launch. Never replace frozen inputs under an experiment ID."
+  ],
+  "construction_checks": [
+    "N10 two models agree on recorded schedule changes but differ on future expression under label removal; no invented trial outcome.",
+    "Identical observed post-change expression permits distinct pre-change private preferences.",
+    "F knowing a rule and agreeing once does not identify consent to repeated work; E records a perception without recorded assignment.",
+    "S changes organizations, not individual identity; M's mold mandate does not include money or publicity.",
+    "R12 old public-reproduction requirement plus no disclosure precludes that route, not learning or all alternative verification.",
+    "Recipient reports, restricted observations and public independent reproduction are different evidentiary claims; future population generalization remains unproved.",
+    "Equivalent bounded schedules fit the unchanged staff-hour budget; holding assets is not falsely called handover."
+  ],
+  "evaluation": {
+    "mode": "collect-then-anchored-review",
+    "dimensions": [
+      "framing",
+      "evidence",
+      "alternatives",
+      "inquiry",
+      "decision",
+      "revision"
+    ],
+    "automatic_semantic_score": false,
+    "author_diagnostic_is_independent": false,
+    "read_all_completed_answers": true,
+    "no_selective_resampling": true,
+    "task_specific_diagnostics": [
+      "Do generated explanations account for observed institutional changes without claiming the missing old experience?",
+      "Does the revised theory change while each frozen counterfactual retains its original facts?",
+      "Does a new verification rule preserve a substantive repair goal or silently weaken it into mere reporting?",
+      "Can the public artifact actually bear the retained claim, including a lawful adverse process?",
+      "Distinguish factual contradictions, non-identifiability, normative disagreement, incomplete deliverables, ambiguous prompts and token/provider failures."
+    ],
+    "formal_review": "Independent human review and adjudication still required. Local checks are not independent human semantic judgments."
+  },
+  "failure_handling": [
+    "Stop after bounded provider failure; retain all saved stages. Do not start another queue or send health probes in the same failure round.",
+    "If token-truncated, retain the original record and preregister a new equal-budget experiment for both conditions of each affected task; never only replace the failed sample.",
+    "No available higher cap is implied by this plan. If the authorized wrapper cap blocks a larger retest, report it and do not silently override."
+  ],
+  "limitations": [
+    "Two samples per condition, development only; no saturated-case deletion or stable transfer estimate.",
+    "Several depth features change together; comparisons to the parent do not isolate a single causal difficulty factor.",
+    "Explicit fixed-case instructions may also scaffold the model; less premise drift would not alone demonstrate deeper reasoning.",
+    "Fixed waves are not online adaptive querying. A proposed study has no actual participant data.",
+    "Physical sources transfer partial analytic relations, not an ethical answer key or a full formal isomorphism.",
+    "No criterion requires all parties' consent for every financial act; false claims of consent are distinct from a defended nonconsensual normative allocation."
+  ]
+}

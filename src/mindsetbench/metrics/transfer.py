@@ -27,6 +27,7 @@ def summarize_transfer(records: Sequence[TrialRecord]) -> dict[str, object]:
         "trials": len(records),
         "truncated_trials": len(records) - len(completed),
         "accuracy": accuracies,
+        "artifact_metrics_by_case": artifact_metrics_by_case(records),
         "completed_accuracy": accuracy_by_condition(completed),
         "part_accuracy": part_accuracy_by_condition(records),
         "completed_part_accuracy": part_accuracy_by_condition(completed),
@@ -99,6 +100,25 @@ def summarize_transfer(records: Sequence[TrialRecord]) -> dict[str, object]:
         "oracle_mindset_vs_false_pairs": paired_outcome_counts(
             records, Condition.H3_ORACLE_MINDSET, Condition.H3_FALSE_MINDSET
         ),
+    }
+
+
+def artifact_metrics_by_case(records: Sequence[TrialRecord]) -> dict[str, object]:
+    """Keep different objectives/units and task variants in separate rows."""
+    grouped = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))
+    for record in records:
+        metrics = getattr(record.grade, "artifact_metrics", {})
+        for key, value in metrics.items():
+            grouped[record.case_id][record.condition.value][key].append(value)
+    return {
+        case: {
+            condition: {
+                key: {"mean": mean(values), "scored_trials": len(values)}
+                for key, values in sorted(metrics.items())
+            }
+            for condition, metrics in sorted(conditions.items())
+        }
+        for case, conditions in sorted(grouped.items())
     }
 
 

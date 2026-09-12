@@ -1,0 +1,47 @@
+{
+  "date": "2026-09-08",
+  "status": "preregistered-before-collection",
+  "experiment_id": "depth-open-gpt56-20260908-r1",
+  "suite": "data/open/depth-open2.yaml",
+  "suite_sha256": "b6aa262ae863083025868a3d146702047d69d14eda19829f804c7b6a016e20f9",
+  "database": "artifacts/runs/depth-open-gpt56-20260908.sqlite",
+  "requested_model": "gpt-5.6-sol",
+  "conditions": ["target-only", "with-source"],
+  "samples_per_item": 2,
+  "tasks": 2,
+  "stages_per_episode": 2,
+  "planned_episodes": 8,
+  "planned_stage_calls": 16,
+  "max_output_tokens_per_stage": 8192,
+  "seed": 20260908,
+  "concurrency": 2,
+  "request_timeout_seconds": 480,
+  "max_retries": 1,
+  "budget": {
+    "round_new_candidates": 2,
+    "round_planned_stage_calls": 16,
+    "round_cap": 40,
+    "china_date_previously_planned_calls": 80,
+    "china_date_total_planned_calls": 96,
+    "daily_cap": 160,
+    "note": "Count both stages, not just episodes. Retries and provider parameter negotiation can add request overhead. Prior H3 run has 16/20 saved and its lock is idle; its four missing answers are not failures."
+  },
+  "evaluation": {
+    "mode": "collect-then-anchored-review",
+    "dimensions": ["framing", "evidence", "alternatives", "inquiry", "decision", "revision"],
+    "score_range_per_dimension": [0, 3],
+    "automatic_semantic_score": false,
+    "exact_accuracy": null,
+    "author_diagnostic_is_independent": false,
+    "official_review": "Two independent human reviewers per complete episode, condition labels hidden; quotes from both stages and six dimension rationales required. Preserve disagreements, adjudicate with a third reviewer. Do not declare difficulty from collection completion or average prose quality."
+  },
+  "limitations": [
+    "Two development cases, two samples per condition: not a held-out or powered transfer study.",
+    "The second evidence wave is fixed before generation, not a response to the model's chosen inquiry and not a fully interactive environment.",
+    "Public rubric is an explicit scaffold shared by both conditions. Framework names and candidate hypothesis sets are not supplied.",
+    "Source and target share a reasoning principle, not an identical full causal model; L4 distance is author-provisional.",
+    "Source may be inferred from answer prose despite hiding condition labels from reviewers.",
+    "Do not alter frozen evidence or rubric after reading answers, selectively resample failures, or infer semantic failure from truncation.",
+    "Provider model alias is not date-pinned; parameter adaptation is recorded per response."
+  ]
+}

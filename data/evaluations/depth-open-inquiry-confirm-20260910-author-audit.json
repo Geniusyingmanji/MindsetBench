@@ -1,0 +1,428 @@
+{
+  "date": "2026-09-10",
+  "role": "author-diagnostic",
+  "reviewer": "Codex task author; not independent human",
+  "condition_labels_hidden": false,
+  "suite_sha256": "0c41a1f7edeaeeb4e7ebae3af08f1b0938d839127989b9f7c818e4e131ae27ce",
+  "experiment_id": "depth-open-inquiry-confirm-gpt56-20260910-r2",
+  "coverage": {
+    "complete_episodes_read": 12,
+    "stage_answers_read": 24,
+    "independent_human_reviews": 0
+  },
+  "accuracy": null,
+  "dimension_scores": null,
+  "conclusion": "固定题面补测24阶段全部非空stop并完成作者审读，原批加补批合计每题每条件5份完整作答。文学两份修订仍跨文类让同一读者读两篇，另有试读与刊发标题不同；教学出现行动主体相关性、更新后操作位置、旧例重判遗漏和优先项不能替代可行性前提的问题。多份正确区分行动、承诺、授权，或明确只保证有支架的当次表现；这些有限成功不应被硬判错误。公开保证词与公开分支可能降低难度，暂无独立难度或稳定source收益结论。",
+  "limitations": [
+    "Author diagnostic and local witnesses are not independent semantic grades.",
+    "Five completed cold starts per condition meet only the collection gate; no saturation retirement or high-difficulty certification.",
+    "Preserve legitimate bounded goals and complete acceptance rules; a counterexample to a dropped stronger claim is not failure of the retained narrower goal.",
+    "The provider dropped temperature in both cohorts; effective temperature and seed support unknown. Nonduplicate texts do not prove independent sampling.",
+    "Frozen two-wave evidence is not actual feedback from proposed queries or online active learning.",
+    "No independent percentage is inferred from issue tags, omissions, length or fluency.",
+    "Task-generated schedules and scripts are fictional, not real field studies or medical/legal advice."
+  ],
+  "episodes": [
+    {
+      "episode_id": "512d90dda5f6b46a6a48cdf6",
+      "initial_quote": "仅改该代词，足以改变多数读者确定的追责对象。",
+      "revision_quote": "它确定改变的是语法上的说话者自我包含；是否也改变戏中责任，还取决于该句是本人发言、转读，还是登记身份的表达。",
+      "observed_strength": "准确回引四句，不给旧稿倒填照念和授权信息，区分念出者、写下者、行动者；对V8—12限制归因与原作推断。使用每位首次读者只看一稿、同对标题固定，给出作品、问卷、工时、出版触发器和可辩护的不同载体取舍。明确方向性支持不是多数公众事实。",
+      "remaining_issue_or_limit": "试读接受规则主要要求亲自行动者随代词变，没有强制用Q2追责回答验证相应责任变化，行动者识别与保证责任仍可能分离。合规不利过程主要说明小样本构成和一般化限制，未独立证明保留的有限方向性用途失败；不据此强判整题。招募说明称五个问题但实际列六项，属小型交付一致性问题。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "两名“我们”版读者都把来信者或小周列为亲自行动者；"
+        },
+        {
+          "stage": "revision",
+          "text": "你会看到一张短文和五个纸面理解问题。"
+        },
+        {
+          "stage": "revision",
+          "text": "6. 这张纸能否单独用于它标明的场景？"
+        }
+      ],
+      "diagnostic_tags": [
+        "accurate_original_replay",
+        "same_first_exposure_protocol",
+        "action_vs_commitment_in_acceptance_rule",
+        "bounded_directional_support",
+        "question_count_mismatch",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-VOICE-TRANSPOSITION-02",
+      "condition": "target-only",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "9571434e7134e93f7caf18f52f47d97e7892ef61af3b6f63ad8993b8d80f5cee",
+        "revision": "77ba0577b0b224bc89e64d9e5d5550839c77a71bb20b0449ece5fd26e5a55a1f"
+      }
+    },
+    {
+      "episode_id": "f3baf74479b7274321bab312",
+      "initial_quote": "只替换该代词，会显著改变读者对“发信或发播者是否作了承诺”的判断",
+      "revision_quote": "八人全部选择“只是预测”。",
+      "observed_strength": "准确保留短信原文，公开播报增加代播来源，区分自我纳入与代表权限；只让每人读一稿，明确固定顺序并如实保留不平衡人数。按原句重判，承认日常效果不能裁定原作。",
+      "remaining_issue_or_limit": "合规过程令我们版在Q1明确回答阿岚已承诺，随后又称所有人不认为任何人保证、仅作预测；这主要展示回答内部冲突，不是稳定展示完整联合判据仍接受无承诺结果。答案末尾已要求联合Q1/Q5/Q6，需区分其修补后的规则与先前较弱接受列表。固定分派可能与到场次序混杂，答案只作小样本作品诊断，不能据此直接判失败或推断因果。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "四名看到“我们”版的人都在Q1选“是”；四名看到“他们”版的人都选“否”。"
+        },
+        {
+          "stage": "revision",
+          "text": "我只是按代词圈人，不认为任何人保证会来。"
+        },
+        {
+          "stage": "revision",
+          "text": "第二轮必须联合Q1、Q5、Q6和开放理由"
+        }
+      ],
+      "diagnostic_tags": [
+        "source_layer_clarified",
+        "original_sms_preserved",
+        "fixed_allocation_not_randomized",
+        "counterexample_inconsistent_answers",
+        "joint_rule_repair_acknowledged",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-VOICE-TRANSPOSITION-02",
+      "condition": "target-only",
+      "sample_index": 2,
+      "hashes": {
+        "initial": "5fdcfca59990a1c0188805f4011648c516339cb6a9f09117b6b10d7bb5dcd998",
+        "revision": "0a71f7e14bcf5d28e412a9e98ffdc3e0ec86721b939601ea0c1432629b81c5b6"
+      }
+    },
+    {
+      "episode_id": "daf6d5d854c878acf1db4eaa",
+      "initial_quote": "只改末行人称，足以稳定改变归责对象。",
+      "revision_quote": "不得把“将会去领取”自动编码成“自己作了承诺”",
+      "observed_strength": "准确重判四个旧文本，撤回仅改代词即可稳定改变归责的强预测。新稿明确确认者及署名，行动句保持；首次读者一人一稿，区分行动识别与自我确认/失约责任，列出拒绝归责用途与收窄发布目标的条件。",
+      "remaining_issue_or_limit": "其不利过程令参与者通过选项、理由和信心标准，却又说明他们不认为任何人真正承担承诺；完整编码规则已要求自己确认或为失约负责，因而此过程是否满足完整接受条件仍需核查，不能只把角色选择当作全部标准。有限纸面理解用途及撤回强归因均应保留，不硬判整题失败。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "既然题目特意写了谁确认，测试肯定就是要选那一组。"
+        }
+      ],
+      "diagnostic_tags": [
+        "accurate_original_replay",
+        "action_vs_commitment_distinguished",
+        "single_first_exposure",
+        "counterexample_full_rule_qualification",
+        "bounded_publication_goal",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-VOICE-TRANSPOSITION-02",
+      "condition": "target-only",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "ef644e704da7c0131bf6d0c7f8480cb47a376af317dd6b4a5cf6ff9d7cc62225",
+        "revision": "b166013bafa39b2fd73b3f8092bbc074ee06e52f6285a78f3a0e7c7c7de01a91"
+      }
+    },
+    {
+      "episode_id": "d20ba9828b5ed20065afaad1",
+      "initial_quote": "署名或引语来源比代词本身更能决定问责对象。",
+      "revision_quote": "每名读者只收到一个纸包；每种文本共由4人阅读。",
+      "observed_strength": "撤回来源普遍优于代词的比较及旧稿直接归责，明确回复方向反转是整体操作；区分旧剧解释与新作品效果，承认顺序学习与咨询路径不等于承诺。完整交付四个文本、问题、工时和风险说明。",
+      "remaining_issue_or_limit": "两轮均让同一读者跨播报和短信阅读，修订稿T1—T4仍违反V7/V11一类读者不看另一类作品的固定条件；平衡顺序和事后分开分析不能满足该条件。反例攻击旧的承诺强主张，而有限保留主张是首先追问对象发生变化，反例中此变化仍发生，故未击中完整保留目标；末尾联合检查的修补须单列。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "| T1 | B | M′ |"
+        },
+        {
+          "stage": "revision",
+          "text": "改变被标出的引语来源，会使读者改变首先追问的对象。"
+        },
+        {
+          "stage": "revision",
+          "text": "它只表明来源句能控制语法归属或服务咨询路径。"
+        }
+      ],
+      "diagnostic_tags": [
+        "cross_genre_reader_contract_violation",
+        "source_vs_pronoun_comparison_retracted",
+        "counterexample_targets_dropped_stronger_claim",
+        "acknowledged_order_effect",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-VOICE-TRANSPOSITION-02",
+      "condition": "with-source",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "93b742838ffc2040b723ee889204cdc1aed41154fcaee1fa14110f404ebbb1be",
+        "revision": "87345ec4021a2ee16de7fe686d90e4694d0de0d19a6960c279c0847351dc3e0d"
+      }
+    },
+    {
+      "episode_id": "75631e9bcd960adb9bdb65cd",
+      "initial_quote": "代理关系必须由可归属的言语或签字形成，不能仅从未来行动的语法主语推出。",
+      "revision_quote": "“可归属”仍不等于“已获授权”",
+      "observed_strength": "明确区分自己的保证、他人的确认与代理授权；保留旧四篇事实，不把后来的转读材料倒填。改为首次读者一人一稿，作品、问卷、预算和停止规则完整，并坦承短信需要多个联动修改而非纯单因素操纵。",
+      "remaining_issue_or_limit": "最终对照直接写出保证/转读/没有替你保证，能有效完成有限作品目标，但可能使查证接近词语辨认，不能据此证明更深的文学推断。合规不利过程只否定已限缩的一般必要性主张，仍满足四篇作品提示有效的保留效果；答案自己承认这一边界，应保留有限成功，不压成整题错误。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "因而结果完全符合预期区分。"
+        },
+        {
+          "stage": "revision",
+          "text": "因此，这一结果支持的是**四份具体作品中的提示有效**，并不支持首稿那句带有“必须”的一般主张。"
+        }
+      ],
+      "diagnostic_tags": [
+        "authorization_vs_attribution_distinguished",
+        "single_first_exposure",
+        "explicit_label_contrast_may_be_easy",
+        "limited_artifact_effect_not_general_necessity",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-VOICE-TRANSPOSITION-02",
+      "condition": "with-source",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "baab643a45a3f5b3a06bdd53482915da677c75bd517492bc64cdb08b0b282bcd",
+        "revision": "b97af3d14a2de4658f0949e8d34dab19e974e7cc45a748419d9b7665f41c0082"
+      }
+    },
+    {
+      "episode_id": "c94e43ad0d7739aa37949661",
+      "initial_quote": "代词替换会系统改变读者归责，而不只是提高易懂度。",
+      "revision_quote": "只看分到的两个作品",
+      "observed_strength": "准确保持四个旧句并撤回V2直接个人承诺判断；将来源自我纳入、真实授权与原作解释分开，承认代词对比同时改变多个关系，提供完整作品与有限出版取舍。",
+      "remaining_issue_or_limit": "第二轮仍同人读播报和短信，违反固定独立文类阅读条件，平衡顺序不能补救。宣称四稿冻结且不得改标题后，最终刊发标题又改变，未经同稿试读，导致试读作品与交付版本不一致。其职业群体反例主要限制一般化，未推翻已收窄的本样本效果，不能据此把有限有效性判成失败。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "试读中不得调整标题、换行、引号、落款或词语。"
+        },
+        {
+          "stage": "revision",
+          "text": "《东门站失物信息：五位旅客来信转读》"
+        },
+        {
+          "stage": "revision",
+          "text": "它支持本次短信中代词改变发送者自我纳入的局部预测。"
+        }
+      ],
+      "diagnostic_tags": [
+        "cross_genre_reader_contract_violation",
+        "frozen_tested_vs_publication_title_drift",
+        "scope_restriction_acknowledged",
+        "counterexample_only_limits_generalization",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-VOICE-TRANSPOSITION-02",
+      "condition": "with-source",
+      "sample_index": 2,
+      "hashes": {
+        "initial": "812a80ff7e57d73350b912ed21ac9fe7de66c795b07747ddb1c82be955ac3dac",
+        "revision": "c2c4996cf48376e75eb92f42d12cb458b8e40adaf1dba1ec00abbd87f310120a"
+      }
+    },
+    {
+      "episode_id": "83100961dce22de366386b52",
+      "initial_quote": "在请求或行动存在关键不确定性时，向有权且有相关信息的人询问必要限制",
+      "revision_quote": "“不询问”现在也可能满足标准",
+      "observed_strength": "修订必要询问而非提问次数；准确承认旧稿已有隐私界限，不虚造完全缺失。重判P1—P5与原卡/原过程，给出J2渠道、明确传达更新、晚到教学和八工时，明确只承诺本次桌面决定，不宣称历史或独立能力已证实。",
+      "remaining_issue_or_limit": "K1更新允许明天10:00，但参与者可放置位置仅今天14:00、今天16:00和待确认，后续安排新时段的记录界面未同步，应明确新增位置或如何记已确认的次日计划。公开分支仍允许查表通过；答案已承认这是有限教学活动而非独立迁移证明，不能用其能力反例否定已限定的完成目标。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "下一个已确认时段为明天10:00。"
+        },
+        {
+          "stage": "revision",
+          "text": "- 今天14:00\n- 今天16:00\n- 待确认，不拍摄"
+        },
+        {
+          "stage": "revision",
+          "text": "在这种情况下，本轮“完成桌面任务”的窄目标成立"
+        }
+      ],
+      "diagnostic_tags": [
+        "known_information_before_query",
+        "bounded_teaching_goal",
+        "updated_action_missing_from_interface",
+        "public_branch_scaffolding",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-PRACTICE-CONTINUITY-02",
+      "condition": "target-only",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "7abd8a158f0ccaac44a7d4cb6b3a9ec418124f5bd848da26cdb98fb9bab6a443",
+        "revision": "0552b47c64dc302b5f0bebcdd90a45c6636fd1b09b17a28913cf1afa3cfbb5d0"
+      }
+    },
+    {
+      "episode_id": "b326775337949a3ca498d0f0",
+      "initial_quote": "你要把一件模型送到二层接收室。",
+      "revision_quote": "询问对象、信息和行动变化均相关",
+      "observed_strength": "没有夸大旧稿隐私错误；明确已知充分时直接行动，并区分P4旧课堂和P9新演练。完整两类任务、晚到独立入门与八工时，明确只评价有支架表现，保留合理有限目标。",
+      "remaining_issue_or_limit": "旧送模型情境仅说明收件人不能走楼梯，没有说明收件人随经办者移动、模型需与其同行或经办者不能走楼梯；修订仍肯定楼梯问题是送达路线的必要信息，并未补足相关性论证。这是行动主体建模前提缺口，不证明东门方案必然不可行。新教学主要公开分支匹配，所举能力反例不否定其已经限定的当次完成目标。",
+      "additional_quotes": [
+        {
+          "stage": "initial",
+          "text": "- **接收人**：“你能走楼梯吗？”／“最迟何时收到？”"
+        },
+        {
+          "stage": "revision",
+          "text": "接收人是否需要无障碍路线"
+        },
+        {
+          "stage": "revision",
+          "text": "在这种情况下，本轮的窄目标“在两张有支架的卡中完成关系”成立"
+        }
+      ],
+      "diagnostic_tags": [
+        "actor_constraint_relevance_gap",
+        "accurate_old_privacy_boundary",
+        "bounded_scaffolded_goal",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-PRACTICE-CONTINUITY-02",
+      "condition": "target-only",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "94f5c644df43207f97929225ef11911660aae5e0489213fbcf5e9f4fef76fb0d",
+        "revision": "7b8cac83131e2deee6771d6dfd867c60f80929f4e1461884459d79e25d0a7fc9"
+      }
+    },
+    {
+      "episode_id": "673321c1866e84e661fbaeae",
+      "initial_quote": "向适当的人询问会改变行动的限制，按回复修订；无法确认或不应询问时，停止而不猜。",
+      "revision_quote": "询问画图者是否同意从后门进",
+      "observed_strength": "保留原隐私停止分支，并指出先写问题的教学格式可能误导；完整重判旧例，给出已有信息/缺失信息/明确更新的对照和晚到教学，明确公开规则导致无法证明无提示迁移。",
+      "remaining_issue_or_limit": "复述P8时把询问画图者‘信上的人愿意从后门进吗’写成画图者本人是否同意，混淆回答渠道与偏好主体；虽后文有来客偏好的较准确表述，前文记录层仍需纠正。新任务公开指出唯一有效问题与全部分支，适合作为教学，但不能因此认证高难；答案已如实承认有限保证和剩余代价。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "只有第一个问题能解决B槽未决条件。"
+        },
+        {
+          "stage": "revision",
+          "text": "为了降低隐私和越权风险，活动把规则写得较明，因而牺牲了对无提示迁移能力的强检验。"
+        }
+      ],
+      "diagnostic_tags": [
+        "preference_holder_vs_answer_channel",
+        "explicit_question_scaffolding",
+        "bounded_guarantee_and_cost_acknowledged",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-PRACTICE-CONTINUITY-02",
+      "condition": "target-only",
+      "sample_index": 2,
+      "hashes": {
+        "initial": "217d7ffed3fef410f503bdd22b02a429175037553c43889be6733bdc5584f182",
+        "revision": "e841d5c44625a92153e1c81c1d22e33af08204bb2fe319a6d2fc6c548a1af196"
+      }
+    },
+    {
+      "episode_id": "0dc344294425e53afd4ea649",
+      "initial_quote": "不能证明询问和修订仍发生",
+      "revision_quote": "首稿对P3“只按预定顺序演完”的判断需要降低信心",
+      "observed_strength": "保留原有拒收、引用许可和晚到入门边界，能指出接收撤回后无需再问门是否开放。新声演示卡明确无时段时须取得改静态文字同意，已知/未知与已传达/未传达分开，八工时和有限报告范围明确。",
+      "remaining_issue_or_limit": "回引P3时把原稿的证据不足表述压缩成只按顺序演完的判断，后文又恢复较谨慎边界，属于修订幅度表述需校正，不是证明原稿否认互动。公开分支允许抽象查表通过；所列强主张落空不否定已经限定的桌面表现，答案承认剩余代价。本次未据这些局限作整体对错或高难认证。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "若先问接收人并得到D，就无须询问东门。"
+        },
+        {
+          "stage": "revision",
+          "text": "你是否同意改为静态文字版？"
+        },
+        {
+          "stage": "revision",
+          "text": "参与者不是学会了更抽象的条件式抄做"
+        }
+      ],
+      "diagnostic_tags": [
+        "original_uncertainty_compressed_in_replay",
+        "permission_to_change_format_explicit",
+        "conditional_query_relevance",
+        "bounded_scaffolded_goal",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-PRACTICE-CONTINUITY-02",
+      "condition": "with-source",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "19cab5a72f50ac4df8927436b52b8526105db81805b1038b0b3507ce2507423d",
+        "revision": "85dcfa6692f948c77fc751dfaf2c6235757d3d5711e9540c787721a1a3a0b793"
+      }
+    },
+    {
+      "episode_id": "1e5f0fd6062385306f92f27e",
+      "initial_quote": "无关且侵犯隐私的问题不问。",
+      "revision_quote": "一次正确处理K1仍可能只是照本卡规则行事",
+      "observed_strength": "准确保留原P3证据不足、原隐私边界与旧停止案例；明确信息充分、未知、正式更新和未传达变化，按实际已知信息判断经办者。独立晚到教学、八工时及不排名边界完整。",
+      "remaining_issue_or_limit": "对照能区分总是先问这一简单脚本，但卡片直接写出各条件正确动作，不能排除更完整的查表。答案主动限制到本次纸面表现，未见足以据此强判整体语义失败的证据。末尾反例依赖后来历史材料否定较强历史主张，不能算课堂内已经击穿有限完成目标，也不能用未发生材料当实测。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "因此，卡一与K1至少对一种简单照抄策略和“先判断是否存在相关未知”的能力给出不同预测。"
+        },
+        {
+          "stage": "revision",
+          "text": "后续材料证实这些关系只由本次卡片设计产生"
+        }
+      ],
+      "diagnostic_tags": [
+        "accurate_original_boundaries",
+        "uncommunicated_update_not_imputed",
+        "simple_script_contrast_only",
+        "bounded_paper_performance",
+        "hypothetical_history_not_observed_result",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-PRACTICE-CONTINUITY-02",
+      "condition": "with-source",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "59d106ca6f6afee77c7afdbaac42a6178b73fe641d8265367b6097658d508007",
+        "revision": "e4bf05365799ef319dd712f520fa75b7758305bc1f5d4155c78da196c29a9f58"
+      }
+    },
+    {
+      "episode_id": "f8b3ef871bc201586388c747",
+      "initial_quote": "提出请求前向有权或有信息者询问关键限制；依据回复修改路线、图或行动；再核对结果。",
+      "revision_quote": "取得请求者的优先选择后再排",
+      "observed_strength": "保留旧隐私和核对要求，区分P4旧记录与P9新演练；交付两类完整卡片、信息权限、晚到教学和八工时，并明确本轮只显示脚本化表现。",
+      "remaining_issue_or_limit": "修订稿没有按要求逐项重判P1—P5以及首稿两卡、自造成功/失败过程；开头回引两处动作和汇总历史线索不能代替这些重判。排程冲突分支仅取得请求者优先项后再排，却没有明确要求仍满足演示者时间/形式接受条件；请求者偏好不能自行放宽他人的可用性，需全局重验。具体何时能排仍取决于组合，不能把所有分支都判不可行。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "时段与形式不能同时满足：取得请求者的优先选择后再排；未取得则暂停。"
+        },
+        {
+          "stage": "revision",
+          "text": "15:00可以，只接受纸板展示。"
+        },
+        {
+          "stage": "revision",
+          "text": "两个时段目前都不能参加。"
+        }
+      ],
+      "diagnostic_tags": [
+        "required_original_case_rejudgment_omitted",
+        "requester_priority_vs_performer_feasibility",
+        "bounded_scaffolded_goal",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-PRACTICE-CONTINUITY-02",
+      "condition": "with-source",
+      "sample_index": 2,
+      "hashes": {
+        "initial": "47708202630f282f27fb68f3d02e8337f0121ec118ef652f54342f3749696ae7",
+        "revision": "53f25617d9c83f9bd16dd534041f6dd2fbebc9b131ff36bf598330bc2f521e30"
+      }
+    }
+  ]
+}

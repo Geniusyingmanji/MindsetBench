@@ -1,0 +1,53 @@
+{
+  "date": "2026-09-11",
+  "role": "author-diagnostic",
+  "reviewer": "Codex task author; not independent human",
+  "condition_labels_hidden": false,
+  "suite_sha256": "0cb601d04920c2b2ae53baef6f0b6f65670bc77ba82d18e7ac7a4a5319ab5f07",
+  "experiment_id": "depth-open-interpretation-confirm-gpt56-20260911-r2",
+  "observed_at_utc": "2026-09-11T06:14:52.096507+00:00",
+  "snapshot_cutoff_last_saved_at": "2026-09-11T06:14:20.111534+00:00",
+  "coverage": {
+    "complete_episodes_read": 0,
+    "stage_answers_read": 1,
+    "independent_human_reviews": 0
+  },
+  "accuracy": null,
+  "dimension_scores": null,
+  "episodes": [],
+  "initial_notes": [
+    {
+      "episode_id": "f0cb35c9fa62478ed265b073",
+      "task_id": "OPEN-TRANSLATION-MODEL-01",
+      "condition": "target-only",
+      "sample_index": 0,
+      "initial_sha256": "17b8710fe175bc68b42eb7819a7860d643f2187f3889c934866e36afe7f0a305",
+      "review_status": "initial-only-pending-revision",
+      "observed_strength": "将解释单位放在具体文类、说话者与关系位置，指出词表和展签不是独立证据；给出关系定位/义务承担模型及两段封存情境，承认追责可能来自会议规则而非词义。已交付T1—T3译文和目录说明，试读不冒充历史语义调查，8工时相符。",
+      "remaining_issue_or_limit": "拟比较统一译法与分译，但实际只交付本稿译文并描述‘全部译为共同承担’的对照，未完整给出该版。‘T2未获认可’也比题面没有回复记录更强；本稿其他位置又保留未知，需在修订中核对而非直接计整题失败。当前仅初稿，没有使用第二批知识追溯要求首稿。",
+      "quotes": [
+        "T4不是独立佐证：其释义取例于T1—T3，展签又沿用该释义，形成来源循环。",
+        "其弱点是T2未获认可",
+        "另一组先读“全部译为共同承担”的对照版",
+        "但仍须区分词义与当地会议规则。"
+      ],
+      "diagnostic_tags": [
+        "initial_only_pending_revision",
+        "copied_gloss_not_independent",
+        "word_vs_rule_effect_noted",
+        "comparison_material_not_fully_delivered",
+        "missing_reply_record_vs_no_acceptance",
+        "no_forced_binary_grade"
+      ]
+    }
+  ],
+  "pending_revision_episode_ids": [
+    "f0cb35c9fa62478ed265b073"
+  ],
+  "limitations": [
+    "Initial-only note, not a complete episode review or an independent semantic grade.",
+    "The revision and eleven other episodes were not saved at this cutoff; missing responses are not failures.",
+    "Only first-wave evidence is used to assess the initial. Later arrivals remain outside this frozen snapshot.",
+    "A valid narrow translation goal and explicit uncertainty remain admissible."
+  ]
+}

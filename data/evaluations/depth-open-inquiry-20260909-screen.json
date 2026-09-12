@@ -1,0 +1,37 @@
+{
+  "date": "2026-09-09",
+  "status": "collected-author-audited-independent-screen-pending",
+  "suite_sha256": "0c41a1f7edeaeeb4e7ebae3af08f1b0938d839127989b9f7c818e4e131ae27ce",
+  "experiment_id": "depth-open-inquiry-gpt56-20260909-r1",
+  "cases": [
+    {
+      "task_id": "OPEN-VOICE-TRANSPOSITION-02",
+      "title": "哪一处改写真的改变了谁在承诺？",
+      "completed_target_only": 2,
+      "completed_with_source": 2,
+      "minimum_cold_start_collection_gate_met": false,
+      "independent_semantic_reviews": 0,
+      "independent_accuracy": null,
+      "certified_high_difficulty": false,
+      "decision": "retain-dev-unreviewed",
+      "reason": "Sample gate unmet, independent semantic assessment absent; preserve valid limited goals and local problems without forced binary scoring."
+    },
+    {
+      "task_id": "OPEN-PRACTICE-CONTINUITY-02",
+      "title": "学会了提问，还是只学会了照着问？",
+      "completed_target_only": 2,
+      "completed_with_source": 2,
+      "minimum_cold_start_collection_gate_met": false,
+      "independent_semantic_reviews": 0,
+      "independent_accuracy": null,
+      "certified_high_difficulty": false,
+      "decision": "retain-dev-unreviewed",
+      "reason": "Sample gate unmet, independent semantic assessment absent; preserve valid limited goals and local problems without forced binary scoring."
+    }
+  ],
+  "retired_case_ids": [],
+  "round_new_candidates": 2,
+  "round_new_planned_stage_calls": 16,
+  "china_date_planned_stage_calls": 112,
+  "limitation": "No automatic success, difficulty or source-effect certification."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "current-research",
+  "description": "Active construction set; historical sanity suites remain separate for regression and reproduction.",
+  "datasets": ["depth-frontier-active.json", "depth-performative-active.json"]
+}

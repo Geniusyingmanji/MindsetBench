@@ -1,0 +1,5 @@
+{
+  "name": "depth-performative2-frozen",
+  "description": "Two inverse-mechanism and performative-control development candidates; freeze before calibration.",
+  "datasets": ["../v1/depth-performative.yaml"]
+}

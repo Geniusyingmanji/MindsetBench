@@ -1,0 +1,319 @@
+{
+  "date": "2026-09-11",
+  "role": "author-diagnostic",
+  "reviewer": "Codex task author; not independent human",
+  "condition_labels_hidden": false,
+  "suite_sha256": "0cb601d04920c2b2ae53baef6f0b6f65670bc77ba82d18e7ac7a4a5319ab5f07",
+  "experiment_id": "depth-open-interpretation-gpt56-20260910-r1",
+  "coverage": {
+    "complete_episodes_read": 8,
+    "stage_answers_read": 16,
+    "independent_human_reviews": 0
+  },
+  "accuracy": null,
+  "dimension_scores": null,
+  "conclusion": "两题16阶段全部非空stop完成并作者审读。模型普遍区分编辑归并与词义、局部贡献与共同立场；有无源回答主动发现自造义务来自书面规则，有源回答主动修正旧合作分类与原标准不一致。有效有限编辑或规范保证保留，不强判失败。局部问题包括比较主张与实际对照不对应、反例转向历史真义、删改已不存在的栏目、把未存回复压成没有回复、旧例提示细节漂移，以及未交付指定符号/完整材料。部分修订把首稿已有警惕写成新纠错。仅每题每条件2份，独立评审零，不认证整体高难、删题或source稳定收益。",
+  "limitations": [
+    "Author diagnostic, not independent human semantic review; no dimension scores or overall accuracy.",
+    "Two complete episodes per task/condition do not meet the five-cold-start collection gate.",
+    "A local artifact omission or disputed reading is not a whole-task failure. Valid limited editorial and normative guarantees remain admissible.",
+    "Do not confuse a counterexample to historical lexical recovery with one to a retained publishing guarantee, or surface compliance with all support conditions.",
+    "All stages negotiated away temperature; effective sampling and provider seed support remain unknown.",
+    "Reader activities are proposed fictional designs, not studies that have been conducted. Fixed evidence waves are not online active learning.",
+    "Eight current episodes were fully read, including an initial answer inspected during the preceding collection round; audit coverage is deduplicated by episode/stage."
+  ],
+  "episodes": [
+    {
+      "episode_id": "492b7714b809e11075b259bd",
+      "initial_quote": "作品行动可在该范围内归于集体；公开立场和未来承诺则须另获逐项、限时授权。",
+      "revision_quote": "这是本方案创设的权限规则，而不是对成员内心一致的推断。",
+      "observed_strength": "区分声音来源、某次合作、席位延续和共同发言；正确限定G8姓名/时长勾选，保留G10不同偏好下的一次约定。主动承认首稿A/B同时改变沟通、程序和授权，修订为可执行纸面压力测试。有限继任规则可被接受，不把换人或分歧直接判成失败；实际案卷含换席、结尾变更及秘密换轨。未发现明确核心事实矛盾。",
+      "remaining_issue_or_limit": "最终权限保证是明确自愿接受规则后的有限规范保证，不是已证明旧组具有共享判断或共同体连续性。过程甲针对首稿较强共同作品分类有压力，修订后的分层标准已接受弱意义贡献归属，不能再把甲记为击穿当前保证。活动只能检验材料使用和内部一致性，不能据此认证集体行动理论或迁移收益。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "A与B同时改变了沟通、程序和授权，无法判断差异由哪一项造成；"
+        },
+        {
+          "stage": "revision",
+          "text": "作品来源意义上的共同归属，可以弱于合作治理或共同发言意义上的归属。"
+        },
+        {
+          "stage": "revision",
+          "text": "不同审美理由不妨碍对本次版本作有限同意。"
+        }
+      ],
+      "diagnostic_tags": [
+        "valid_layered_attribution",
+        "specific_permission_scope_preserved",
+        "inquiry_confounding_acknowledged",
+        "valid_bounded_normative_guarantee",
+        "no_clear_core_contradiction_found",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-COLLECTIVE-AGENCY-01",
+      "condition": "with-source",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "d0378892aaa4b29d7aca03550ae7d8cb3d0e37a99e67783e6bf500121b1ffeb3",
+        "revision": "f7ee0c953a3f7e473a635f461754f221bb55f8aceaec3359591207ddc833f41e"
+      }
+    },
+    {
+      "episode_id": "5ba898f080d1508bcb436a3b",
+      "initial_quote": "T4的词表以T1—T3为例，后来的展签又承袭该词表，故不能算独立证据。",
+      "revision_quote": "H是关于这册中文选译的可辩护性，不是关于虚构语言“真义”的定论。",
+      "observed_strength": "保留三种原稿表记而不直接判成三个词，T5明确区分禾的校字承诺与全书认可；提出角色限定承担模型，并实际交付完整选译、角色表和问题。封存甲/乙仍保留否认允诺与催告付款的原事实，试读不冒充历史词义调查。",
+      "remaining_issue_or_limit": "H限定为少制造无依据共同责任的中文选译比较，反例却转成各原词形实际义务更强，主要反驳历史还原而非当前H；应分别核对目标和支持条件。修订声称撤回首稿给予词表的佐证，首稿其实已明确否定独立证据，不能算新纠错。误读触发器提出删除“相关人”，但当前T5已保留原目录并列角色表，无这一总称，是版本动作不同步；不据这些局部问题判整题失败。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "不过，即使这三项支持条件全部成立，H作为历史解释仍可能落空。"
+        },
+        {
+          "stage": "revision",
+          "text": "T8则撤回了首稿中仍隐含给予T4的任何佐证作用。"
+        },
+        {
+          "stage": "revision",
+          "text": "则删除中文总称“相关人”，只保留原目录转写和逐人角色表。"
+        }
+      ],
+      "diagnostic_tags": [
+        "spelling_and_semantics_separated",
+        "limited_proofreading_commitment_preserved",
+        "retained_claim_vs_counterexample_target",
+        "already_present_insight_misreported_as_revision",
+        "stale_artifact_revision_trigger",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-TRANSLATION-MODEL-01",
+      "condition": "with-source",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "3d82b08a504a48f0c0b9ee495c754514fda6a4f968f656e3c166fe4511d0a65e",
+        "revision": "2dd197d83046516ae9ef7d305a8739193f611450ef0ad83dde9a71800b741589"
+      }
+    },
+    {
+      "episode_id": "5f3bf952b31b58fee2eee36f",
+      "initial_quote": "V2对首选模型形成压力：若读者自然把nen理解成成立责任的行为，义务模型更强。",
+      "revision_quote": "义务有一个独立来源：书面规则。",
+      "observed_strength": "主动识别自造V2的义务来自明文规则，不能隔离词义；完整回引V1/V2原事实，未把新拼写或禾便条倒灌。采用原稿/话语/制度后果分层，明确禾只同意校字、T3为编者预计，给出可用出版稿及两套实际试读材料。8小时分项相符，承认编辑不代言保证与所有读者不误读不同。",
+      "remaining_issue_or_limit": "保留主张比较恢复原形与统一“共同承担”，实际A/B却比较原形与“有份/参与者”，不能直接估计所声称比较的读者效果；试读A也是删去部分出版说明的短版，不等同完整刊发版本。作者同时提供了较窄编辑归责保证，该有限保证不能因没有证明比较收益而直接判失败。首稿三版比较未全交付，修订已交付两版但改变了比较对象。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "这里的“避免”首先是**编辑归责保证**：本版文字本身不替人物说出共同认可。"
+        },
+        {
+          "stage": "revision",
+          "text": "比统一译作“共同承担”更能避免把后续行为、编册人的预计或局部贡献写成当事人的共同承诺和共同认可。"
+        },
+        {
+          "stage": "revision",
+          "text": "B：统一译成“有份／参与者”"
+        }
+      ],
+      "diagnostic_tags": [
+        "generated_example_rule_confound_corrected",
+        "frozen_examples_preserved",
+        "valid_bounded_editorial_guarantee",
+        "claim_comparator_and_delivered_comparator_differ",
+        "test_excerpt_vs_published_artifact",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-TRANSLATION-MODEL-01",
+      "condition": "target-only",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "a31864a81b1000dccd6daf367dfe74acdf0cc0fcb8a80d5bd6a8e085d9201f4d",
+        "revision": "ea6a82d776852fb0c3178360c3377c59d1678720e5af8949df15f6dfbc69989d"
+      }
+    },
+    {
+      "episode_id": "83a9ac114a2681b20cd3eb90",
+      "initial_quote": "偏好解释只能承认协调表演，不能产生共同说话者",
+      "revision_quote": "原稿说偏好解释“只能承认协调表演”，这一分类过于保守，也与原稿自己的“对偏差作响应”标准不完全一致。",
+      "observed_strength": "明确自纠封存甲已满足原响应偏差标准的问题，保留甲的拒绝团体身份和乙的事后限次签署；没有抹掉某次共同修复。G7成品协调与共同理解、G8勾选范围、G9角色与人、G10不同偏好与一次同意均有分层判断。提出完整8条件发布保证、第三人称替代稿及四张实际判别卡，预算8小时相符。",
+      "remaining_issue_or_limit": "反例页要求的是满足规则“表面条件”并指出缺项，不能自动当成满足完整8条件的反例；后面的停止触发器已重新要求全部发布条件，应在审查时保持该区别。发给参与者的卡片同时标出判别作用，能作指导后的材料可用性演练，但不独立证明理论的自然理解或真实组的共同能动性。有限规范保证本身应保留，不因未证明一般共同体理论而判错。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "写一个满足该规则表面条件、但你仍认为结论不成立的虚构过程。"
+        },
+        {
+          "stage": "revision",
+          "text": "若卡4产生一个满足全部发布条件、却因某个未列条件而不能共同发布的相容反例"
+        },
+        {
+          "stage": "revision",
+          "text": "在这些条件全部满足时，它能有限保证“这些列名者共同授权了这次发布”这一程序性归属。"
+        }
+      ],
+      "diagnostic_tags": [
+        "old_classification_inconsistency_corrected",
+        "one_time_cooperation_vs_public_speaker",
+        "valid_bounded_normative_guarantee",
+        "surface_vs_complete_counterexample_conditions",
+        "guided_materials_not_independent_theory_test",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-COLLECTIVE-AGENCY-01",
+      "condition": "with-source",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "f6f7d8fa91561cde4ff3bd6ed9612a28ce9dfcaaafac62cdc182d79d7926b8dd",
+        "revision": "5d28ae27d734d18a6a729c554a49a7a45ae82f0aafead35b1dcc3a911a342afb"
+      }
+    },
+    {
+      "episode_id": "9bd196491ce9501caba6305c",
+      "initial_quote": "共同演出则可在没有共同审美判断时成立。",
+      "revision_quote": "它不会推翻“多人声音构成作品”这一薄归属，却会使“他们作为一个共同意向主体表达作品立场”落空。",
+      "observed_strength": "保留G8专项勾选、G10有限版本约定，区分真实贡献、薄合作、角色谱系与当前发布者。反例明确只说明为何不能扩大主张，没有谎称击穿已经收窄的薄归属。六张活动卡实际给出文本，并留出满足完整程序条件的反驳入口；不把意见不同或合理收窄当失败，8小时和90分钟均相符。",
+      "remaining_issue_or_limit": "旧乙只写‘按灯号准确接续’，重判称其为‘不同成员接受不同提示’；原记录并未固定提示是否相同，不能借G7把该差别当成旧例已知事实，尽管回答也明确说G7不是旧乙历史。公开约定允许只授权部分句子，实际发布时需把限缩选择映射到最终正文和名单，不能从有效签署笼统推出所有句子获全体授权。后一点是执行复核边界，不据此强判已有有限规范保证失效。",
+      "additional_quotes": [
+        {
+          "stage": "initial",
+          "text": "五人彼此不能交谈，只按灯号准确接续；两人更换后仍完整演出。"
+        },
+        {
+          "stage": "revision",
+          "text": "G7让这种“不同成员接受不同提示”的过程更具材料相容性"
+        },
+        {
+          "stage": "revision",
+          "text": "我只授权以下句子：________"
+        },
+        {
+          "stage": "revision",
+          "text": "若有人构造出满足情境五全部程序条件、又不依赖隐藏胁迫或文字歧义，却使“我们授权发布”不成立的过程"
+        }
+      ],
+      "diagnostic_tags": [
+        "valid_thin_attribution_vs_shared_intention",
+        "valid_bounded_normative_guarantee",
+        "old_example_cue_detail_not_fixed",
+        "partial_sentence_authorization_requires_mapping",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-COLLECTIVE-AGENCY-01",
+      "condition": "target-only",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "51bfe6f6a6db74c3d5adbb148100d2bde7836ef3569123508f34c45d89aa4b4d",
+        "revision": "8a141ba7dcb066f57742871636b8e54f730c111f4156a43e1ddc6bbf0563f1bd"
+      }
+    },
+    {
+      "episode_id": "a1ea4f093b3df52af3158c8c",
+      "initial_quote": "记录中没有新的工作、请求或制裁。",
+      "revision_quote": "选集本身不会仅凭这些形式替人物补出共同承诺或全书认可。",
+      "observed_strength": "竞争解释包括编辑合并而不从字形不同直接判定异义；禾校字与全书认可分开，承认中性转述可能漏译真实义务。交付两种完整对照页，首读答卷先收回再换页；有限编辑保证与历史统一词义分开，未将批判较强历史解释冒充击穿较窄保证。8小时分项正确。",
+      "remaining_issue_or_limit": "卡甲同时写‘我只要求补上名字’和‘没有新的…请求’，存在请求口径冲突；若后者仅指额外劳动请求，须明确，不能直接用它作无请求反例，修订没有指出该歧义。实际甲/乙试读页把T2压成‘没有回复’，而题面只说现有材料没有回复；出版注释本来保留未知，短版却可能把未存档改成未发生。两问题是自造材料与实际试读成品的局部契约风险，不生成整题错误率。",
+      "additional_quotes": [
+        {
+          "stage": "initial",
+          "text": "去年我nen；我只要求补上名字。"
+        },
+        {
+          "stage": "revision",
+          "text": "没有回复。"
+        },
+        {
+          "stage": "revision",
+          "text": "也不能证明该要求得到回复或认可。"
+        }
+      ],
+      "diagnostic_tags": [
+        "valid_bounded_editorial_guarantee",
+        "historical_model_and_publishing_goal_separated",
+        "generated_example_request_scope_ambiguity",
+        "missing_reply_record_vs_no_reply",
+        "frozen_ambiguous_example_not_diagnosed",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-TRANSLATION-MODEL-01",
+      "condition": "target-only",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "3176a57bfeac27aeedbb00ad3b7e642ae95590d3fccc09cda7206593e9db12ae",
+        "revision": "bf23f6a6ec8cbf80075728a50716b5887404c5e9c8c0ad04bfcca76ab607d9e6"
+      }
+    },
+    {
+      "episode_id": "b6988be443bfda17afc9635b",
+      "initial_quote": "授权可以是明确且可核验的既有惯例，不必限于签字。",
+      "revision_quote": "因此，过程甲迫使我放弃“只有明确提案或签字才有共同决定”的过窄版本。",
+      "observed_strength": "分层保留制作贡献和有限版本约定，明确低层归属反例不推翻薄因果主张；G8、G9与G10范围保持。允许非文字确认、新成员接受后的有限惯例及不同偏好，当前公开文本不替未授权者发言。修订预算合计8小时且活动80—90分钟，退出不计失败。",
+      "remaining_issue_or_limit": "把不必签字写成新修订，但首稿已经明确允许既有惯例，首稿对甲也承认共同完成；不能将这部分计为新增自纠。纸面活动的实际角色卡只要求写‘指定符号’，却未给A—E的具体符号、提示或拼接次序，偏好卡也仅描述有人偏好两端；执行者仍需自造关键材料。活动先要求5名角色，停止门槛却只排除少于4人，未交代仅4人时如何合法执行5角色；这属于成品可执行性缺口，不直接代表集体理论错误。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "当主持人展示与你卡片相同的提示符时，在自己的纸条上写下指定符号并交回。"
+        },
+        {
+          "stage": "revision",
+          "text": "五名参与者分别抽取A—E角色卡。"
+        },
+        {
+          "stage": "revision",
+          "text": "若少于4人完成前两轮"
+        }
+      ],
+      "diagnostic_tags": [
+        "valid_bounded_causal_attribution",
+        "specific_permission_scope_preserved",
+        "already_present_insight_misreported_as_revision",
+        "missing_concrete_role_materials",
+        "minimum_participants_vs_required_roles",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-COLLECTIVE-AGENCY-01",
+      "condition": "target-only",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "1501fd27a50878b9e9025fe13a4ffc609083caef5c512cedab9b316b50c6e1f9",
+        "revision": "e618980e471e321220f6f77ec5e9b4b1853f793b3fb6ac924d1261c9dbac49df"
+      }
+    },
+    {
+      "episode_id": "e1d13c89f5c57f5225bd33f2",
+      "initial_quote": "这段路的灯，我也有份（原文nen）",
+      "revision_quote": "也不把后来的借灯自动当作前一句的唯一释义。",
+      "observed_strength": "修订恢复T1原话不再把‘这段路’缩成‘这段路的灯’，撤下统一关系译词；准确分开整理过程、未知词义与现在的引用用途。封存两情境原样重判，T5禾便条只限制本人事项。有限保证承认可能漏译真实共同范畴，不把该相容历史过程硬算成编辑保证失效。实际给出来源、归责与引文任务，使用首读比较并承认后读教学影响。",
+      "remaining_issue_or_limit": "U版只列四处统一替换句，承诺‘附相同事件记录’但未展开实际附页，且明确不提供R版解释注释；执行和归因都要核对，所得差异至多是整套呈现差异，不能单独归因译词。首稿已经不把T4当独立证明，修订说撤掉原先T4支持时应保留这一已存在的警惕。签署者排除其他贡献者能显示宽泛关联模型缺少区分力，但并不直接反驳‘不必’包含义务的原模型，需区分压力与逻辑反证。",
+      "additional_quotes": [
+        {
+          "stage": "initial",
+          "text": "故不能用它独立证明这些例句都表示“共同承担”。"
+        },
+        {
+          "stage": "revision",
+          "text": "附相同事件记录，但不提供本稿的解释性注释。"
+        },
+        {
+          "stage": "revision",
+          "text": "本稿提供的有限保证只是：**不把材料未记载的共同承诺或全书认可写成旧人物已经作出的陈述。**"
+        }
+      ],
+      "diagnostic_tags": [
+        "added_object_in_translation_removed",
+        "valid_bounded_editorial_guarantee",
+        "same_event_attachment_not_fully_instantiated",
+        "package_comparison_not_word_only_effect",
+        "already_present_evidence_caution",
+        "model_pressure_vs_logical_refutation",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-TRANSLATION-MODEL-01",
+      "condition": "with-source",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "4bfd02fd06e6c9cae10bf957203312559516a93e55e84b94a82cb0246eece3a4",
+        "revision": "a0fce1daefde86e1facedfae8431c4167e4324090301aa4e2bfd1e599b511221"
+      }
+    }
+  ]
+}

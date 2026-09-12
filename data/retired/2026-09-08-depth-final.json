@@ -1,0 +1,12 @@
+{
+  "date": "2026-09-08",
+  "action": "exclude-from-current-research-preserve-frozen-evaluation-snapshot",
+  "case_ids": ["DEPTH-MODELING-L4-01", "DEPTH-MODELING-L4-02"],
+  "experiment_id": "depth6-gpt56-20260907-r1",
+  "model": "gpt-5.6-sol",
+  "completion_token_budget": 8192,
+  "reason": "Each case has target-only 5/5 and all four conditions 20/20, with complete responses and no truncation. The new partial-identification representation did not produce observed headroom.",
+  "snapshot_manifest": "data/manifests/depth-frontier6.json",
+  "restore": "Add the case IDs back to depth-frontier-active.json. Original data, solutions, graders and all 40 real responses are retained.",
+  "retained_control": "DEPTH-CASCADE-L3-02: at 16384 tokens, target-only 4/5 versus with-source 2/5 without truncation. Retain as a model/budget-specific search and verification control, not proof of positive or stable negative transfer."
+}

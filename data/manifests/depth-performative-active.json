@@ -1,0 +1,6 @@
+{
+  "name": "depth-performative-active",
+  "description": "GPT-5.6 development-screened: reset case 3/5 in each main condition; persistent-state case 0/5 with genuine suboptimal policies. Retain both; no held-out or positive-transfer claim.",
+  "datasets": ["depth-performative2.json"],
+  "case_ids": ["DEPTH-PERFORMATIVE-L4-01", "DEPTH-PERFORMATIVE-L4-02"]
+}

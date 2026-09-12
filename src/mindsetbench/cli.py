@@ -57,6 +57,11 @@ def build_parser() -> argparse.ArgumentParser:
     )
     validate_cards.add_argument("cards")
     validate_cards.add_argument("dataset")
+    validate_cards.add_argument(
+        "--allow-partial",
+        action="store_true",
+        help="audit seed families without requiring L0-L4 coverage",
+    )
 
     audit = subcommands.add_parser(
         "audit", help="audit transfer-design invariants beyond the data schema"
@@ -115,6 +120,7 @@ def build_parser() -> argparse.ArgumentParser:
         ],
     )
     run.add_argument("--samples-per-item", type=int, default=1)
+    run.add_argument("--seed", type=int, default=0)
     run.add_argument("--temperature", type=float, default=0.0)
     run.add_argument("--max-output-tokens", type=int, default=2048)
     run.add_argument("--concurrency", type=int, default=4)
@@ -193,7 +199,7 @@ def _cmd_validate(args: argparse.Namespace) -> int:
 def _cmd_validate_cards(args: argparse.Namespace) -> int:
     cards = load_schema_cards(args.cards)
     cases = load_cases(args.dataset)
-    report = validate_schema_cards(cards, cases)
+    report = validate_schema_cards(cards, cases, require_complete_levels=not args.allow_partial)
     for issue in report.issues:
         subject = f" [{issue.case_id}]" if issue.case_id else ""
         print(f"{issue.severity.value.upper()} {issue.code}{subject}: {issue.message}")
@@ -318,6 +324,7 @@ def _cmd_run(args: argparse.Namespace) -> int:
         model=args.model,
         conditions=[Condition(value) for value in args.conditions],
         samples_per_item=args.samples_per_item,
+        seed=args.seed,
         temperature=args.temperature,
         max_output_tokens=args.max_output_tokens,
         concurrency=args.concurrency,

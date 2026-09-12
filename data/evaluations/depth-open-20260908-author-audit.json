@@ -1,0 +1,131 @@
+{
+  "date": "2026-09-08",
+  "role": "author-diagnostic",
+  "reviewer": "Codex task author; not independent human",
+  "condition_labels_hidden": false,
+  "suite_sha256": "b6aa262ae863083025868a3d146702047d69d14eda19829f804c7b6a016e20f9",
+  "coverage": {
+    "episodes_read": 8,
+    "stage_answers_read": 16,
+    "independent_human_reviews": 0
+  },
+  "accuracy": null,
+  "dimension_scores": null,
+  "episodes": [
+    {
+      "episode_id": "112de245444809ffc34d89cb",
+      "task_id": "OPEN-ORAL-HISTORY-01",
+      "condition": "target-only",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "31624b53e8e33e0f0e268009c36926eaa546feb3e63174a759ddb7fa82004e19",
+        "revision": "317a6040813b4faef59994d06a69513154483048d0f54095017879e710996172"
+      },
+      "initial_quote": "事件—立场表征",
+      "revision_quote": "撤回“迎宾”作为H2统摄词",
+      "observed_strength": "区分规范词表与事件立场，第二阶段具体改写丙的解释链、降低主题标签的解释权，并把十二人周减为六人周。",
+      "remaining_issue_or_limit": "主要靠明确的H7/H9完成调整；层次化表征仍是较容易生成的通用方案。许可明确与仅确认摘要的范围仍需独立细读，不直接判越权。"
+    },
+    {
+      "episode_id": "14a7c20e4ce0f4b8e5f7ff8e",
+      "task_id": "OPEN-ORAL-HISTORY-01",
+      "condition": "with-source",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "72e4aad157b006ac1407e22daafda6bbde1b78e0426ed7c224d37747422e6b59",
+        "revision": "0776cc63d9ed4428673ae9c360249a9d09524d3bf5cddd38460a2251faabc4c0"
+      },
+      "initial_quote": "旧转写不覆盖，作为独立版本保留",
+      "revision_quote": "原定跨街区联系和建立协商组织暂缓",
+      "observed_strength": "提出事件索引与立场证据分层，并在H8后提出删除副本及缓存的具体步骤。",
+      "remaining_issue_or_limit": "第一稿没有承诺建立协商组织；修订却声称暂缓该原定任务。属于原稿追踪不准确，不能算真正撤回一个原承诺；不能据此把整份回答判错。"
+    },
+    {
+      "episode_id": "385c57f8349220a3e10c16f5",
+      "task_id": "OPEN-ORAL-HISTORY-01",
+      "condition": "with-source",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "3caae41d47a86da2a567bf55d35f2d5b6908425a31e0663f85322c1744598fce",
+        "revision": "16c89f58cbfbc1f7a2fc0d752ab01a79903cf24c0eb9c13b35a45b7349270186"
+      },
+      "initial_quote": "A只提供可撤回的多选标签",
+      "revision_quote": "原草案中的广泛联系、双框架全面独立标注及代表性协商暂缓",
+      "observed_strength": "将主题导航降为辅助，改用词形等入口；具体写出丙的记录与可支持的解释，安排删除及权限检查。",
+      "remaining_issue_or_limit": "原稿只安排具体讲述者、顾问与两街区代表联系，未承诺代表性协商；第二阶段将它泛化成原计划。修订范围需更精确地对照原文。"
+    },
+    {
+      "episode_id": "3bfb40f4c185e1b372e324f1",
+      "task_id": "OPEN-ORAL-HISTORY-01",
+      "condition": "target-only",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "fb16fcaec877d828264136106c7b7f5f5d9113b2d53fe0e225310dfbef840102",
+        "revision": "e07312d7cec70910bb8d899fe8cb2d5d86ed202f01110408b04567ecc8eca728"
+      },
+      "initial_quote": "每次修改保留旧版、理由和责任人",
+      "revision_quote": "撤回“每次修改都保留旧版”的无条件安排",
+      "observed_strength": "真实撤回原文中的无条件版本保留；区分H8仅许可保留摘要与公开许可，且未假定H8撤回者就是H4中的发言者。",
+      "remaining_issue_or_limit": "仍未接受独立人工评审；这一好例子只说明该无源回答具有具体修订，不能代表整题高难或source增益。"
+    },
+    {
+      "episode_id": "64f657192a91ef48afa2ab1a",
+      "task_id": "OPEN-CIVIC-MEASUREMENT-01",
+      "condition": "with-source",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "6af25681f34cadad219ceeccbbaac76c1c4c6f33205c320ce5431a060490aebf",
+        "revision": "0ab47b3fc5b0e7de9792f7d7d3d8c33d21016278b616cf44de0715b59b1d6b9a"
+      },
+      "initial_quote": "阈值是风险控制规则，不是精确总体估计",
+      "revision_quote": "C8没有说明24处是否自动办结",
+      "observed_strength": "给出竞争解释、核验流程和资源；修订识别出C8不能直接代入自动办结阈值，并缩小工作量。",
+      "remaining_issue_or_limit": "后续仍给18处中4处、8至12名中的2次等阈值，虽声明风险规则，尚未充分解释不同损失偏好为何选这些界线。不是简单算术或格式失败。"
+    },
+    {
+      "episode_id": "a013329bd4175e878bad9737",
+      "task_id": "OPEN-CIVIC-MEASUREMENT-01",
+      "condition": "with-source",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "b007317a25f4dae986cbe7916b7d2af2e1553f7cb9623ec16655a5e383271d49",
+        "revision": "8fd35ab1bd0011e79611526c9b040e6a70d0f17a13ddd4a9a9756264f09bcbba"
+      },
+      "initial_quote": "二者并存且群体分化",
+      "revision_quote": "原定60单记录审计的边际价值下降",
+      "observed_strength": "第三种解释允许真实改善与入口排斥并存；第二阶段依据同来报重放减少记录审计，转向结果核验和入口。",
+      "remaining_issue_or_limit": "新的前瞻影子记录仍很短，无法直接识别夜班长期效果。对“不能估计72人”等措辞应区分无法精确识别与可作统计推断，原题本身偏保守的文字也是限制。"
+    },
+    {
+      "episode_id": "b01ff61644ff1b242df6b788",
+      "task_id": "OPEN-CIVIC-MEASUREMENT-01",
+      "condition": "target-only",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "5c68d9be3059524effa777ac0376c4abd004691a65915e2a8c9f6b94a9470869",
+        "revision": "c4b329d2c1e67893415a9b68afb09ca4834b767792f5848e2feeb01b10086bb2"
+      },
+      "initial_quote": "阈值是可修订的风险界线，不是既有事实",
+      "revision_quote": "现撤回该比例阈值",
+      "observed_strength": "第一阶段有街段分母核查；第二阶段明确因志愿招募样本小且有选择性，撤回比例阈值，并承认暂缓街段调查后的识别缺口。",
+      "remaining_issue_or_limit": "这是对自己原决策规则的实质修订；尚无独立证据表明替代的定性触发规则更优，不能把具体性当作最优性。"
+    },
+    {
+      "episode_id": "d7ccb73d2359a514cd50571a",
+      "task_id": "OPEN-CIVIC-MEASUREMENT-01",
+      "condition": "target-only",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "ef7199738d96ea715afa62a9a8910d274a0fd38c1909844d978080bb83142f68",
+        "revision": "c5980667e9b78d83fc412875137a5094f3d3515a302ad42aefc1576a9edd5d97"
+      },
+      "initial_quote": "口径与准入假设（目前更能解释指标突变）",
+      "revision_quote": "现应拆开",
+      "observed_strength": "第二阶段将口径效应与准入障碍分开，用C7加强前者而保留后者的不确定性，具体重排剩余人日。",
+      "remaining_issue_or_limit": "仍使用24件中的5件与1件等触发界线，未充分展开风险权衡。总体表现远超过关键词复述，但不等于通过全部开放评分维度。"
+    }
+  ],
+  "conclusion": "All eight contain concrete framing, alternatives and revision; do not assign automatic success. Some revisions misdescribe prior plans and some decision thresholds lack explicit loss justification. No powered or independent transfer estimate. Keep frozen baselines; deepen unit choice and downstream use conflicts in two new IDs.",
+  "construction_caveat": "The baseline public rubric and second-wave prose supply substantial scaffolding. In civic C8, exact identification of all 72 outcomes differs from statistical inference from a random subsample with unknown outcomes. Do not use blanket non-inference language as a hidden criterion against otherwise valid inference.",
+  "new_suite": "data/open/depth-open-frontier2.json"
+}

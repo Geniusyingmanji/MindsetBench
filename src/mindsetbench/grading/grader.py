@@ -28,6 +28,11 @@ def grade_response(
     *,
     require_marker: bool = True,
 ) -> GradeResult:
+    if gold.evaluation is not None:
+        from mindsetbench.grading.artifact import extract_artifact_answer, grade_artifact
+
+        extracted, error = extract_artifact_answer(model_output, require_marker=require_marker)
+        return grade_artifact(gold, extracted, error)
     expected_part_count = len(gold.target_answer.parts)
     extracted, parse_error = extract_answer(model_output, require_marker=require_marker)
     if extracted is None:

@@ -1,0 +1,20 @@
+{
+  "date": "2026-09-07",
+  "restore_from_commit": "8ebc0356bd353d75e20fe929d9e8dff0524f4909",
+  "reason": "GPT-5.6-sol target-only 18/18; saturated boundary classification and shallow adaptive planning. Replaced in active research by semantic plan/model synthesis tasks.",
+  "evidence": "docs/far50-calibration-report.md",
+  "removed_files": [
+    "data/v1/far-hard-boundary-seeds.yaml",
+    "data/manifests/far-hard-boundary-seeds.json",
+    "src/mindsetbench/verification/far_hard_boundary_seeds.py",
+    "tests/test_far_hard_boundary_seeds.py"
+  ],
+  "case_ids": [
+    "FAR-HARD-BOUNDARY-INFO-L4-01",
+    "FAR-HARD-BOUNDARY-COMMIT-L4-01",
+    "FAR-HARD-DIAG-ARCHIVE-L3-01",
+    "FAR-HARD-BOTTLENECK-L4-01",
+    "FAR-HARD-BOUNDARY-ABSENCE-L4-01",
+    "FAR-HARD-DIAG-COALITION-L4-01"
+  ]
+}

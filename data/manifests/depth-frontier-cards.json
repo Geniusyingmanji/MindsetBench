@@ -1,0 +1,9 @@
+{
+  "schema_card_files": [
+    "../schema_cards/far-threshold-cascade-v1.yaml",
+    "../schema_cards/far-horizon-exploration-v1.yaml",
+    "../schema_cards/depth-partial-identification-v1.yaml",
+    "../schema_cards/depth-abductive-inquiry-v1.yaml",
+    "../schema_cards/depth-performative-inquiry-v1.yaml"
+  ]
+}

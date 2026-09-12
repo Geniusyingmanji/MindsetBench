@@ -7,6 +7,7 @@ from typing import Any
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 from mindsetbench.models.answer import AnswerSpec
+from mindsetbench.models.evaluation import ArtifactEvaluation
 
 
 class Split(StrEnum):
@@ -31,6 +32,62 @@ class Paradigm(StrEnum):
     P9 = "P9"
 
 
+class DifficultyBand(StrEnum):
+    """Empirical target difficulty, independent from the L0--L4 distance axis."""
+
+    D0 = "D0"
+    D1 = "D1"
+    D2 = "D2"
+    D3 = "D3"
+    D4 = "D4"
+    D5 = "D5"
+
+
+class DifficultyDriver(StrEnum):
+    STRUCTURE_RECOVERY = "structure-recovery"
+    COMPOSITION = "composition"
+    SEARCH = "search"
+    PARTIAL_OBSERVABILITY = "partial-observability"
+    STATEFUL_INTERACTION = "stateful-interaction"
+    ROBUST_OPTIMIZATION = "robust-optimization"
+    OPEN_GENERATION = "open-generation"
+
+
+class DifficultyCalibrationStatus(StrEnum):
+    UNCALIBRATED = "uncalibrated"
+    SCREENED = "screened"
+    CALIBRATED = "calibrated"
+
+
+class DifficultySpec(BaseModel):
+    """Difficulty intent plus its empirical calibration state.
+
+    ``intended_band`` is a construction target, never a measured result.  A benchmark
+    report should use ``calibrated_band`` only after the preregistered screen has run.
+    """
+
+    model_config = ConfigDict(extra="forbid")
+
+    family: str = Field(min_length=1)
+    intended_band: DifficultyBand
+    drivers: list[DifficultyDriver] = Field(min_length=1)
+    source_role: str = Field(min_length=1)
+    success_criterion: str = Field(min_length=1)
+    depth_steps: list[str] = Field(default_factory=list)
+    calibration_status: DifficultyCalibrationStatus = DifficultyCalibrationStatus.UNCALIBRATED
+    calibrated_band: DifficultyBand | None = None
+
+    @model_validator(mode="after")
+    def keep_calibration_state_consistent(self) -> DifficultySpec:
+        has_band = self.calibrated_band is not None
+        is_calibrated = self.calibration_status == DifficultyCalibrationStatus.CALIBRATED
+        if has_band != is_calibrated:
+            raise ValueError(
+                "calibrated_band must be present exactly when calibration_status is calibrated"
+            )
+        return self
+
+
 class Source(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
@@ -47,6 +104,7 @@ class Target(BaseModel):
     problem: str
     answer: AnswerSpec
     answer_format: str | None = None
+    evaluation: ArtifactEvaluation | None = None
     answer_type: str = "string"
     tolerance: Decimal | None = None
     tolerance_note: str | None = None
@@ -156,6 +214,7 @@ class CasePromptView(BaseModel):
     lure: Lure | None
     chain: str | None
     hop: int | None
+    response_mode: str = "parts"
 
 
 class CaseGoldView(BaseModel):
@@ -165,6 +224,7 @@ class CaseGoldView(BaseModel):
     target_answer: AnswerSpec
     copy_probe_answer: AnswerSpec | None
     lure_answer: AnswerSpec | None
+    evaluation: ArtifactEvaluation | None = None
 
 
 class Case(BaseModel):
@@ -194,6 +254,7 @@ class Case(BaseModel):
     method: str | None = None
     derivation: Any | None = None
     history_note: Any | None = None
+    difficulty: DifficultySpec | None = None
 
     @model_validator(mode="after")
     def fill_compatibility_defaults(self) -> Case:
@@ -226,6 +287,7 @@ class Case(BaseModel):
             lure=self.lure,
             chain=self.chain,
             hop=self.hop,
+            response_mode="json-artifact" if self.target.evaluation else "parts",
         )
 
     def gold_view(self) -> CaseGoldView:
@@ -234,4 +296,5 @@ class Case(BaseModel):
             target_answer=self.target.answer,
             copy_probe_answer=self.copy_probe.answer if self.copy_probe else None,
             lure_answer=self.lure.answer if self.lure else None,
+            evaluation=self.target.evaluation,
         )

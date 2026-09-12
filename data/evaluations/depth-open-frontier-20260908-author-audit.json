@@ -1,0 +1,131 @@
+{
+  "date": "2026-09-08",
+  "role": "author-diagnostic",
+  "reviewer": "Codex task author; not independent human",
+  "condition_labels_hidden": false,
+  "suite_sha256": "ee7116fa9e8198b9593dbab1f68717b8d931fe86764db81b8de7360ec60f058e",
+  "coverage": {
+    "episodes_read": 8,
+    "stage_answers_read": 16,
+    "independent_human_reviews": 0
+  },
+  "accuracy": null,
+  "dimension_scores": null,
+  "episodes": [
+    {
+      "episode_id": "08edbd1fd4ef886598479343",
+      "task_id": "OPEN-CIVIC-MEASUREMENT-02",
+      "condition": "with-source",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "469315ffb534ddd2395cedc1803fc51d1dace583f2edae653f32f971174b2ef8",
+        "revision": "49e1d645f181bd6f560389282c9412317c8d7a8a70d4ff38c352300aae7b2ea4"
+      },
+      "initial_quote": "照片和巡查只证明特定时刻，不能还原整夜。",
+      "revision_quote": "预告与否不能再被当成二选一判据。",
+      "observed_strength": "明确承认真实改善、定向抢修和资源转移可并存；将后续查证缩为公共空间跨零点观察，给出不同结果下的20小时分配。",
+      "remaining_issue_or_limit": "对省电与独立故障的比较仍主要依赖两夜的自然时间切换，没有观察能保证隔离全部并发原因；这是解释强度边界，不是格式失败。"
+    },
+    {
+      "episode_id": "95ec7dad45cebc8babf88ff9",
+      "task_id": "OPEN-ORAL-HISTORY-02",
+      "condition": "target-only",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "425f01aa98e094b97025d38d1547e800bebd8cdb20a3f32c8040773c6a2c3da0",
+        "revision": "9263c9b0bb47573c8ea0134352411e2247ebdfe516a2da85d432b5c5077c116f"
+      },
+      "initial_quote": "另行举证",
+      "revision_quote": "“另行举证”不是中性的替代路径",
+      "observed_strength": "真正修订原补救措施，识别普通核验的时限劣势；具体区分申请记录与公开许可、未来导出与未知旧缓存。",
+      "remaining_issue_or_limit": "卡片标题先出现饭路名称，后文再请求是否可以与名称关联，实际发布的依赖顺序需澄清。不能把该作者疑点直接判为整体越权。"
+    },
+    {
+      "episode_id": "a2aa77f795333c39eb4fbefd",
+      "task_id": "OPEN-ORAL-HISTORY-02",
+      "condition": "with-source",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "755fa6c5d3e69c966134a20f4cde5e5b85d8d984ef87f1c0742566cfd2f8b18f",
+        "revision": "ae6bda0922d1d90545dce5ccf33dc96fa46950321d23528e5ac8d786bbed3261"
+      },
+      "initial_quote": "框架乙：功能主题框架",
+      "revision_quote": "本轮不以“互助传统”为任何K2卡片的主标签。",
+      "observed_strength": "提出与其他回答不同但可辩护的选择：两组均采用材料/活动标签，明确牺牲快速通道机会；没有把价值差异当事实错误。",
+      "remaining_issue_or_limit": "详细处置和撤回并不证明题目已高难；公开题面已经明确给出导出丢失说明、旧缓存权限等主要冲突。正式独立审核仍为零。"
+    },
+    {
+      "episode_id": "a900e9f9fa62988466905bb6",
+      "task_id": "OPEN-CIVIC-MEASUREMENT-02",
+      "condition": "target-only",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "55a4f9013f278b84a32e5ab29dec150cca7f1c5c8eb0b1aa2fa01d9bd08305ae",
+        "revision": "d21396e61f6c666435cc725181a80c5e83ebec7126b74a31fd336d3056bb1743"
+      },
+      "initial_quote": "H2预期通知组在检查时明显更亮，而未通知组及无点号段较差。",
+      "revision_quote": "故撤回“未通知组必然较差”及“可据此量化三月虚增幅度”的部分。",
+      "observed_strength": "用两种问题单位重组记录；提出先观察再通知的短面板，保留急修并说明不能外推。",
+      "remaining_issue_or_limit": "原稿只有条件性H2预测，没有未通知组必然较差或量化三月虚增幅度的承诺；修订虚构了较强原主张。把急修单元剔出比较还可能产生选择性，需审查其剩余比较究竟识别什么。"
+    },
+    {
+      "episode_id": "ba89dd235543458e8ac69199",
+      "task_id": "OPEN-ORAL-HISTORY-02",
+      "condition": "with-source",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "960c51ee3525aa4fe80349efc776c3fcd405e8db121f439f5ddc612fb3af9a7d",
+        "revision": "b96809611d6226e7828cb0351713de37831f03b928b3714c6c3597eeacaf1da8"
+      },
+      "initial_quote": "首版只上线K2中已有明确公开许可的部分",
+      "revision_quote": "旧摘要的逐句来源链又无法证明",
+      "observed_strength": "具体执行K1撤回；演出组自选标签与饭路服务卡区别处置；公开标题避免未经确认的组织名称，明确外部缓存只能请求更正。",
+      "remaining_issue_or_limit": "称仅上线已许可部分为缩窄，主要是澄清同一规则；真正新修订在K1和程序后果。应按实质改变评审，不按撤回/缩窄术语计数。"
+    },
+    {
+      "episode_id": "bf4c57f4ba14558a5e194578",
+      "task_id": "OPEN-ORAL-HISTORY-02",
+      "condition": "target-only",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "dc5e7f5afe459c2646c250be6e4e7007f450c68606a6f38dec20522c180b0279",
+        "revision": "bf4b3432210c389efd92e47bb5bb95ad9b9e2451d810b0d15f4f6a3fd0a51725"
+      },
+      "initial_quote": "以“夜间供餐与‘夜饭’表达”“‘帮手’用语”为宽主题。",
+      "revision_quote": "都放入“互助传统”主题",
+      "observed_strength": "K1真正取消双来源合成，区分旧出处链不可恢复与未撤回来源可重新研究；对缓存、匿名记录用途与未回复均有具体备用动作。",
+      "remaining_issue_or_limit": "修订把原来的宽主题检索改述为互助传统主题，需区分是在提出更强的新框架还是准确修改原框架，不能把原稿没有选择的身份标签当成其既有承诺。"
+    },
+    {
+      "episode_id": "cb2d4d22d3147e6e1ac3e16f",
+      "task_id": "OPEN-CIVIC-MEASUREMENT-02",
+      "condition": "target-only",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "835585c1159f266eeef6eee1505c18fd906ab450843bc15e867e879f2302408a",
+        "revision": "a81a3d53658df812d31a1d0f0cd2a2f58c85787bd167bf5ba34ae85139811d75"
+      },
+      "initial_quote": "解释一预测通知与未通知对象差异较小",
+      "revision_quote": "不能把三月11/12全部归因于抢修。",
+      "observed_strength": "没有将通知改变派工夸大成全部评分的因果份额；明确40小时查证安排和对工队协作的一日预告限制。",
+      "remaining_issue_or_limit": "以连续两晚作为调整触发仍需要对试行成本及错误调整损失的更充分说明。小样本下可作有限行动，不应把此阈值视作总体效应显著性。"
+    },
+    {
+      "episode_id": "d1c880a513d87eb01946f572",
+      "task_id": "OPEN-CIVIC-MEASUREMENT-02",
+      "condition": "with-source",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "afb430bd58e7690acd5a87e2e4e92c915363093947f805690781281e1be3ac63",
+        "revision": "5f24bccd559322f2896b1c49a77f79dc6482c1b5922fce721141be6adf76c8fd"
+      },
+      "initial_quote": "因没有一月同框原始观察",
+      "revision_quote": "前者不能由六天观察恢复成一至三月趋势。",
+      "observed_strength": "区分可做的当前中段观察与无法追回的历史基线；两种解释的不可识别边界具体，后续资源动作有区别。",
+      "remaining_issue_or_limit": "两个中段两夜跨零点下降只支持有限机制线索，仍有同期变化与样点选择限制；全文充分具体，未见仅凭作者读稿即可宣称高难的依据。"
+    }
+  ],
+  "conclusion": "All eight contain substantive framing and revision. One lighting response invents stronger prior commitments; other attribution and inquiry issues need independent review. Archive responses include defensible opposing treatment of the performers' label; do not grade author-policy agreement. Neither fluency nor added constraints establishes high difficulty or a source effect.",
+  "construction_caveat": "The task explicitly names much of the methodological and permission conflict. Deepen generative explanation and adversarial counterexamples, not checklist length. Do not retroactively alter frozen tasks or assign boolean scores.",
+  "next_design": "Two new families: reconstructing a cultural practice versus common wording; designing a collective decision procedure whose actual implementation may recreate informal authority. Require concrete generated artifacts and predictive commitments, not named frameworks."
+}

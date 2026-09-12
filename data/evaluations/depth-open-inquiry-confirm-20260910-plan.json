@@ -1,0 +1,92 @@
+{
+  "date": "2026-09-10",
+  "heartbeat_trigger_utc": "2026-09-09T17:18:13.262Z",
+  "status": "preregistered-before-collection",
+  "experiment_id": "depth-open-inquiry-confirm-gpt56-20260910-r2",
+  "suite": "data/open/depth-open-inquiry2.json",
+  "suite_sha256": "0c41a1f7edeaeeb4e7ebae3af08f1b0938d839127989b9f7c818e4e131ae27ce",
+  "database": "artifacts/runs/depth-open-inquiry-confirm-gpt56-20260910.sqlite",
+  "model": "gpt-5.6-sol",
+  "conditions": [
+    "target-only",
+    "with-source"
+  ],
+  "samples_per_item": 3,
+  "task_count": 2,
+  "planned_episodes": 12,
+  "planned_stage_calls": 24,
+  "max_output_tokens_per_stage": 16384,
+  "base_seed": 2026091001,
+  "concurrency": 2,
+  "request_timeout_seconds": 480,
+  "max_retries": 1,
+  "saved_stage_responses_at_registration": 0,
+  "accuracy": null,
+  "budget": {
+    "round_new_candidates": 0,
+    "round_new_planned_stage_calls": 24,
+    "round_new_call_cap": 40,
+    "prior_china_date_planned_calls": 0,
+    "china_date_total_planned_calls": 24,
+    "daily_cap": 160,
+    "note": "New China date; September 9 reservations were 112/160 and are not charged again. Both stages count; HTTP negotiation/retry overhead separate. Full matched cohorts, not selected prior failures."
+  },
+  "replication": {
+    "original_plan": "data/evaluations/depth-open-inquiry-20260909-plan.json",
+    "original_experiment_id": "depth-open-inquiry-gpt56-20260909-r1",
+    "original_database": "artifacts/runs/depth-open-inquiry-gpt56-20260909.sqlite",
+    "original_base_seed": 2026090923,
+    "original_samples_per_task_condition": 2,
+    "additional_samples_per_task_condition": 3,
+    "pooled_samples_per_task_condition_if_complete": 5,
+    "new_family_count": 0,
+    "new_candidate_count": 0,
+    "unchanged": [
+      "entire OpenSuite, source, private calibration and public rubric",
+      "system and prompt template",
+      "model, endpoint, both conditions and stage cap",
+      "concurrency, timeout, retries and requested temperature"
+    ],
+    "changed": [
+      "new experiment ID and database",
+      "base seed with disjoint requested stage seeds",
+      "three new samples per condition"
+    ],
+    "pooling_note": "Pool only matching frozen suite/config/template/model; keep cohort IDs, seeds, exact duplicates and negotiation. Five samples are not independent review or guaranteed independent draws."
+  },
+  "parameter_provenance": {
+    "requested_temperature": 0,
+    "effective_temperature": null,
+    "seed_honored": null,
+    "note": "Prior cohort dropped temperature, so effective temperature is provider-defined. Disjoint seeds are not proof that the endpoint honors seeds."
+  },
+  "startup_checks": [
+    "Priority 120/24 and all ten prior open queues confirmed complete in SQLite.",
+    "No running calibration, shared lock idle, new DB absent; verify again before launch.",
+    "Offline immutable suite, equal budget, disjoint seeds and prior construction checks must pass before provider calls."
+  ],
+  "evaluation": {
+    "automatic_semantic_score": false,
+    "author_diagnostic_is_independent": false,
+    "read_all_completed_answers": true,
+    "retain_effective_answers": true,
+    "focus": [
+      "whole-scheme checks after a local condition changes",
+      "questionnaire facts versus the actual artifact read",
+      "counterexample satisfies the complete claimed acceptance rule",
+      "bounded substantive goal versus proof of independent transfer",
+      "exact old-case replay without adding new permissions"
+    ],
+    "screening": "At least five complete cold starts is only a sample gate; do not retire without defensible independent semantic assessment."
+  },
+  "failure_policy": {
+    "bounded_provider_failure": "Stop after configured retry exhaustion; keep saved stages and don't start another queue or probes.",
+    "truncation": "Keep original record; matched target-only/with-source equal-budget retest must use new ID. Cap remains 16384, no silent budget increase.",
+    "format": "Open prose has no automatic exact-answer accuracy."
+  },
+  "limitations": [
+    "Fixed two-wave evidence is not online active learning.",
+    "No lure added to open protocol; it currently supports only target-only and with-source. Do not conflate this with executable four-condition evaluation.",
+    "No claims of stable source gains, independent draws or independent human review."
+  ]
+}

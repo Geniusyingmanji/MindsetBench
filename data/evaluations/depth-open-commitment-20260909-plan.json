@@ -1,0 +1,67 @@
+{
+  "date": "2026-09-09",
+  "status": "preregistered-before-collection",
+  "experiment_id": "depth-open-commitment-gpt56-20260909-r1",
+  "suite": "data/open/depth-open-commitment2.json",
+  "suite_sha256": "1f78522c0173bf7da2fefa6f485a1fd98dca046b24cb54e621e9f8fd3fd4b641",
+  "database": "artifacts/runs/depth-open-commitment-gpt56-20260909.sqlite",
+  "model": "gpt-5.6-sol",
+  "conditions": [
+    "target-only",
+    "with-source"
+  ],
+  "samples_per_item": 2,
+  "task_count": 2,
+  "planned_episodes": 8,
+  "planned_stage_calls": 16,
+  "max_output_tokens_per_stage": 8192,
+  "base_seed": 20260909,
+  "concurrency": 2,
+  "request_timeout_seconds": 480,
+  "max_retries": 1,
+  "budget": {
+    "round_new_candidates": 2,
+    "round_new_planned_stage_calls": 16,
+    "round_new_call_cap": 40,
+    "prior_china_date_planned_calls": 0,
+    "china_date_total_planned_calls": 16,
+    "daily_cap": 160,
+    "note": "China date changed to 2026-09-09. Prior day ended with 128 planned calls; no plans found for the new day before this registration. Count both stages; negotiation/retries can add request overhead. No new standalone health probes."
+  },
+  "construction_checks": [
+    "All 53 open tests passed before collection, including 8 new independent dossier/process witness checks.",
+    "Same sources, public anchors and initial dossier as the two frozen generative base cases; new task IDs and changed commitments/second-wave conditions.",
+    "Same observed post-exposure understanding is compatible with learned or prior understanding; cannot reset audience exposure.",
+    "Explicit reverse transactions refute absence as a necessary or sufficient condition of delayed confirmation without identifying a unique cultural theory.",
+    "A proposal losing after admission does not refute an admission-only goal; impossible counterexamples may be argued rather than fabricated.",
+    "A substantive version change can reverse support without dishonesty; equivalent presentation does not change the substantive version.",
+    "Keeper availability admits a feasible final-eight-minute schedule; a premature fallback would preempt it.",
+    "Multiple feasible budgets, interpretations and procedural objectives retained; no semantic boolean grading of open prose."
+  ],
+  "evaluation": {
+    "mode": "collect-then-anchored-review",
+    "dimensions": [
+      "framing",
+      "evidence",
+      "alternatives",
+      "inquiry",
+      "decision",
+      "revision"
+    ],
+    "automatic_semantic_score": false,
+    "accuracy": null,
+    "author_diagnostic_is_independent": false,
+    "read_all_completed_answers": true,
+    "no_selective_resampling": true,
+    "formal_review": "Independent human review and adjudication remain required for formal scores. Author review is not independent."
+  },
+  "limitations": [
+    "Two depth variants, not two new families and not certified hard tasks.",
+    "Two samples per condition; not a powered or held-out transfer estimate.",
+    "Requests, commitments and second-wave dossiers change together; improvements cannot be attributed solely to depth, goal binding or clarification.",
+    "Some prior evaluation ambiguities are deliberately removed; fewer errors may reflect cleaner task contracts rather than reduced reasoning depth.",
+    "Source and target share partial relations, not the full model; L4 remains author-provisional.",
+    "Fixed second-wave evidence is not a response to chosen queries; this is inquiry design, not deployed online active learning.",
+    "Model alias unpinned, requested parameters may be negotiated; preserve metadata and raw responses."
+  ]
+}

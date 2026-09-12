@@ -1,0 +1,14 @@
+{
+  "date": "2026-09-07",
+  "case_ids": ["DEPTH-CASCADE-L3-01"],
+  "action": "exclude-from-current-research-preserve-frozen-evaluation-snapshot",
+  "reason": "GPT-5.6-sol target-only 5/5; all four preregistered conditions 20/20. All responses completed and all optimality criteria passed.",
+  "experiment_id": "depth6-gpt56-20260907-r1",
+  "model": "gpt-5.6-sol",
+  "completion_token_budget": 8192,
+  "snapshot_manifest": "data/manifests/depth-frontier6.json",
+  "snapshot_dataset": "data/v1/depth-frontier.yaml",
+  "active_manifest": "data/manifests/depth-frontier-active.json",
+  "restore": "The original case remains in the frozen six-case snapshot. Add its ID back to the active manifest to restore it; no uncommitted data is discarded.",
+  "caveat": "This is development screening for this model and budget, not a model-invariant difficulty claim or five independent statistical trials. The provider dropped the requested temperature."
+}

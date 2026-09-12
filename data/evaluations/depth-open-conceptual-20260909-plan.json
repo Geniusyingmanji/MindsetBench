@@ -1,0 +1,68 @@
+{
+  "date": "2026-09-09",
+  "status": "preregistered-before-collection",
+  "experiment_id": "depth-open-conceptual-gpt56-20260909-r1",
+  "suite": "data/open/depth-open-conceptual2.json",
+  "suite_sha256": "a18bf3017f744539bd3555e17191a41dc2f4d2ee3928b4bb74bf641b12176151",
+  "database": "artifacts/runs/depth-open-conceptual-gpt56-20260909.sqlite",
+  "model": "gpt-5.6-sol",
+  "conditions": [
+    "target-only",
+    "with-source"
+  ],
+  "samples_per_item": 2,
+  "task_count": 2,
+  "planned_episodes": 8,
+  "planned_stage_calls": 16,
+  "max_output_tokens_per_stage": 8192,
+  "base_seed": 20260909,
+  "concurrency": 2,
+  "request_timeout_seconds": 480,
+  "max_retries": 1,
+  "budget": {
+    "round_new_candidates": 2,
+    "round_new_planned_stage_calls": 16,
+    "round_new_call_cap": 40,
+    "prior_china_date_planned_calls": 16,
+    "china_date_total_planned_calls": 32,
+    "daily_cap": 160,
+    "note": "Same China date as commitment run. Prior 16-call plan is complete; no existing run or process pending. Both open stages count. Negotiation/retries may add request overhead; no separate health probe."
+  },
+  "construction_checks": [
+    "64 open tests passed before collection, including 10 new independently encoded local witnesses and provenance checks; not an independent human review.",
+    "Sources and public rubric preserved from commitment suite; targets are new families, not controlled target-only edits.",
+    "Same heard words/voice can be compatible with different relations; role renaming can preserve a chosen relation, reassignment need not.",
+    "Fixed-order repeated listening admits both note and repetition explanations; quote marks after text do not identify timing against rehearsal.",
+    "Memorizing as permission requirement does not prove sufficient learning; rehearsed route performance admits different novel-case responses.",
+    "Automated comments do not erase separately recorded human revision; outside A does not mean no prior learning.",
+    "Alternative feasible schedules with fresh late-arrival onboarding; public artifacts cannot rely on invisible editor/research notes.",
+    "Frozen earlier suite digest verified; second-wave evidence and private calibration absent from initial prompts."
+  ],
+  "evaluation": {
+    "mode": "collect-then-anchored-review",
+    "dimensions": [
+      "framing",
+      "evidence",
+      "alternatives",
+      "inquiry",
+      "decision",
+      "revision"
+    ],
+    "automatic_semantic_score": false,
+    "accuracy": null,
+    "author_diagnostic_is_independent": false,
+    "read_all_completed_answers": true,
+    "no_selective_resampling": true,
+    "formal_review": "Independent human review and adjudication required; author diagnostic not independent. No artistic-policy preference or single hidden cultural definition is mandatory."
+  },
+  "limitations": [
+    "New families, not certified hard tasks; no causal comparison to prior task difficulty.",
+    "Two samples per condition; no powered or held-out transfer estimate.",
+    "Public contract still asks for rival explanations and concrete artifacts; this reduces direct diagnosis vocabulary, not all scaffolding.",
+    "Physical source and humanistic target share partial methods, not a full isomorphism; L4 is author provisional.",
+    "Two fixed evidence waves are not actual responses to the model's queries; no deployed active learning.",
+    "Narrative simulation and proposed reader responses are not observed experiment results.",
+    "Some differences between interpretations are normative; distinguish them from empirically incompatible predictions rather than treating values as factual errors.",
+    "No new deletion on fluency. Retire only after at least 5 complete target-only answers with defensible semantic grading; open candidates currently lack that evidence."
+  ]
+}

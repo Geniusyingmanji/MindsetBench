@@ -1,5 +1,7 @@
 # 评测输入示例：历史文献 → 手术排期
 
+2026-09-07：本页主体保留历史分段答案示例；末尾补充新深度任务的 JSON 方案输入与语义评分方式。
+
 本页使用 `FAR-INDEP-L3-01` 展示一个 far case 如何从 YAML 变成模型实际收到的单轮 Chat Completions 请求，
 以及输出如何被自动判分。题目定义位于
 [`data/v1/far-evidence-independence-chain.yaml`](../data/v1/far-evidence-independence-chain.yaml)。
@@ -299,3 +301,37 @@ selection_loss         = acc(with-source) - acc(with-both)
 提示构造实现见 [`src/mindsetbench/prompting/builders.py`](../src/mindsetbench/prompting/builders.py)，
 API payload 见 [`src/mindsetbench/runner/providers.py`](../src/mindsetbench/runner/providers.py)，
 答案抽取与判分见 [`src/mindsetbench/grading/grader.py`](../src/mindsetbench/grading/grader.py)。
+
+## 新接口：提交遗稿修复方案
+
+新题 `DEPTH-POLICY-L3-01` 使用相同四条件，但要求在最后提交 JSON 策略。
+可用下面的命令查看模型实际收到的文本，不调用 API：
+
+```bash
+.venv/bin/mb prompt DEPTH-POLICY-L3-01 target-only --dataset data/manifests/current-research.json
+.venv/bin/mb prompt DEPTH-POLICY-L3-01 with-source --dataset data/manifests/current-research.json
+```
+
+target-only 包含十册遗稿、工艺评分、可用诊断、破坏性后果和策略 JSON 契约；with-source 再加候鸟勘察的已解源题。
+不会输入参考最优策略、最优值 107、难度标签或评分器配置。
+
+假设模型提交以下方案：
+
+```text
+ANSWER: {"policy":{"treat":"W"}}
+```
+
+含义是“不做检测，十册全部用 W 工艺”。这是人为构造的次优回答示例，不是模型实测记录。
+评分器执行方案后得到：
+
+| 结果 | 值 | 含义 |
+| --- | ---: | --- |
+| executable-all-branches | 通过 | 直接停止是合法策略，没有遗漏检测分支 |
+| optimal-policy-value | 未通过 | 未达到本题最优性能 |
+| value | 87.5 | 这份方案的期望总分 |
+| value_regret | 19.5 | 与最优方案的分数差 |
+| correct | false | 方案合法但不是最优 |
+
+合法但次优、违反约束、完整解决因此可以分别观察。JSON 键的顺序或美化换行不改变结论，
+程序按策略的行为评分，而非要求复制一棵指定的树。
+本批仍是提交完整方案的单次评测；有关多轮交互的后续边界和全部新题，见 [`DEPTH_FRONTIER.md`](DEPTH_FRONTIER.md)。

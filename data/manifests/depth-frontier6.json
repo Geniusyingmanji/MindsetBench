@@ -1,0 +1,5 @@
+{
+  "name": "depth-frontier6",
+  "description": "Six uncalibrated dev tasks: three far-domain families with base and deeper modeling/strategy synthesis variants. Semantic artifact grading; no empirical difficulty claim.",
+  "datasets": ["../v1/depth-frontier.yaml"]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "depth-cascade-budget",
+  "description": "Preregistered equal-budget target/source rerun; retain every sample, not just prior failures.",
+  "datasets": ["depth-frontier6.json"],
+  "case_ids": ["DEPTH-CASCADE-L3-02"]
+}

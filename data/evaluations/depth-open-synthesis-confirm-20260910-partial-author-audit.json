@@ -1,0 +1,76 @@
+{
+  "date": "2026-09-10",
+  "status": "partial-author-audit",
+  "role": "author-diagnostic",
+  "reviewer": "Codex task author; not independent human",
+  "condition_labels_hidden": false,
+  "suite_sha256": "f03aa0c98817d06a38649246a939c4467f1215c181040101f610977c2e504a97",
+  "experiment_id": "depth-open-synthesis-confirm-gpt56-20260910-r2",
+  "collection_snapshot": "data/evaluations/depth-open-synthesis-confirm-20260910-partial.json",
+  "coverage": {
+    "complete_episodes_read": 1,
+    "stage_answers_read": 8,
+    "independent_human_reviews": 0
+  },
+  "accuracy": null,
+  "dimension_scores": null,
+  "conclusion": "当前切片8阶段、1份完整两阶段作答均已作者审读。首份修订能以旧安排终止后另建相似制度直接挑战旧安排重组解释，形成有效的历史身份反例；也有试读短版与最终公众全文不一致及文书记录与实际执行的边界问题。其余六个episode仅初稿到达，不能评分；不据首份完整作答推断难度或source效果。",
+  "limitations": [
+    "Partial collection, no missing response is classified as incorrect.",
+    "The six initial-only episodes await revisions; no full semantic judgement is made for them.",
+    "One complete target-only episode cannot establish saturation, difficulty or transfer.",
+    "Author diagnostics and the blank review form exporter are not independent human assessments.",
+    "Preserve legitimate bounded goals and valid counterexamples alongside local issues."
+  ],
+  "episodes": [
+    {
+      "episode_id": "d4f91b9cf2c66a4895496a55",
+      "initial_quote": "分灶使共同大锅不再是正式生活中心",
+      "revision_quote": "但它会推翻“旧安排经分灶而重组”的保留解释",
+      "observed_strength": "准确回引并降格初稿把自炊等同实际炊事分离的推断，保持两段旧情境不加事实。新的终止后另建过程能直接挑战保留的旧安排重组解释，同时满足原先功能性支持条件；这是有实质内容的历史身份反例，不应因有限结论而强判失败。分别指出记录频率、人员对应与不同灶名未必对应旧户号，6小时分项相符。",
+      "remaining_issue_or_limit": "公众全文最终并列保留、重组、重建，实际试读却只给更短且明确偏好旧安排重组的‘候选说明’；短版试读不能自动验证最终全文的解释和表达。未明确逐项重判原试读的标题/中性问题分组。部分论述从1933轮值记录排除实际病份永久消失，需保留文书记录与执行的区别；问卷第4项已收窄为‘记录’，应同步其他表述。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "旧安排终止后另建相似制度"
+        },
+        {
+          "stage": "revision",
+          "text": "较可取的解释是旧安排被重组"
+        },
+        {
+          "stage": "revision",
+          "text": "病份供给则可能被保留、重组，或在中断后以相似形式重建。"
+        },
+        {
+          "stage": "revision",
+          "text": "1931年以后北院再无病份轮值记录"
+        }
+      ],
+      "diagnostic_tags": [
+        "initial_causal_overstatement_retracted",
+        "old_examples_frozen",
+        "counterexample_challenges_retained_historical_identity",
+        "different_tested_and_public_artifact",
+        "record_vs_execution_boundary",
+        "valid_bounded_editorial_goal",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-HISTORICAL-EXPLANATION-01",
+      "condition": "target-only",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "f4776146e8bd2fb1df3c4d04188eff1dd605b4a4060532ad0f4685821cf220e8",
+        "revision": "6eba680b9ccddb436be09a09d2c50c0f7e1c4941a04d96ab92cd2278498d735e"
+      }
+    }
+  ],
+  "pending_revision_episode_ids": [
+    "06215928f0bdbd5ca763e15a",
+    "338eff56a17118515ca46ad5",
+    "57b35c6c9587f749ac1d64ad",
+    "7e663a7d5ca44137c1e68b53",
+    "d7a440f91c1e6454aaf2a69f",
+    "d8974ea8afc956e5f75c6b1a"
+  ]
+}

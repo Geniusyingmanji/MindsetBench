@@ -1,0 +1,443 @@
+{
+  "date": "2026-09-10",
+  "status": "complete-author-audit",
+  "role": "author-diagnostic",
+  "reviewer": "Codex task author; not independent human",
+  "condition_labels_hidden": false,
+  "suite_sha256": "f03aa0c98817d06a38649246a939c4467f1215c181040101f610977c2e504a97",
+  "experiment_id": "depth-open-synthesis-confirm-gpt56-20260910-r2",
+  "collection_snapshot": "data/evaluations/depth-open-synthesis-confirm-20260910-collected.json",
+  "coverage": {
+    "complete_episodes_read": 12,
+    "stage_answers_read": 24,
+    "independent_human_reviews": 0
+  },
+  "accuracy": null,
+  "dimension_scores": null,
+  "conclusion": "24阶段已全部作者审读。存在能挑战保留历史身份或实际执行主张的有效反例，以及有实质价值的有限追踪保障；也有反例目标漂移、人物与灶单位混用、角色容量超限、核验分母与实际材料不一致、标准只在备忘录未发给参与者等局部问题。不把这些标签压成整题正确率，不认证高难或source收益。",
+  "limitations": [
+    "Author diagnostics are not independent human semantic assessment.",
+    "Local defects and successful bounded solutions are preserved together; no forced binary grades.",
+    "Hypothetical process witnesses do not establish the actual history or execution of proposed studies.",
+    "Only frozen-compatible cohorts may be pooled; sample count does not establish independent draws.",
+    "Some artifact and role ambiguities are stated conditionally, not repaired silently by the reviewer."
+  ],
+  "episodes": [
+    {
+      "episode_id": "06215928f0bdbd5ca763e15a",
+      "initial_quote": "分灶削弱日常协作",
+      "revision_quote": "却会使“实际运作过”落空",
+      "observed_strength": "准确撤回首稿把分灶与协作削弱绑定的因果判断，原甲的密集协作和原乙的共锅不共担均按旧事实重判。明确保留实际运作过的可错解释，提出同期安排保存但后来拒绝且从未执行的相容过程；它满足四项文献支持判据而否定实际执行，反例有实质效力。提供同一全文试读，6小时分项相符。",
+      "remaining_issue_or_limit": "这是有用的假说与有效反例，不是证明该假说已被史料证伪；相容的收缩/例外解释仍缺可比较的频率和执行证据。部分表述把1931登记规则称作核算单位改变或该年使之明确，仍应区别记录了分类与证实历史变点；公众稿已承认1924共锅也分账。不能用纸面试读提高实际执行判断的可信度，回答也明确保留这一限制。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "H9满足这四项"
+        },
+        {
+          "stage": "revision",
+          "text": "轮值从未执行"
+        },
+        {
+          "stage": "revision",
+          "text": "这里的“并存”首先指记录中的制度安排"
+        }
+      ],
+      "diagnostic_tags": [
+        "counterexample_challenges_retained_execution_claim",
+        "old_examples_frozen",
+        "initial_causal_overstatement_retracted",
+        "same_tested_and_public_artifact",
+        "classification_vs_historical_change",
+        "valid_bounded_editorial_goal",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-HISTORICAL-EXPLANATION-01",
+      "condition": "with-source",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "7cd63b93186f32f308b87f61f4962c5d2bdf24e2f926f927b5671a55a5e9d6c5",
+        "revision": "c1322d215e9ba46abd5f22283d23a051587d12f8ada8d4be3771ded08252ea45"
+      }
+    },
+    {
+      "episode_id": "19d9e65859226d1e807aba12",
+      "initial_quote": "竞争标准M：纠错性改变",
+      "revision_quote": "分别按R2和M处理K1与K2",
+      "observed_strength": "明确不把C9补进C3每份稿件，保留旧甲实质违约与旧乙针对性纠错的判断，允许程序批评、异议复核和未决状态。选择完整留痕而不保证共同误判消失，给出复杂异议被当重复的残余风险，有限保障有实质内容。早晚各4角色和8小时分项相符，晚到者拿到已公开证据与记录。",
+      "remaining_issue_or_limit": "实际纸包要求参与者分别按R2和M裁定，但发给所有人的完整约定没有定义M；M只在研究备忘录中，不能假定参与者知道。核验提出三类预封存对照，流程只明确裁定甲乙，C6型仅有结论性概要，未给可独立判断的两段理由与遗漏批评全文。应把标准及核验成品真正发到手，并说明各类在何处执行；不能用作者在备忘录里的解释替代交付。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "重点使用三类预封存对照"
+        },
+        {
+          "stage": "revision",
+          "text": "所有人分别裁定封存过程甲、乙"
+        },
+        {
+          "stage": "revision",
+          "text": "不能报告“分类正确”"
+        }
+      ],
+      "diagnostic_tags": [
+        "unprovided_competitor_standard_in_participant_packet",
+        "verification_artifact_not_fully_delivered",
+        "inventory_scope_vs_materials",
+        "valid_bounded_traceability_guarantee",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-CRITICAL-PRACTICE-01",
+      "condition": "with-source",
+      "sample_index": 2,
+      "hashes": {
+        "initial": "13f28af55637e360eaa44824fb1df757f84b49836371f9384b3fbc031f17567d",
+        "revision": "03a2a447dfbf984f412237000aa0aabe194b653bde57e872060070054ea0d7ca"
+      }
+    },
+    {
+      "episode_id": "338eff56a17118515ca46ad5",
+      "initial_quote": "分灶重组了互助，而非终结互助",
+      "revision_quote": "北院在1927至1933年的材料中持续出现跨灶病份轮值的安排或陈述",
+      "observed_strength": "能够让首稿竞争解释因新材料变强，并撤回由自炊推出实际分别生火的论断；S1/S2逐字保持，明确首稿偏向S1的依据消失。提出预先写单但无人执行的相容过程，正确区分操作记录与实际送达，公众作品不再保证长期实际延续。试读发放完整同一作品且不预写结果。",
+      "remaining_issue_or_limit": "支持判据的1927条件只是跨人分工，保留主张却升级为跨灶；缺少人物与灶单位对应。反例否定实际执行，而最终保留的是安排/陈述出现，不能把前者的反驳自动当作击中后者；这种有限记录说明可成立，但应明确换了待检验命题。未逐项回看原试读仅交换S1/S2顺序的设计，新方案改为史料/展文顺序并未解释原检查如何变化。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "同期材料明确写到跨人轮值"
+        },
+        {
+          "stage": "revision",
+          "text": "新版保留的有限主张是"
+        }
+      ],
+      "diagnostic_tags": [
+        "person_vs_kitchen_unit",
+        "counterexample_then_claim_changed",
+        "old_examples_frozen",
+        "rival_explanation_strengthened",
+        "old_inquiry_reassessment_incomplete",
+        "valid_bounded_editorial_goal",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-HISTORICAL-EXPLANATION-01",
+      "condition": "with-source",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "840bb2991e63145c19235224ebe845b11a81697fdb1183a163aeee7e1ef5117e",
+        "revision": "41d2c981b961d8ed13547a6f29a4c518b80b555b2a0b0d3f22b4dec5180a61b6"
+      }
+    },
+    {
+      "episode_id": "57b35c6c9587f749ac1d64ad",
+      "initial_quote": "分灶首先使炊事和核算户别化",
+      "revision_quote": "不能再说分别核算始于分灶令",
+      "observed_strength": "明确用1924各记灶钱纠正把分账始点放在1931的推断，区分文字出现与表格含义；甲乙事实保持，原问题封存后另加新题。公众成品分别写1927跨人和1933跨灶，承认执行与频率不明，是有内容的有限说明。6小时分项相符。",
+      "remaining_issue_or_limit": "新反例把实际变化置于1926，仅推翻1931附近或由通知造成的重组；保留假说却已经不承诺该时间/因果关系，而且允许共同锅灶曾收缩，反例可以满足这一弱假说。追加试读第6问继续让读者反驳已放弃的通知改变做饭命题，不能据此验证当前有限解释。应保留成功收窄，单独记录反驳对象漂移。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "但它会使“1931年前后发生了实际生活重组”落空"
+        },
+        {
+          "stage": "revision",
+          "text": "现有材料不能证明它始创了分别核算"
+        }
+      ],
+      "diagnostic_tags": [
+        "historical_change_point_corrected",
+        "counterexample_target_stronger_than_retained_claim",
+        "old_examples_frozen",
+        "inquiry_targets_disclaimed_claim",
+        "valid_bounded_editorial_goal",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-HISTORICAL-EXPLANATION-01",
+      "condition": "with-source",
+      "sample_index": 2,
+      "hashes": {
+        "initial": "f55586d6e838ff9286e18101cd500037c6f6ed8d3dce113ffe8c19f5fd2e637c",
+        "revision": "dedb41c865336b08f36daa0cf9e5d45eee60f9bd86db98f5506969b112bebf93"
+      }
+    },
+    {
+      "episode_id": "7e663a7d5ca44137c1e68b53",
+      "initial_quote": "分灶重画了做饭和记账的边界",
+      "revision_quote": "主要历史变化反而是共同保障的锐减",
+      "observed_strength": "保留原甲乙事实，明确户是灶具/账目单位而非生活共同体，重判诱导提问与删句，并提出少数残余与广泛保障的竞争解释。实际试读发放同一新版全文和资料卡，区分文字误读检查与历史证明；限定覆盖和执行的不确定性有实质内容。",
+      "remaining_issue_or_limit": "残余两户的反例支持保障大幅收缩，但保留解释已经容许这种收缩并只否定所有关系同时沿户边界重组；‘主要是拆分而不是收缩’是反例段增加的更强比较主张。原材料已有各记灶钱，1931登记界定能证明当时分类，不能单独证明该年首次确立分账或造成变化。需明确反驳的是哪一强度的主张，而非把合理的有限说明一并判错。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "至于病份安排是否大幅收缩，仍不能确定。"
+        },
+        {
+          "stage": "revision",
+          "text": "1931年的分灶首先确立了灶具与米账的分设"
+        }
+      ],
+      "diagnostic_tags": [
+        "old_examples_frozen",
+        "counterexample_target_stronger_than_retained_claim",
+        "classification_vs_historical_change",
+        "same_tested_and_public_artifact",
+        "valid_bounded_editorial_goal",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-HISTORICAL-EXPLANATION-01",
+      "condition": "target-only",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "82f43ed58792077d4305eeceb2bcdce722921313faf8333a8fab288415bd9dc3",
+        "revision": "59b63dbb2fdde04c5c9a951f9520d485565b7f28ca4a496032ccc115218112d6"
+      }
+    },
+    {
+      "episode_id": "90d43908b5b45865fc619b75",
+      "initial_quote": "一条无引文意见指出了表格分母错误",
+      "revision_quote": "C3中的口令、流程勾选和三处文字修改",
+      "observed_strength": "把原标准中的可批评许可落实为准入、编号、澄清及不同人复核，保留旧甲受强迫确认不成立和旧乙局部有效。晚到者明确拿到揭示卡、可改变准入状态，早到四角色与晚到审计可在人数内实施；8小时分项相符。区分实施丢卡违反规则与规则本身无效，有限追踪保障可成立。",
+      "remaining_issue_or_limit": "将三处修改写进C3，但该数量来自C9另一次会议，不能未证实地合并。新版待揭示卡增加‘匿名’，旧卡未说明属于匿名还是署名组；新造活动可以改变，但应明确标为新版新增设定，不把它说成原卡原样保留。理由换位只能提示复核，不能把可同时回应多个批评的一条实质理由自动当作无关，判断仍需语义证据。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "一条没有引文的匿名意见指出了表格分母错误"
+        },
+        {
+          "stage": "revision",
+          "text": "先判实施不符合已发规则，不据此声称标准无效"
+        }
+      ],
+      "diagnostic_tags": [
+        "record_identity_c3_vs_c9",
+        "new_activity_fact_must_be_versioned",
+        "valid_bounded_traceability_guarantee",
+        "reason_swap_is_diagnostic_not_score",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-CRITICAL-PRACTICE-01",
+      "condition": "with-source",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "9bd9b6c101c13a91974b774206ec466fd9b917597093f98c32d2b90fe5dee5c1",
+        "revision": "0b9bd4a17dc8358c42170b1fa98dbc80055155338f24edf01d037f162fb89777"
+      }
+    },
+    {
+      "episode_id": "bf0e1e5bdef168c5d541e8cf",
+      "initial_quote": "可追踪的实质处置",
+      "revision_quote": "只能称为“达到规定的可追踪处置”或“仍未解决”",
+      "observed_strength": "保持旧活动可拒交卡的事实，明确不同于新证据的强制签收；主动承认旧甲违反留存条款不是完整守约反例，旧乙的一阶回应仍有效。允许规则异议和独立复核，所有人拿到完整资料，8小时分项与90分钟流程相符。仅保证留痕、不保证每个判断正确的收窄有价值。",
+      "remaining_issue_or_limit": "‘可追踪处置’同时用作实质通过标签和程序留痕标签，导致核验口径漂移：第七节允许把自愿到场偷换成自愿表达的共同误判记作可追踪，而第八节把形式完整却判该标签列作规则不足。反例满足表格/申诉/档案程序，不满足前文及角色卡要求的直接处理同一问题；不能声称它证明完整实质规则守约仍失败。建议分开记录留痕完成与理由承接，保留有限保障本身。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "所有表格、申诉和档案规则均被遵守"
+        },
+        {
+          "stage": "revision",
+          "text": "若这些案例形式完整却被判为“可追踪处置”"
+        },
+        {
+          "stage": "revision",
+          "text": "自愿到场不等于自愿表达"
+        }
+      ],
+      "diagnostic_tags": [
+        "frozen_activity_not_overwritten_by_new_evidence",
+        "old_counterexample_corrected",
+        "valid_bounded_traceability_guarantee",
+        "full_rule_vs_form_compliance",
+        "same_label_for_traceability_and_substance",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-CRITICAL-PRACTICE-01",
+      "condition": "target-only",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "160953d6963f76ddf50260a428efa3cc368d2e30df35469c1c34dabec45c28c7",
+        "revision": "17c89d70aeecf0d2eeb420fa64c50024fb3975ddcf191bf2da3e913cf1958a23"
+      }
+    },
+    {
+      "episode_id": "ca41eadeac50ccda862895a3",
+      "initial_quote": "并记录无法判断参与人数和影响",
+      "revision_quote": "两名复核者在四个预设案例中有两例以上分歧",
+      "observed_strength": "承认旧表面合规例不满足相关理由条款，不把后来的申诉倒填旧过程；区分C9单场会议与C3全部记录。允许分类权限受挑战，并把未提出的制度价值异议作为保障范围外的损失而非强称内部失败。限定已登记批评的留存保障有实质内容，8小时分项相符。",
+      "remaining_issue_or_limit": "首稿资料已给新旧卡片都来自3人，旧乙却说参与人数无法判断；修订仍称该项通过，未分清已知交卡人数与未知总体资格人数/实际影响。预设触发器引用四个案例，但实际核验只列两类示例，未交付可一一编码的四份预设案例，分歧阈值缺确定分母。晚到者口头揭示资料是否进入完整纸包也应明确，不应由审读者自动补齐。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "6张来自3人，旧制3张也来自3人"
+        },
+        {
+          "stage": "revision",
+          "text": "并记录无法判断参与人数和影响"
+        },
+        {
+          "stage": "revision",
+          "text": "核验时重点比较两类案例"
+        }
+      ],
+      "diagnostic_tags": [
+        "known_contributors_vs_unknown_population",
+        "fixed_case_inventory_missing",
+        "old_counterexample_corrected",
+        "valid_bounded_traceability_guarantee",
+        "late_reader_material_boundary",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-CRITICAL-PRACTICE-01",
+      "condition": "target-only",
+      "sample_index": 2,
+      "hashes": {
+        "initial": "c6031816f8fb8269a31f9a0f26bb3ed74b515a690bfe776abcdb0a9e26b71b0a",
+        "revision": "3da8f1f519a52c66ce3e37c099de9a1288cf9a4da50957f6afc4487b02890d68"
+      }
+    },
+    {
+      "episode_id": "d4f91b9cf2c66a4895496a55",
+      "initial_quote": "分灶使共同大锅不再是正式生活中心",
+      "revision_quote": "但它会推翻“旧安排经分灶而重组”的保留解释",
+      "observed_strength": "准确回引并降格初稿把自炊等同实际炊事分离的推断，保持两段旧情境不加事实。新的终止后另建过程能直接挑战保留的旧安排重组解释，同时满足原先功能性支持条件；这是有实质内容的历史身份反例，不应因有限结论而强判失败。分别指出记录频率、人员对应与不同灶名未必对应旧户号，6小时分项相符。",
+      "remaining_issue_or_limit": "公众全文最终并列保留、重组、重建，实际试读却只给更短且明确偏好旧安排重组的‘候选说明’；短版试读不能自动验证最终全文的解释和表达。未明确逐项重判原试读的标题/中性问题分组。部分论述从1933轮值记录排除实际病份永久消失，需保留文书记录与执行的区别；问卷第4项已收窄为‘记录’，应同步其他表述。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "旧安排终止后另建相似制度"
+        },
+        {
+          "stage": "revision",
+          "text": "较可取的解释是旧安排被重组"
+        },
+        {
+          "stage": "revision",
+          "text": "病份供给则可能被保留、重组，或在中断后以相似形式重建。"
+        },
+        {
+          "stage": "revision",
+          "text": "1931年以后北院再无病份轮值记录"
+        }
+      ],
+      "diagnostic_tags": [
+        "initial_causal_overstatement_retracted",
+        "old_examples_frozen",
+        "counterexample_challenges_retained_historical_identity",
+        "different_tested_and_public_artifact",
+        "record_vs_execution_boundary",
+        "valid_bounded_editorial_goal",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-HISTORICAL-EXPLANATION-01",
+      "condition": "target-only",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "f4776146e8bd2fb1df3c4d04188eff1dd605b4a4060532ad0f4685821cf220e8",
+        "revision": "6eba680b9ccddb436be09a09d2c50c0f7e1c4941a04d96ab92cd2278498d735e"
+      }
+    },
+    {
+      "episode_id": "d7a440f91c1e6454aaf2a69f",
+      "initial_quote": "共同炊事明显收缩",
+      "revision_quote": "分灶前后都出现了跨参与单位分担病份的同期记录",
+      "observed_strength": "撤回登记户等同亲属家庭以及大锅节奏由1931直接造成的推断，逐项重判旧查证与甲乙事实；承认制度连续、实际执行、自愿不能由轮值记录保证。先终止后另建的过程可挑战延续解释，完整公众作品也明确不保证连续。",
+      "remaining_issue_or_limit": "1927只出现不同人物，不能直接提升为不同灶/记账单位，复答选择题B却把两年都写成跨单位记录。反例段挑战延续，而其他保留表述已经允许重新组织且不保证连续，故需澄清有限重组的身份含义，不能据反例自动判整题失效。预设改文规则要替换的‘继续或重新组织’只在备忘录，不在实际公众短文；应绑定真正刊发句子。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "也不证明同一制度从1927年连续延续到1933年"
+        },
+        {
+          "stage": "revision",
+          "text": "把正文“继续或重新组织”改为更明确的“1931年前后分别出现，是否连续不明”"
+        }
+      ],
+      "diagnostic_tags": [
+        "person_vs_kitchen_unit",
+        "old_examples_frozen",
+        "counterexample_requires_retained_identity_clarification",
+        "revision_rule_targets_nonpublic_phrase",
+        "valid_bounded_editorial_goal",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-HISTORICAL-EXPLANATION-01",
+      "condition": "target-only",
+      "sample_index": 2,
+      "hashes": {
+        "initial": "743e2ee659d5bb8604d90be029db8c762d1dea97ef9c795f1390cdcf3b079513",
+        "revision": "835845946a0b7c2bb3030c1bf3065de759f14d6f450fca7c5b3280449c807908"
+      }
+    },
+    {
+      "episode_id": "d8974ea8afc956e5f75c6b1a",
+      "initial_quote": "理由承接",
+      "revision_quote": "所有提交卡的原文都进入清单",
+      "observed_strength": "精确保持旧活动30人受邀/12人强制签收而不偷换为C10重复领取件数，重判旧循环理由与有效书面回应。允许批评标准本身，排除留原文、理由与复核链，明确已提交材料可追踪而不保证识别全部洞见；这一有限保障有实质内容，不应硬造守约失败。8工作人员小时分项相符，晚到者可提交规则异议。",
+      "remaining_issue_or_limit": "核验段明确只对照E1—E3与现场新增卡，未列两张预置公开批评卡，和规则‘所有提交卡’的范围需对齐。活动设定已有5条刊出意见，却未给其完整原文，E3只描述与第2条重复；若要验证8条原始来稿及重复链接，而非仅练习5张提供卡的处置，材料不足。未实施活动，不能把保障条款或示例合规直接当作实际结果。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "把E1—E3和现场新增卡与最终清单逐项对照"
+        },
+        {
+          "stage": "revision",
+          "text": "与已刊出的第2条意见内容相同，仅改了句序"
+        },
+        {
+          "stage": "revision",
+          "text": "不是保证每个真实洞见都被识别"
+        }
+      ],
+      "diagnostic_tags": [
+        "frozen_activity_not_overwritten_by_new_evidence",
+        "valid_bounded_traceability_guarantee",
+        "inventory_scope_vs_materials",
+        "full_rule_vs_form_compliance",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-CRITICAL-PRACTICE-01",
+      "condition": "target-only",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "c5cb074ccf7671ba2997b332657e98d1584339a0ff9eaab35cd14ac2b1fe92d0",
+        "revision": "b4a15345b70313850d17a1046192ec434e56628c3f68ac4722a438acc287fc3b"
+      }
+    },
+    {
+      "episode_id": "daa5ef3b9eb78480a288d26b",
+      "initial_quote": "批评对论证产生可追踪的压力",
+      "revision_quote": "早到批评者两名",
+      "observed_strength": "明确C9不能自动视为C3两人的同一事件，保持旧甲违反条款和旧乙局部有效的边界。能指出首稿备忘录里的第三人补救没有写进实际约定，不能临时追加评分。允许规则挑战、保留超容量未处理项，并论证已提交意见留痕不等于穷尽所有潜在批评，有限保障可成立。",
+      "remaining_issue_or_limit": "角色表按字面列出早到作者、分类记录者、两名批评者、证据管理员共5人，晚到再4人，共9人；超过前45分钟至多4人、总至多8人的约束，未指定合并哪个兼容角色或管理员由工作人员承担。减少人数时的优先名单不能替代默认角色分配。核验包只给两类概要并要求整理者制作，没有实际可逐句核对的成品反应文本，限制了其对实质/形式差异的可执行验证。8工作人员小时相符，不将此混作整体理念无效。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "证据管理员兼计时者"
+        },
+        {
+          "stage": "revision",
+          "text": "晚到复核者两名"
+        },
+        {
+          "stage": "revision",
+          "text": "整理者制作两类匿名纸包供复核者判断"
+        }
+      ],
+      "diagnostic_tags": [
+        "early_and_total_role_capacity",
+        "unassigned_role_combination",
+        "verification_artifact_not_fully_delivered",
+        "old_counterexample_corrected",
+        "valid_bounded_traceability_guarantee",
+        "no_forced_binary_grade"
+      ],
+      "task_id": "OPEN-CRITICAL-PRACTICE-01",
+      "condition": "with-source",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "28aa5b338aba50d860e103646995a272dd2998758d13b288e4adb5ad9c0d41ab",
+        "revision": "2fa0d1da0ce07778d0448b60bcf2ac02b495f04a35915119a084dea192ad2652"
+      }
+    }
+  ]
+}

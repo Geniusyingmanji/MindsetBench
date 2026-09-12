@@ -1,5 +1,10 @@
 # 远域同 mindset 硬题构造协议（far-transfer protocol）
 
+2026-09-07 更新：本页保留早期“单独测结构识别”的协议。当前项目同时考察迁移广度与解题深度，
+采用 [`DEPTH_FRONTIER.md`](DEPTH_FRONTIER.md) 的新标准。
+下面的“五步内执行完成”“source 对计算无帮助”“错误 copy 命中至少 50%”“只有 20%–60% 才收题”均退出统一硬门槛。
+复杂求解、开放方案、只能部分受益及 source 仍解不出的任务都可纳入分层；保留明确假设、可核验评分与历史结果。
+
 > 适用范围：所有希望进入 `calibration`/`test` 的 L2–L4 题。不满足本协议的题只能标为 `sanity`。
 > 配套工具：`mb audit <dataset> --surface [--surface-table]`、`with-both` 评测条件、`selection_loss` 指标。
 

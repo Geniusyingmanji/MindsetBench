@@ -1,0 +1,90 @@
+{
+  "date": "2026-09-10",
+  "heartbeat_trigger_utc": "2026-09-10T14:25:25.125Z",
+  "status": "preregistered-before-collection",
+  "experiment_id": "depth-open-interpretation-gpt56-20260910-r1",
+  "suite": "data/open/depth-open-interpretation2.json",
+  "suite_sha256": "0cb601d04920c2b2ae53baef6f0b6f65670bc77ba82d18e7ac7a4a5319ab5f07",
+  "database": "artifacts/runs/depth-open-interpretation-gpt56-20260910.sqlite",
+  "model": "gpt-5.6-sol",
+  "conditions": [
+    "target-only",
+    "with-source"
+  ],
+  "samples_per_item": 2,
+  "task_count": 2,
+  "planned_episodes": 8,
+  "planned_stage_calls": 16,
+  "max_output_tokens_per_stage": 16384,
+  "base_seed": 2026091022,
+  "concurrency": 2,
+  "request_timeout_seconds": 480,
+  "max_retries": 1,
+  "saved_stage_responses_at_registration": 0,
+  "accuracy": null,
+  "budget": {
+    "round_new_candidates": 2,
+    "round_new_planned_stage_calls": 16,
+    "round_new_call_cap": 40,
+    "prior_china_date_planned_calls": 64,
+    "china_date_total_planned_calls": 80,
+    "daily_cap": 160,
+    "note": "Stage reservations count both waves. HTTP parameter negotiation/retries are separate; old completed queues are not reissued."
+  },
+  "construction": {
+    "new_target_families": [
+      "translation-model",
+      "collective-agency"
+    ],
+    "parent_suite": "data/open/depth-open-synthesis2.json",
+    "unchanged": [
+      "physical solved sources",
+      "six public rubric dimensions",
+      "two-wave system/template",
+      "equal 16384 token caps across both conditions and stages"
+    ],
+    "depth_hypothesis": "Solver-generated meaning/agency models must constrain old cases, self-generated contrasts and real public artifacts, then survive new provenance/authorization evidence. No unique preferred social theory is supplied.",
+    "not_a_claim": [
+      "monotonic or certified difficulty",
+      "single-factor comparison with old families",
+      "independent human review",
+      "online active learning"
+    ]
+  },
+  "parameter_provenance": {
+    "requested_temperature": 0,
+    "effective_temperature": null,
+    "seed_honored": null,
+    "note": "Prior Matrix runs removed temperature; requested seed does not establish endpoint support."
+  },
+  "evaluation": {
+    "automatic_semantic_score": false,
+    "author_diagnostic_is_independent": false,
+    "read_all_completed_answers": true,
+    "retain_effective_answers": true,
+    "focus": [
+      "same surface label versus independent evidence of meaning",
+      "partial contribution versus precise authorization",
+      "shared local coordination versus group purpose and future representation",
+      "valid bounded translation/agency goals versus rhetorical weakening",
+      "old counterfactual inputs and actually delivered participant materials"
+    ],
+    "screening": "Two complete cold starts per condition are a pilot, not the five-sample collection gate. No retirement or stable source-effect claim from author tags."
+  },
+  "failure_policy": {
+    "bounded_provider_failure": "Stop after configured retry exhaustion, retain answers and notify. No health probes or alternative queue.",
+    "truncation": "Keep original answers; any authorized budget retest needs a new ID and both conditions, never only failed samples. Current maximum remains 16384.",
+    "format": "Open prose has no automatic exact-answer score."
+  },
+  "startup_checks": [
+    "Priority 120/24 and all thirteen prior open queues verified ended.",
+    "Shared lock idle, no calibration process; new DB must be absent before launch.",
+    "Frozen suite/source/rubric, counterexamples and multiple valid modelling directions are checked offline before any provider request."
+  ],
+  "limitations": [
+    "Local construction witnesses are not independent human semantic validation.",
+    "Multiple acceptable theories and finite public purposes must remain admissible.",
+    "Fixed evidence waves do not provide feedback from the solver's proposed queries.",
+    "All new tasks are dev-unreviewed and are not counted as certified high-difficulty items."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "date": "2026-09-07",
+  "action": "exclude-from-current-research-preserve-frozen-evaluation-snapshots",
+  "model": "gpt-5.6-sol",
+  "completion_token_budget": 8192,
+  "cases": [
+    {
+      "case_id": "DEPTH-POLICY-L3-01",
+      "target_only": {"correct": 5, "trials": 5, "all_completed": true},
+      "experiments": ["depth6-gpt56-20260907-r1"],
+      "snapshot": "data/manifests/depth-frontier6.json",
+      "note": "One source response has a missing JSON brace despite describing the optimal policy. This does not create cold-start headroom or demonstrate failed mindset transfer."
+    },
+    {
+      "case_id": "DEPTH-POLICY-L3-02",
+      "target_only": {"correct": 5, "trials": 5, "all_completed": true},
+      "experiments": ["depth6-gpt56-20260907-r1"],
+      "snapshot": "data/manifests/depth-frontier6.json"
+    },
+    {
+      "case_id": "DEPTH-ALLOCATION-L4-01",
+      "target_only": {"correct": 5, "trials": 5, "all_completed": true},
+      "experiments": ["depth-allocation-gpt56-20260907-r1", "depth-allocation-confirm-gpt56-20260907-r2"],
+      "base_seeds": [0, 20260907],
+      "snapshot": "data/manifests/depth-allocation2.json",
+      "note": "First four-condition matrix 12/12 plus two new-seed cold-start responses 2/2. Primal/dual certificates verified, but no difficulty headroom."
+    },
+    {
+      "case_id": "DEPTH-ALLOCATION-L4-02",
+      "target_only": {"correct": 5, "trials": 5, "all_completed": true},
+      "experiments": ["depth-allocation-gpt56-20260907-r1", "depth-allocation-confirm-gpt56-20260907-r2"],
+      "base_seeds": [0, 20260907],
+      "snapshot": "data/manifests/depth-allocation2.json",
+      "note": "First four-condition matrix 12/12 plus two new-seed cold-start responses 2/2. Population transport did not produce observed headroom."
+    }
+  ],
+  "restore": "All cases, sources, gold and graders remain in frozen snapshots for reproducibility. Add the appropriate case IDs/manifests back to current-research to restore active membership. Do not mutate snapshots while evaluation is running.",
+  "caveat": "Development screening is model- and budget-specific, not an independent held-out test or a model-invariant difficulty assessment."
+}

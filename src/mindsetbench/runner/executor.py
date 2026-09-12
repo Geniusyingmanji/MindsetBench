@@ -111,6 +111,13 @@ async def _run_trial(
         response=response,
         grade=grade,
         has_copy_probe=case.copy_probe is not None,
+        difficulty_family=case.difficulty.family if case.difficulty else None,
+        intended_difficulty_band=(case.difficulty.intended_band.value if case.difficulty else None),
+        calibrated_difficulty_band=(
+            case.difficulty.calibrated_band.value
+            if case.difficulty and case.difficulty.calibrated_band
+            else None
+        ),
     )
     return record if store.save_trial(record) else None
 

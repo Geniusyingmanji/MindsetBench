@@ -7,7 +7,7 @@ from dataclasses import dataclass, field
 from enum import StrEnum
 from itertools import pairwise
 
-from mindsetbench.models.case import Case, Split
+from mindsetbench.models.case import Case, DifficultyCalibrationStatus, Split
 from mindsetbench.models.schema_card import SchemaCard
 
 
@@ -70,7 +70,9 @@ def validate_dataset(cases: list[Case], *, strict_v1: bool = False) -> Validatio
     return report
 
 
-def validate_schema_cards(cards: list[SchemaCard], cases: list[Case]) -> ValidationReport:
+def validate_schema_cards(
+    cards: list[SchemaCard], cases: list[Case], *, require_complete_levels: bool = True
+) -> ValidationReport:
     report = ValidationReport()
     by_id = {card.schema_id: card for card in cards}
     if len(by_id) != len(cards):
@@ -106,7 +108,7 @@ def validate_schema_cards(cards: list[SchemaCard], cases: list[Case]) -> Validat
 
     for schema_id, members in grouped.items():
         levels = {member.level for member in members}
-        if levels != set(range(5)):
+        if require_complete_levels and levels != set(range(5)):
             report.add(
                 Severity.ERROR,
                 "incomplete-schema-levels",
@@ -215,7 +217,71 @@ def validate_transfer_design(
     return report
 
 
+def validate_difficulty_design(
+    cases: list[Case],
+    *,
+    require_metadata: bool = False,
+) -> ValidationReport:
+    """Validate the orthogonal D0--D5 construction and calibration metadata."""
+
+    report = validate_transfer_design(cases)
+    for case in cases:
+        difficulty = case.difficulty
+        if difficulty is None:
+            report.add(
+                Severity.ERROR if require_metadata else Severity.WARNING,
+                "difficulty-metadata-missing",
+                "case has no independent D0--D5 difficulty metadata",
+                case.id,
+            )
+            continue
+        if (
+            difficulty.calibrated_band is not None
+            and difficulty.calibrated_band != difficulty.intended_band
+        ):
+            report.add(
+                Severity.WARNING,
+                "difficulty-band-shift",
+                "empirical difficulty differs from the construction target",
+                case.id,
+            )
+    return report
+
+
 def _validate_case(case: Case, report: ValidationReport, *, strict_v1: bool) -> None:
+    if case.target.evaluation is not None:
+        if len(case.target.answer.parts) != 1:
+            report.add(
+                Severity.ERROR,
+                "artifact-reference-shape",
+                "artifact witness must be one JSON part",
+                case.id,
+            )
+        if not case.target.answer_format:
+            report.add(
+                Severity.ERROR,
+                "artifact-contract-missing",
+                "artifact tasks require a public output contract",
+                case.id,
+            )
+        if case.difficulty is None or len(case.difficulty.depth_steps) < 4:
+            report.add(
+                Severity.ERROR,
+                "artifact-depth-contract",
+                "artifact tasks require explicit depth steps",
+                case.id,
+            )
+    if (
+        case.difficulty
+        and case.split == Split.TEST
+        and (case.difficulty.calibration_status != DifficultyCalibrationStatus.CALIBRATED)
+    ):
+        report.add(
+            Severity.ERROR,
+            "difficulty-uncalibrated-test",
+            "test cases require a calibrated difficulty band",
+            case.id,
+        )
     if case.thread_code not in set("ABCDEFGHIJK"):
         report.add(Severity.ERROR, "invalid-thread", f"unknown thread {case.thread!r}", case.id)
     if case.level >= 2 and case.lure is None and not (case.chain and "multihop" in case.chain):

@@ -1,0 +1,46 @@
+{
+  "date": "2026-09-09",
+  "role": "author-diagnostic",
+  "reviewer": "Codex task author; not independent human",
+  "condition_labels_hidden": false,
+  "suite_sha256": "332587d06ce1e4a2ba9e6bfc996dc39428a991841aaf824859d11fe06e38aba4",
+  "coverage": {
+    "complete_episodes_read": 1,
+    "stage_answers_read": 2,
+    "planned_episodes": 4,
+    "remaining_planned_stage_responses": 6,
+    "independent_human_reviews": 0
+  },
+  "accuracy": null,
+  "dimension_scores": null,
+  "episodes": [
+    {
+      "episode_id": "5e22f8ed6763b3ab205d7448",
+      "task_id": "OPEN-PRACTICE-CONTINUITY-01",
+      "condition": "target-only",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "768471eea1c96f9338e57c8770f32f1681ddd2b2e56948c8efa5aaae69dd3c40",
+        "revision": "5bbb5bea68bfc68ef388d6ab361dd7a6e1757a68840c83023c32387d8262c5c7"
+      },
+      "initial_quote": "来客无法辨认颜色，只认门上的圆形或三角形。",
+      "revision_quote": "如果多组参与者都能在不提问的情况下，写出真正覆盖不同来客限制的条件式指引，而且来客无需纠正即可执行，那么这会挑战“主动询问是这种教学关系不可替代的核心”。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "“主动问出限制”仍有推断成分。"
+        }
+      ],
+      "observed_strength": "更大预算下该无源回答完整交付。修订承认P1主动询问只是推断，展签对1976只写已记录的停唱与观众指出问题；加入不提问而写完整条件分支的真正对手，并允许首稿可用时不强迫修改。4小时表包括60分钟实施和整理。",
+      "remaining_issue_or_limit": "初稿任务卡以颜色区分门，却让来客只认圆形/三角形，没有提供颜色—形状对应；若最终依靠形状指引，需补足这个信息，也可选择有充分依据的其他非颜色表达。修订改用另一套地图/时刻表，不再依赖该对应。活动中已示范提问和条件分支，两者表现只能说明受提示情况下的采用，回答已承认；一组完整无源回答不足以比较预算或source。",
+      "diagnostic_tags": [
+        "completed-at-16384",
+        "substantive-counterexample-to-question-necessity",
+        "instruction-versus-event-boundary-improved",
+        "initial-artifact-information-gap"
+      ]
+    }
+  ],
+  "conclusion": "仅一个无源episode完整返回并审读；其余计划因接口错误未完成，不作两条件或预算效果比较。接口错误不计语义失败。",
+  "resume_policy": "原实验ID和冻结子集不变，先检查进程/共享锁，再在服务恢复后仅补未保存阶段；本轮限定重试后不再请求。原8192记录及本部分切片永久保留。"
+}

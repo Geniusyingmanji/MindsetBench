@@ -36,11 +36,14 @@ def verify_case(case: Case) -> VerificationResult:
 def _load_builtin_verifiers() -> None:
     # Import side effects populate the registry. Kept lazy so package imports stay cheap.
     from mindsetbench.verification import (  # noqa: F401
+        depth_allocation,
+        depth_archive,
+        depth_frontier,
+        depth_performative,
         expansion_cases,
         far_credible_commitment,
         far_delayed_feedback,
         far_evidence_independence,
-        far_hard_boundary_seeds,
         far_horizon_exploration,
         far_invariant_reachability,
         far_latent_mechanism,

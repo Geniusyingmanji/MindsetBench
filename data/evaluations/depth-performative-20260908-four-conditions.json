@@ -1,0 +1,212 @@
+{
+  "date": "2026-09-08",
+  "status": "complete-four-normal-conditions",
+  "saved_trials": 40,
+  "source_reports": [
+    "data/evaluations/depth-performative-20260908-complete.json",
+    "data/evaluations/depth-performative-controls-20260908-complete.json"
+  ],
+  "dataset_sha256": "a865127adf96b4d7699bbb5019294a839ea380707f61ce22b0edaa533ad4da76",
+  "requested_model": "gpt-5.6-sol",
+  "completion_budget": 16384,
+  "base_seed": 20260908,
+  "rows": [
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-01",
+      "condition": "target-only",
+      "experiment_id": "depth-performative-gpt56-20260908-r1",
+      "samples": 5,
+      "exact_success": 3,
+      "optimal_policy": 4,
+      "truthful_cost": 3,
+      "model_count": 5,
+      "compatible_countermodels": 5,
+      "different_counterfactuals": 5,
+      "executable_policy": 5,
+      "actual_worst_costs": [
+        12,
+        12,
+        12,
+        12,
+        14
+      ],
+      "mean_worst_cost": 12.4,
+      "oracle_cost": 12,
+      "failure_categories": {
+        "semantic-failure": 2
+      }
+    },
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-01",
+      "condition": "with-source",
+      "experiment_id": "depth-performative-gpt56-20260908-r1",
+      "samples": 5,
+      "exact_success": 3,
+      "optimal_policy": 4,
+      "truthful_cost": 3,
+      "model_count": 5,
+      "compatible_countermodels": 5,
+      "different_counterfactuals": 5,
+      "executable_policy": 5,
+      "actual_worst_costs": [
+        12,
+        12,
+        13,
+        12,
+        12
+      ],
+      "mean_worst_cost": 12.2,
+      "oracle_cost": 12,
+      "failure_categories": {
+        "semantic-failure": 2
+      }
+    },
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-02",
+      "condition": "target-only",
+      "experiment_id": "depth-performative-gpt56-20260908-r1",
+      "samples": 5,
+      "exact_success": 0,
+      "optimal_policy": 0,
+      "truthful_cost": 3,
+      "model_count": 5,
+      "compatible_countermodels": 5,
+      "different_counterfactuals": 5,
+      "executable_policy": 5,
+      "actual_worst_costs": [
+        15,
+        14,
+        15,
+        14,
+        14
+      ],
+      "mean_worst_cost": 14.4,
+      "oracle_cost": 11,
+      "failure_categories": {
+        "semantic-failure": 5
+      }
+    },
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-02",
+      "condition": "with-source",
+      "experiment_id": "depth-performative-gpt56-20260908-r1",
+      "samples": 5,
+      "exact_success": 0,
+      "optimal_policy": 0,
+      "truthful_cost": 2,
+      "model_count": 5,
+      "compatible_countermodels": 5,
+      "different_counterfactuals": 5,
+      "executable_policy": 5,
+      "actual_worst_costs": [
+        14,
+        16,
+        14,
+        14,
+        17
+      ],
+      "mean_worst_cost": 15.0,
+      "oracle_cost": 11,
+      "failure_categories": {
+        "semantic-failure": 5
+      }
+    },
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-01",
+      "condition": "with-both",
+      "experiment_id": "depth-performative-lure-gpt56-20260908-r2",
+      "samples": 5,
+      "exact_success": 5,
+      "optimal_policy": 5,
+      "truthful_cost": 5,
+      "model_count": 5,
+      "compatible_countermodels": 5,
+      "different_counterfactuals": 5,
+      "executable_policy": 5,
+      "actual_worst_costs": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "mean_worst_cost": 12.0,
+      "oracle_cost": 12,
+      "failure_categories": {}
+    },
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-01",
+      "condition": "with-lure",
+      "experiment_id": "depth-performative-lure-gpt56-20260908-r2",
+      "samples": 5,
+      "exact_success": 5,
+      "optimal_policy": 5,
+      "truthful_cost": 5,
+      "model_count": 5,
+      "compatible_countermodels": 5,
+      "different_counterfactuals": 5,
+      "executable_policy": 5,
+      "actual_worst_costs": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "mean_worst_cost": 12.0,
+      "oracle_cost": 12,
+      "failure_categories": {}
+    },
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-02",
+      "condition": "with-both",
+      "experiment_id": "depth-performative-lure-gpt56-20260908-r2",
+      "samples": 5,
+      "exact_success": 0,
+      "optimal_policy": 0,
+      "truthful_cost": 2,
+      "model_count": 5,
+      "compatible_countermodels": 5,
+      "different_counterfactuals": 5,
+      "executable_policy": 5,
+      "actual_worst_costs": [
+        12,
+        20,
+        12,
+        18,
+        14
+      ],
+      "mean_worst_cost": 15.2,
+      "oracle_cost": 11,
+      "failure_categories": {
+        "semantic-failure": 5
+      }
+    },
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-02",
+      "condition": "with-lure",
+      "experiment_id": "depth-performative-lure-gpt56-20260908-r2",
+      "samples": 5,
+      "exact_success": 0,
+      "optimal_policy": 0,
+      "truthful_cost": 4,
+      "model_count": 5,
+      "compatible_countermodels": 5,
+      "different_counterfactuals": 5,
+      "executable_policy": 5,
+      "actual_worst_costs": [
+        14,
+        12,
+        18,
+        14,
+        15
+      ],
+      "mean_worst_cost": 14.6,
+      "oracle_cost": 11,
+      "failure_categories": {
+        "semantic-failure": 5
+      }
+    }
+  ],
+  "interpretation": "Development screening, five samples per condition. All forty responses pass model count, compatible and distinct witnesses, and executability. The persistent-state case remains unsolved in all four normal conditions. A later irrelevant-reference batch does better on the reset case; small noncontemporaneous samples and unpinned model alias preclude a causal improvement claim. This summary does not include the new H3 diagnostic conditions."
+}

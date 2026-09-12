@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-08",
+  "action": "exclude-from-current-research-preserve-frozen-evaluation-snapshot",
+  "newly_excluded_case_ids": ["DEPTH-ARCHIVE-L4-02"],
+  "previously_excluded_case_ids": ["DEPTH-ARCHIVE-L4-01"],
+  "experiment_id": "depth-archive-gpt56-20260908-r1",
+  "model": "gpt-5.6-sol",
+  "completion_token_budget": 16384,
+  "saved_trials": 20,
+  "regraded_target_only": {"DEPTH-ARCHIVE-L4-01": "5/5", "DEPTH-ARCHIVE-L4-02": "4/5"},
+  "regraded_with_source": {"DEPTH-ARCHIVE-L4-01": "5/5", "DEPTH-ARCHIVE-L4-02": "4/5"},
+  "reason": "The frontier case is not excluded by pretending 4/5 exceeds 80%. It is excluded on audited semantic-difficulty grounds: the only cold-start failure contains one surplus closing JSON brace. Removing exactly that brace for diagnosis produces a solution satisfying all seven semantic criteria. Its official score remains 4/5. The source condition has the same pattern. No observed semantic cold-start headroom justifies retaining this as a high-difficulty candidate.",
+  "grading_revision": "Balanced book-title delimiters around provenance groups are semantically equivalent to the bare names printed in the prompt. All twenty saved answers were read-only regraded; two stored false scores become true. The two surplus-brace failures remain false. Frozen inputs, original responses, and original SQLite grades were not modified.",
+  "evidence": "data/evaluations/depth-archive-20260908-regraded.json",
+  "snapshot_manifest": "data/manifests/depth-archive2.json",
+  "removed_active_manifest": "data/manifests/depth-archive-active.json",
+  "restore": "The full two-case frozen manifest still runs directly. To reactivate selected cases, recreate depth-archive-active.json with datasets=[depth-archive2.json] and the desired case_ids, then include it in current-research.json.",
+  "caveat": "Development screening, five answers per condition, not proof of universal easiness. No claim of positive or negative transfer. No lure expansion is warranted before reconstructing semantic difficulty."
+}

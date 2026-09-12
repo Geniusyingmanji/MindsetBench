@@ -1,0 +1,5 @@
+{
+  "name": "depth-allocation2",
+  "description": "Joint counterfactual modeling, transport and minimax optimality certificates; uncalibrated development batch.",
+  "datasets": ["../v1/depth-allocation.yaml"]
+}

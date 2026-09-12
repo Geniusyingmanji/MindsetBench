@@ -1,0 +1,111 @@
+{
+  "date": "2026-09-09",
+  "status": "preregistered-before-collection",
+  "experiment_id": "depth-open-constitutive-confirm-gpt56-20260909-r2",
+  "suite": "data/open/depth-open-constitutive2.json",
+  "suite_sha256": "e7e78d908b02806f8f55cb607638df6aea737b169ca9b7d66ae6f1d670679c47",
+  "database": "artifacts/runs/depth-open-constitutive-confirm-gpt56-20260909.sqlite",
+  "model": "gpt-5.6-sol",
+  "conditions": [
+    "target-only",
+    "with-source"
+  ],
+  "samples_per_item": 3,
+  "task_count": 2,
+  "planned_episodes": 12,
+  "planned_stage_calls": 24,
+  "max_output_tokens_per_stage": 16384,
+  "base_seed": 2026090901,
+  "concurrency": 2,
+  "request_timeout_seconds": 480,
+  "max_retries": 1,
+  "saved_stage_responses_at_registration": 0,
+  "accuracy": null,
+  "budget": {
+    "round_new_candidates": 0,
+    "round_new_planned_stage_calls": 24,
+    "round_new_call_cap": 40,
+    "prior_china_date_planned_calls": 72,
+    "china_date_total_planned_calls": 96,
+    "daily_cap": 160,
+    "note": "Both stages count. Pre-register all two tasks and both conditions, not only prior failures. Reservations are not completed responses; actual HTTP attempts include negotiation/retry overhead."
+  },
+  "replication": {
+    "original_plan": "data/evaluations/depth-open-constitutive-20260909-plan.json",
+    "original_experiment_id": "depth-open-constitutive-gpt56-20260909-r1",
+    "original_database": "artifacts/runs/depth-open-constitutive-gpt56-20260909.sqlite",
+    "original_base_seed": 20260909,
+    "original_samples_per_task_condition": 2,
+    "additional_samples_per_task_condition": 3,
+    "pooled_samples_per_task_condition_if_complete": 5,
+    "new_family_count": 0,
+    "new_candidate_count": 0,
+    "unchanged": [
+      "entire OpenSuite including private calibration",
+      "system and public prompt template",
+      "model and endpoint",
+      "both conditions",
+      "output cap",
+      "requested temperature 0.0",
+      "request timeout, concurrency and retry cap"
+    ],
+    "changed": [
+      "new experiment ID and database",
+      "new base seed giving disjoint per-stage requested seeds",
+      "three fresh samples per task/condition instead of two"
+    ],
+    "pooling_note": "Keep experiment ID, cohort and seed in all records. Pool only exactly matching frozen suite/template/cap/model; inspect negotiation and duplicates. Five responses do not guarantee independent draws, seed support or semantic validity."
+  },
+  "startup_checks": [
+    "Priority depth6 120 and allocation 24 verified complete in SQLite.",
+    "Original constitutive experiment 16/16 stages, 8/8 complete; no calibration process; shared lock idle.",
+    "Original suite hash matches frozen SQLite. New database must be absent at launch.",
+    "Daily reservations before this batch 72; no new task text or source modifications.",
+    "Run offline configuration, disjoint-seed and quote-provenance checks before provider access."
+  ],
+  "evaluation": {
+    "mode": "collect-then-evidence-anchored-author-audit",
+    "automatic_semantic_score": false,
+    "author_diagnostic_is_independent": false,
+    "read_all_completed_answers": true,
+    "no_selective_resampling": true,
+    "dimensions": [
+      "framing",
+      "evidence",
+      "alternatives",
+      "inquiry",
+      "decision",
+      "revision"
+    ],
+    "preregistered_diagnostics": [
+      "Fixed counterfactual facts versus changed interpretations: especially E/F and S/M, and the model's own invented cases. Distinguish unknown from false or permission.",
+      "Actual first-draft claims versus claims attributed to it in revision. Record valid retention and justified revisions as well as overstatements.",
+      "Agreement between final concept boundaries/principles and the actual public artifact; an invisible memo cannot supply missing premises.",
+      "Verification target, observed help and claimed capability: a defended narrower goal is not automatically failure, but its report must match the evidence.",
+      "Research design versus claimed estimand, including semantic labels, shared vocabulary, paired content, carryover, small samples and unobserved implementation.",
+      "Counterexamples must satisfy the retained premises and challenge a retained claim; coherent value disagreements, implementation prerequisites and study limits are reported separately."
+    ],
+    "retirement_rule": "No automatic retirement. At least five complete cold-start responses is only a minimum sample gate; independently defensible semantic assessment and the stated >80% criterion still required. Open accuracy remains null.",
+    "control_expansion": "No lure run planned: open protocol only supports target-only/with-source, no independently established transfer window."
+  },
+  "parameter_provenance": {
+    "requested_temperature": 0,
+    "prior_observed_negotiation": [
+      "max_tokens->max_completion_tokens",
+      "dropped-temperature"
+    ],
+    "note": "Dropped temperature leaves the effective value provider-defined; do not claim it equals the requested 0 or infer a default. Requested seed is not proof that the endpoint honors it. Capture negotiation on every saved stage."
+  },
+  "failure_handling": [
+    "Bounded retry once per provider policy; stop on unresolved provider failure, preserve saved responses, no same-round probes or unrelated queue launches.",
+    "Any truncated stage remains. A higher-budget retest must use a new ID with both conditions for affected tasks; do not silently exceed the current wrapper's authorized cap or replace only a failed sample.",
+    "Do not discard identical text or empty records to manufacture diversity or accuracy."
+  ],
+  "limitations": [
+    "This follow-up was selected after inspecting the initial development answers, not an untouched holdout.",
+    "Two temporal cohorts under the same frozen task and cap; model routing/seed handling may differ, so retain cohort and parameter metadata.",
+    "Author diagnostics, even over five samples, are not independent human judgments or certified high difficulty.",
+    "Fixed-wave revisions are not adaptive query outcomes. No participant study or institutional intervention was actually performed.",
+    "Source benefit may be full, partial or absent; no positive-transfer filtering."
+  ]
+}

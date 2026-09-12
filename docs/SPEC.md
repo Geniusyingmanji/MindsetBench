@@ -1,4 +1,12 @@
-# Mindset 迁移 Bench：难度划分定义
+# Mindset 迁移 Bench：迁移距离与思考深度
+
+2026-09-07 更新：L0–L4 只表述迁移距离；思考深度通过 `difficulty.depth_steps`、建模与方案验证要求独立描述。
+`intended_band` 与 `calibrated_band` 分开，前者是构造目标，后者须有实测依据。允许 target 很难、source 只提供部分帮助或完全无帮助。
+本页下方旧的 20%–60% 统一净空要求和“增益必须随 L 单调”的规则不再是收题硬门槛。
+新的开放方案评分契约及校准协议见 [`DEPTH_FRONTIER.md`](DEPTH_FRONTIER.md)。
+
+类型化新增字段：`target.evaluation` 指定版本化语义评分器；`target.answer` 在此模式下是一份有效参考见证，
+不是唯一答案。prompt 只携带 `response_mode=json-artifact` 与公开输出格式，评分器及见证留在 gold view。
 
 > 定位：三层反馈可观测性 benchmark（mindset.md 第四章）中层3"跨域仅分数"的迁移距离子轴。
 > 目的：把"举一反三"操作化成可测量的连续难度梯度，考察模型/技能库把源题的 mindset（Schema）迁移到远域目标题的能力。

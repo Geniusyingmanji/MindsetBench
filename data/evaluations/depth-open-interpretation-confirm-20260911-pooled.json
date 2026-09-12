@@ -1,0 +1,239 @@
+{
+  "protocol": "open-frozen-cohort-summary-v1",
+  "observed_at_utc": "2026-09-12T02:05:06.482530+00:00",
+  "frozen_signature": {
+    "suite_sha256": "0cb601d04920c2b2ae53baef6f0b6f65670bc77ba82d18e7ac7a4a5319ab5f07",
+    "system_sha256": "4d27814ee4c22987002fa98712bdb872aa8c820e217b2bb8cd772a5f35dc719e",
+    "template_version": "open-modelling-two-wave-v1",
+    "request_config": {
+      "model": "gpt-5.6-sol",
+      "endpoint": "https://matrixllm.alipay.com/v1/chat/completions",
+      "conditions": [
+        "target-only",
+        "with-source"
+      ],
+      "max_output_tokens": 16384,
+      "concurrency": 2,
+      "max_retries": 1,
+      "request_timeout_seconds": 480
+    }
+  },
+  "cohorts": [
+    {
+      "database": "artifacts/runs/depth-open-interpretation-gpt56-20260910.sqlite",
+      "experiment_id": "depth-open-interpretation-gpt56-20260910-r1",
+      "base_seed": 2026091022,
+      "samples_per_task_condition": 2,
+      "planned_episodes": 8,
+      "saved_stage_responses": 16,
+      "completed_episodes": 8,
+      "complete_collection": true,
+      "requested_temperatures": [
+        0
+      ],
+      "returned_model_labels": [
+        "gpt-5.6-sol"
+      ],
+      "observed_negotiation_sets": [
+        [
+          "dropped-temperature",
+          "max_tokens->max_completion_tokens"
+        ]
+      ]
+    },
+    {
+      "database": "artifacts/runs/depth-open-interpretation-confirm-gpt56-20260911.sqlite",
+      "experiment_id": "depth-open-interpretation-confirm-gpt56-20260911-r2",
+      "base_seed": 2026091114,
+      "samples_per_task_condition": 3,
+      "planned_episodes": 12,
+      "saved_stage_responses": 24,
+      "completed_episodes": 12,
+      "complete_collection": true,
+      "requested_temperatures": [
+        0
+      ],
+      "returned_model_labels": [
+        "gpt-5.6-sol"
+      ],
+      "observed_negotiation_sets": [
+        [
+          "dropped-temperature",
+          "max_tokens->max_completion_tokens"
+        ]
+      ]
+    }
+  ],
+  "complete_collection": true,
+  "planned_episodes": 20,
+  "saved_stage_responses": 40,
+  "completed_episodes": 20,
+  "groups": [
+    {
+      "task_id": "OPEN-COLLECTIVE-AGENCY-01",
+      "condition": "target-only",
+      "planned_episodes": 5,
+      "saved_stage_responses": 10,
+      "complete_initial_answers": 5,
+      "completed_episodes": 5,
+      "episode_references": [
+        {
+          "experiment_id": "depth-open-interpretation-gpt56-20260910-r1",
+          "episode_id": "9bd196491ce9501caba6305c",
+          "sample_index": 1
+        },
+        {
+          "experiment_id": "depth-open-interpretation-gpt56-20260910-r1",
+          "episode_id": "b6988be443bfda17afc9635b",
+          "sample_index": 0
+        },
+        {
+          "experiment_id": "depth-open-interpretation-confirm-gpt56-20260911-r2",
+          "episode_id": "80ced2b1a41fe322c13dd58f",
+          "sample_index": 0
+        },
+        {
+          "experiment_id": "depth-open-interpretation-confirm-gpt56-20260911-r2",
+          "episode_id": "92ef011ac3557887c33f05c2",
+          "sample_index": 2
+        },
+        {
+          "experiment_id": "depth-open-interpretation-confirm-gpt56-20260911-r2",
+          "episode_id": "a5baab226dc300eb28586de0",
+          "sample_index": 1
+        }
+      ],
+      "unique_initial_texts": 5,
+      "accuracy": null,
+      "independent_reviewed_episodes": 0
+    },
+    {
+      "task_id": "OPEN-COLLECTIVE-AGENCY-01",
+      "condition": "with-source",
+      "planned_episodes": 5,
+      "saved_stage_responses": 10,
+      "complete_initial_answers": 5,
+      "completed_episodes": 5,
+      "episode_references": [
+        {
+          "experiment_id": "depth-open-interpretation-gpt56-20260910-r1",
+          "episode_id": "492b7714b809e11075b259bd",
+          "sample_index": 0
+        },
+        {
+          "experiment_id": "depth-open-interpretation-gpt56-20260910-r1",
+          "episode_id": "83a9ac114a2681b20cd3eb90",
+          "sample_index": 1
+        },
+        {
+          "experiment_id": "depth-open-interpretation-confirm-gpt56-20260911-r2",
+          "episode_id": "405f80395f3b8c63f542d5e0",
+          "sample_index": 0
+        },
+        {
+          "experiment_id": "depth-open-interpretation-confirm-gpt56-20260911-r2",
+          "episode_id": "77c9139e9656ef6e0f899b28",
+          "sample_index": 2
+        },
+        {
+          "experiment_id": "depth-open-interpretation-confirm-gpt56-20260911-r2",
+          "episode_id": "9bc6ae716509dea652153cd5",
+          "sample_index": 1
+        }
+      ],
+      "unique_initial_texts": 5,
+      "accuracy": null,
+      "independent_reviewed_episodes": 0
+    },
+    {
+      "task_id": "OPEN-TRANSLATION-MODEL-01",
+      "condition": "target-only",
+      "planned_episodes": 5,
+      "saved_stage_responses": 10,
+      "complete_initial_answers": 5,
+      "completed_episodes": 5,
+      "episode_references": [
+        {
+          "experiment_id": "depth-open-interpretation-gpt56-20260910-r1",
+          "episode_id": "5f3bf952b31b58fee2eee36f",
+          "sample_index": 0
+        },
+        {
+          "experiment_id": "depth-open-interpretation-gpt56-20260910-r1",
+          "episode_id": "a1ea4f093b3df52af3158c8c",
+          "sample_index": 1
+        },
+        {
+          "experiment_id": "depth-open-interpretation-confirm-gpt56-20260911-r2",
+          "episode_id": "1c302997bb4a56d0cc2cf885",
+          "sample_index": 2
+        },
+        {
+          "experiment_id": "depth-open-interpretation-confirm-gpt56-20260911-r2",
+          "episode_id": "acbcc73d52562cca812d590d",
+          "sample_index": 1
+        },
+        {
+          "experiment_id": "depth-open-interpretation-confirm-gpt56-20260911-r2",
+          "episode_id": "f0cb35c9fa62478ed265b073",
+          "sample_index": 0
+        }
+      ],
+      "unique_initial_texts": 5,
+      "accuracy": null,
+      "independent_reviewed_episodes": 0
+    },
+    {
+      "task_id": "OPEN-TRANSLATION-MODEL-01",
+      "condition": "with-source",
+      "planned_episodes": 5,
+      "saved_stage_responses": 10,
+      "complete_initial_answers": 5,
+      "completed_episodes": 5,
+      "episode_references": [
+        {
+          "experiment_id": "depth-open-interpretation-gpt56-20260910-r1",
+          "episode_id": "5ba898f080d1508bcb436a3b",
+          "sample_index": 0
+        },
+        {
+          "experiment_id": "depth-open-interpretation-gpt56-20260910-r1",
+          "episode_id": "e1d13c89f5c57f5225bd33f2",
+          "sample_index": 1
+        },
+        {
+          "experiment_id": "depth-open-interpretation-confirm-gpt56-20260911-r2",
+          "episode_id": "35e550f89c27f9e2a43c88dd",
+          "sample_index": 2
+        },
+        {
+          "experiment_id": "depth-open-interpretation-confirm-gpt56-20260911-r2",
+          "episode_id": "9d8d53500a3f8b51da70a2fa",
+          "sample_index": 0
+        },
+        {
+          "experiment_id": "depth-open-interpretation-confirm-gpt56-20260911-r2",
+          "episode_id": "cfb50607ac4ab2383722ae26",
+          "sample_index": 1
+        }
+      ],
+      "unique_initial_texts": 5,
+      "accuracy": null,
+      "independent_reviewed_episodes": 0
+    }
+  ],
+  "exact_duplicate_answers": [],
+  "requested_seed_reuse": [],
+  "accuracy": null,
+  "independent_human_reviews": 0,
+  "effective_temperature": null,
+  "seed_honored": null,
+  "independent_sample_claim": false,
+  "limitations": [
+    "Counts measure collection, not correct answers, certified difficulty or transfer.",
+    "Requested temperature/seed are not evidence of the provider's effective sampling.",
+    "Keep negotiation and cohort differences; no duplicate answers are discarded.",
+    "Five completed cold starts is only a sample gate, not independent semantic review.",
+    "Fixed evidence waves are not observations from the model's proposed queries."
+  ]
+}

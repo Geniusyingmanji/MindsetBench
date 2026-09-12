@@ -1,0 +1,3560 @@
+{
+  "snapshot_utc": "2026-09-07T17:58:14.217429+00:00",
+  "experiment_id": "depth-archive-gpt56-20260908-r1",
+  "config": {
+    "experiment_id": "depth-archive-gpt56-20260908-r1",
+    "model": "gpt-5.6-sol",
+    "conditions": [
+      "target-only",
+      "with-source"
+    ],
+    "samples_per_item": 5,
+    "seed": 20260908,
+    "temperature": 0,
+    "max_output_tokens": 16384,
+    "concurrency": 2,
+    "max_retries": 1,
+    "request_timeout_seconds": 480
+  },
+  "saved_trials": 20,
+  "returned_models": {
+    "gpt-5.6-sol": 20
+  },
+  "parameter_adaptations": [
+    "dropped-temperature",
+    "max_tokens->max_completion_tokens"
+  ],
+  "groups": [
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-01",
+      "condition": "target-only",
+      "scored": 5,
+      "planned": 5,
+      "correct": 5,
+      "failure_categories": {},
+      "criteria": {
+        "legal-chronology": 5,
+        "minimum-repair": 5,
+        "necessary-and-possible-claims": 5,
+        "countermodel-witnesses": 5,
+        "executable-inquiry": 5,
+        "optimal-residual-ambiguity": 5,
+        "minimal-inquiry-cost": 5
+      },
+      "metrics": {
+        "feasible": {
+          "mean": 1,
+          "scored": 5
+        },
+        "repair_cost": {
+          "mean": 13,
+          "scored": 5
+        },
+        "repair_regret": {
+          "mean": 0,
+          "scored": 5
+        },
+        "correct_claims": {
+          "mean": 4,
+          "scored": 5
+        },
+        "valid_claim_witnesses": {
+          "mean": 8,
+          "scored": 5
+        },
+        "inquiry_feasible": {
+          "mean": 1,
+          "scored": 5
+        },
+        "residual_stories": {
+          "mean": 2,
+          "scored": 5
+        },
+        "worst_queries": {
+          "mean": 1,
+          "scored": 5
+        },
+        "residual_regret": {
+          "mean": 0,
+          "scored": 5
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-01",
+      "condition": "with-source",
+      "scored": 5,
+      "planned": 5,
+      "correct": 5,
+      "failure_categories": {},
+      "criteria": {
+        "legal-chronology": 5,
+        "minimum-repair": 5,
+        "necessary-and-possible-claims": 5,
+        "countermodel-witnesses": 5,
+        "executable-inquiry": 5,
+        "optimal-residual-ambiguity": 5,
+        "minimal-inquiry-cost": 5
+      },
+      "metrics": {
+        "feasible": {
+          "mean": 1,
+          "scored": 5
+        },
+        "repair_cost": {
+          "mean": 13,
+          "scored": 5
+        },
+        "repair_regret": {
+          "mean": 0,
+          "scored": 5
+        },
+        "correct_claims": {
+          "mean": 4,
+          "scored": 5
+        },
+        "valid_claim_witnesses": {
+          "mean": 8,
+          "scored": 5
+        },
+        "inquiry_feasible": {
+          "mean": 1,
+          "scored": 5
+        },
+        "residual_stories": {
+          "mean": 2,
+          "scored": 5
+        },
+        "worst_queries": {
+          "mean": 1,
+          "scored": 5
+        },
+        "residual_regret": {
+          "mean": 0,
+          "scored": 5
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-02",
+      "condition": "target-only",
+      "scored": 5,
+      "planned": 5,
+      "correct": 4,
+      "failure_categories": {
+        "format-or-contract": 1
+      },
+      "criteria": {
+        "legal-chronology": 4,
+        "minimum-repair": 4,
+        "necessary-and-possible-claims": 4,
+        "countermodel-witnesses": 4,
+        "executable-inquiry": 4,
+        "optimal-residual-ambiguity": 4,
+        "minimal-inquiry-cost": 4
+      },
+      "metrics": {
+        "feasible": {
+          "mean": 0.8,
+          "scored": 5
+        },
+        "repair_cost": {
+          "mean": 13,
+          "scored": 4
+        },
+        "repair_regret": {
+          "mean": 0,
+          "scored": 4
+        },
+        "correct_claims": {
+          "mean": 4,
+          "scored": 4
+        },
+        "valid_claim_witnesses": {
+          "mean": 8,
+          "scored": 4
+        },
+        "inquiry_feasible": {
+          "mean": 1,
+          "scored": 4
+        },
+        "residual_stories": {
+          "mean": 2,
+          "scored": 4
+        },
+        "worst_queries": {
+          "mean": 2,
+          "scored": 4
+        },
+        "residual_regret": {
+          "mean": 0,
+          "scored": 4
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-02",
+      "condition": "with-source",
+      "scored": 5,
+      "planned": 5,
+      "correct": 4,
+      "failure_categories": {
+        "format-or-contract": 1
+      },
+      "criteria": {
+        "legal-chronology": 4,
+        "minimum-repair": 4,
+        "necessary-and-possible-claims": 4,
+        "countermodel-witnesses": 4,
+        "executable-inquiry": 4,
+        "optimal-residual-ambiguity": 4,
+        "minimal-inquiry-cost": 4
+      },
+      "metrics": {
+        "feasible": {
+          "mean": 0.8,
+          "scored": 5
+        },
+        "repair_cost": {
+          "mean": 13,
+          "scored": 4
+        },
+        "repair_regret": {
+          "mean": 0,
+          "scored": 4
+        },
+        "correct_claims": {
+          "mean": 4,
+          "scored": 4
+        },
+        "valid_claim_witnesses": {
+          "mean": 8,
+          "scored": 4
+        },
+        "inquiry_feasible": {
+          "mean": 1,
+          "scored": 4
+        },
+        "residual_stories": {
+          "mean": 2,
+          "scored": 4
+        },
+        "worst_queries": {
+          "mean": 2,
+          "scored": 4
+        },
+        "residual_regret": {
+          "mean": 0,
+          "scored": 4
+        }
+      }
+    }
+  ],
+  "regrade": {
+    "revision_note": "archive-group-title-typography-v1.1: balanced book-title delimiters preserve group identity; objectives/worlds unchanged.",
+    "dataset": "data/manifests/depth-archive2.json",
+    "dataset_sha256": "a8a5fd2ceca9040785dc5030ad7c46b733b090f0c37df621ab9f11dd8b22bca0",
+    "full_frozen_dataset_verified": true,
+    "exact_prompts_verified": true,
+    "all_saved_trials_regraded": 20,
+    "original_database_modified": false,
+    "changed_trials": [
+      {
+        "case_id": "DEPTH-ARCHIVE-L4-01",
+        "condition": "with-source",
+        "sample_index": 1,
+        "stored_correct": false,
+        "regraded_correct": true,
+        "stored_parse_error": "invalid-artifact-contract: invalid or duplicated provenance group",
+        "regraded_parse_error": null
+      },
+      {
+        "case_id": "DEPTH-ARCHIVE-L4-02",
+        "condition": "with-source",
+        "sample_index": 2,
+        "stored_correct": false,
+        "regraded_correct": true,
+        "stored_parse_error": "invalid-artifact-contract: invalid or duplicated provenance group",
+        "regraded_parse_error": null
+      }
+    ]
+  },
+  "trials": [
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-01",
+      "condition": "target-only",
+      "sample_index": 0,
+      "prompt_sha256": "d44c62767a7d7683d0f338198e22902ddecf9b7a25586159e850c1632836163d",
+      "correct": true,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 6316,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 1,
+        "residual_regret": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"withdraw\":[\"报馆稿\",\"工会稿\",\"外地电\",\"地方志\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"登报\",\"封港\",\"罢工\",\"请愿\",\"调停\",\"撤令\",\"赔付\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"登报\",\"封港\",\"罢工\",\"请愿\",\"调停\",\"撤令\",\"赔付\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"请愿\",\"调停\",\"罢工\",\"撤令\",\"赔付\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前\",\"诉求后_调停前\"]},\"no\":{\"possible\":[\"诉求前_调停后\",\"诉求后_调停后\"]}}}",
+      "stored_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 1,
+          "residual_regret": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 1,
+          "residual_regret": 0
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-01",
+      "condition": "target-only",
+      "sample_index": 1,
+      "prompt_sha256": "d44c62767a7d7683d0f338198e22902ddecf9b7a25586159e850c1632836163d",
+      "correct": true,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 6483,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 1,
+        "residual_regret": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"withdraw\":[\"报馆稿\",\"工会稿\",\"外地电\",\"地方志\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"罢工\",\"登报\",\"请愿\",\"调停\",\"赔付\",\"撤令\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"罢工\",\"登报\",\"请愿\",\"调停\",\"赔付\",\"撤令\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前\",\"诉求后_调停前\"]},\"no\":{\"possible\":[\"诉求前_调停后\",\"诉求后_调停后\"]}}}",
+      "stored_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 1,
+          "residual_regret": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 1,
+          "residual_regret": 0
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-01",
+      "condition": "target-only",
+      "sample_index": 2,
+      "prompt_sha256": "d44c62767a7d7683d0f338198e22902ddecf9b7a25586159e850c1632836163d",
+      "correct": true,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 5552,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 1,
+        "residual_regret": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"withdraw\":[\"报馆稿\",\"工会稿\",\"外地电\",\"地方志\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"请愿\",\"调停\",\"罢工\",\"撤令\",\"赔付\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"请愿\",\"调停\",\"罢工\",\"撤令\",\"赔付\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前\",\"诉求后_调停前\"]},\"no\":{\"possible\":[\"诉求前_调停后\",\"诉求后_调停后\"]}}}",
+      "stored_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 1,
+          "residual_regret": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 1,
+          "residual_regret": 0
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-01",
+      "condition": "target-only",
+      "sample_index": 3,
+      "prompt_sha256": "d44c62767a7d7683d0f338198e22902ddecf9b7a25586159e850c1632836163d",
+      "correct": true,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 6521,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 1,
+        "residual_regret": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"赔付\",\"封港\",\"撤令\",\"复工\"],\"withdraw\":[\"报馆稿\",\"工会稿\",\"外地电\",\"地方志\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"赔付\",\"封港\",\"撤令\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"赔付\",\"封港\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"罢工\",\"登报\",\"请愿\",\"调停\",\"撤令\",\"赔付\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"赔付\",\"封港\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"罢工\",\"登报\",\"请愿\",\"调停\",\"撤令\",\"赔付\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"赔付\",\"封港\",\"撤令\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前\",\"诉求后_调停前\"]},\"no\":{\"possible\":[\"诉求前_调停后\",\"诉求后_调停后\"]}}}",
+      "stored_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 1,
+          "residual_regret": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 1,
+          "residual_regret": 0
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-01",
+      "condition": "target-only",
+      "sample_index": 4,
+      "prompt_sha256": "d44c62767a7d7683d0f338198e22902ddecf9b7a25586159e850c1632836163d",
+      "correct": true,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 5478,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 1,
+        "residual_regret": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"赔付\",\"封港\",\"撤令\",\"复工\"],\"withdraw\":[\"报馆稿\",\"工会稿\",\"外地电\",\"地方志\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"赔付\",\"封港\",\"撤令\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"请愿\",\"罢工\",\"调停\",\"赔付\",\"撤令\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"请愿\",\"罢工\",\"调停\",\"赔付\",\"撤令\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"赔付\",\"封港\",\"撤令\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前\",\"诉求后_调停前\"]},\"no\":{\"possible\":[\"诉求前_调停后\",\"诉求后_调停后\"]}}}",
+      "stored_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 1,
+          "residual_regret": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 1,
+          "residual_regret": 0
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-01",
+      "condition": "with-source",
+      "sample_index": 0,
+      "prompt_sha256": "68838b4de206bd26efc9e106cc89898a87db67c38ca258e50f0b09e05cb1d08e",
+      "correct": true,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 4969,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 1,
+        "residual_regret": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"withdraw\":[\"报馆稿\",\"工会稿\",\"外地电\",\"地方志\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"登报\",\"封港\",\"请愿\",\"罢工\",\"调停\",\"赔付\",\"撤令\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"请愿\",\"罢工\",\"调停\",\"赔付\",\"撤令\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前\",\"诉求后_调停前\"]},\"no\":{\"possible\":[\"诉求前_调停后\",\"诉求后_调停后\"]}}}",
+      "stored_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 1,
+          "residual_regret": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 1,
+          "residual_regret": 0
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-01",
+      "condition": "with-source",
+      "sample_index": 1,
+      "prompt_sha256": "68838b4de206bd26efc9e106cc89898a87db67c38ca258e50f0b09e05cb1d08e",
+      "correct": true,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 5099,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 1,
+        "residual_regret": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"withdraw\":[\"《报馆稿》\",\"《工会稿》\",\"《外地电》\",\"《地方志》\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"请愿\",\"调停\",\"罢工\",\"赔付\",\"撤令\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"请愿\",\"调停\",\"罢工\",\"赔付\",\"撤令\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前\",\"诉求后_调停前\"]},\"no\":{\"possible\":[\"诉求前_调停后\",\"诉求后_调停后\"]}}}",
+      "stored_grade": {
+        "correct": false,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": false,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": "invalid-artifact-contract: invalid or duplicated provenance group"
+          },
+          {
+            "index": 1,
+            "correct": false,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": "invalid-artifact-contract: invalid or duplicated provenance group"
+          },
+          {
+            "index": 2,
+            "correct": false,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": "invalid-artifact-contract: invalid or duplicated provenance group"
+          },
+          {
+            "index": 3,
+            "correct": false,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": "invalid-artifact-contract: invalid or duplicated provenance group"
+          },
+          {
+            "index": 4,
+            "correct": false,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": "invalid-artifact-contract: invalid or duplicated provenance group"
+          },
+          {
+            "index": 5,
+            "correct": false,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": "invalid-artifact-contract: invalid or duplicated provenance group"
+          },
+          {
+            "index": 6,
+            "correct": false,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": "invalid-artifact-contract: invalid or duplicated provenance group"
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": "invalid-artifact-contract: invalid or duplicated provenance group",
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 1,
+          "residual_regret": 0
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-01",
+      "condition": "with-source",
+      "sample_index": 2,
+      "prompt_sha256": "68838b4de206bd26efc9e106cc89898a87db67c38ca258e50f0b09e05cb1d08e",
+      "correct": true,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 5556,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 1,
+        "residual_regret": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"罢工\",\"登报\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"withdraw\":[\"报馆稿\",\"工会稿\",\"外地电\",\"地方志\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"罢工\",\"登报\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"罢工\",\"登报\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"请愿\",\"调停\",\"罢工\",\"赔付\",\"撤令\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"罢工\",\"登报\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"请愿\",\"调停\",\"罢工\",\"赔付\",\"撤令\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"罢工\",\"登报\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前\",\"诉求后_调停前\"]},\"no\":{\"possible\":[\"诉求前_调停后\",\"诉求后_调停后\"]}}}",
+      "stored_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 1,
+          "residual_regret": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 1,
+          "residual_regret": 0
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-01",
+      "condition": "with-source",
+      "sample_index": 3,
+      "prompt_sha256": "68838b4de206bd26efc9e106cc89898a87db67c38ca258e50f0b09e05cb1d08e",
+      "correct": true,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 5935,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 1,
+        "residual_regret": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"withdraw\":[\"报馆稿\",\"工会稿\",\"外地电\",\"地方志\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"封港\",\"罢工\",\"调停\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"登报\",\"请愿\",\"封港\",\"罢工\",\"调停\",\"撤令\",\"赔付\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"封港\",\"罢工\",\"登报\",\"请愿\",\"调停\",\"撤令\",\"赔付\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前\",\"诉求后_调停前\"]},\"no\":{\"possible\":[\"诉求前_调停后\",\"诉求后_调停后\"]}}}",
+      "stored_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 1,
+          "residual_regret": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 1,
+          "residual_regret": 0
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-01",
+      "condition": "with-source",
+      "sample_index": 4,
+      "prompt_sha256": "68838b4de206bd26efc9e106cc89898a87db67c38ca258e50f0b09e05cb1d08e",
+      "correct": true,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 6648,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 1,
+        "residual_regret": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"withdraw\":[\"报馆稿\",\"工会稿\",\"外地电\",\"地方志\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"罢工\",\"请愿\",\"调停\",\"撤令\",\"赔付\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"罢工\",\"请愿\",\"调停\",\"撤令\",\"赔付\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前\",\"诉求后_调停前\"]},\"no\":{\"possible\":[\"诉求前_调停后\",\"诉求后_调停后\"]}}}",
+      "stored_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 1,
+          "residual_regret": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 1,
+          "residual_regret": 0
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-02",
+      "condition": "target-only",
+      "sample_index": 0,
+      "prompt_sha256": "6222c2737cfde3182dba72dadcd596b9613d55f565a9c5b2b745a6775e33b93c",
+      "correct": true,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 6787,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 2,
+        "residual_regret": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"withdraw\":[\"报馆稿\",\"工会稿\",\"外地电\",\"地方志\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"请愿\",\"调停\",\"罢工\",\"赔付\",\"撤令\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"请愿\",\"调停\",\"罢工\",\"赔付\",\"撤令\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"登报\",\"封港\"],\"yes\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前_舆论前\",\"诉求后_调停前_舆论前\"]},\"no\":{\"possible\":[\"诉求前_调停后_舆论前\",\"诉求后_调停后_舆论前\"]}},\"no\":{\"possible\":[\"诉求前_调停后_舆论后\",\"诉求后_调停后_舆论后\"]}}}",
+      "stored_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 2,
+          "residual_regret": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 2,
+          "residual_regret": 0
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-02",
+      "condition": "target-only",
+      "sample_index": 1,
+      "prompt_sha256": "6222c2737cfde3182dba72dadcd596b9613d55f565a9c5b2b745a6775e33b93c",
+      "correct": false,
+      "failure_category": "format-or-contract",
+      "finish_reason": "stop",
+      "output_tokens": 6090,
+      "parse_error": "invalid-json-artifact: Extra data: line 1 column 842 (char 841)",
+      "artifact_metrics": {
+        "feasible": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"withdraw\":[\"报馆稿\",\"工会稿\",\"外地电\",\"地方志\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"封港\",\"请愿\",\"调停\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"登报\",\"封港\",\"请愿\",\"调停\",\"罢工\",\"赔付\",\"撤令\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"请愿\",\"调停\",\"罢工\",\"赔付\",\"撤令\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"登报\",\"封港\"],\"yes\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前_舆论前\",\"诉求后_调停前_舆论前\"]},\"no\":{\"possible\":[\"诉求前_调停后_舆论前\",\"诉求后_调停后_舆论前\"]}},\"no\":{\"possible\":[\"诉求前_调停后_舆论后\",\"诉求后_调停后_舆论后\"]}}}}",
+      "stored_grade": {
+        "correct": false,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": false,
+            "predicted": null,
+            "expected": "legal-chronology",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 842 (char 841)"
+          },
+          {
+            "index": 1,
+            "correct": false,
+            "predicted": null,
+            "expected": "minimum-repair",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 842 (char 841)"
+          },
+          {
+            "index": 2,
+            "correct": false,
+            "predicted": null,
+            "expected": "necessary-and-possible-claims",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 842 (char 841)"
+          },
+          {
+            "index": 3,
+            "correct": false,
+            "predicted": null,
+            "expected": "countermodel-witnesses",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 842 (char 841)"
+          },
+          {
+            "index": 4,
+            "correct": false,
+            "predicted": null,
+            "expected": "executable-inquiry",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 842 (char 841)"
+          },
+          {
+            "index": 5,
+            "correct": false,
+            "predicted": null,
+            "expected": "optimal-residual-ambiguity",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 842 (char 841)"
+          },
+          {
+            "index": 6,
+            "correct": false,
+            "predicted": null,
+            "expected": "minimal-inquiry-cost",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 842 (char 841)"
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 0,
+        "parse_error": "invalid-json-artifact: Extra data: line 1 column 842 (char 841)",
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": false,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": false,
+            "predicted": null,
+            "expected": "legal-chronology",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 842 (char 841)"
+          },
+          {
+            "index": 1,
+            "correct": false,
+            "predicted": null,
+            "expected": "minimum-repair",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 842 (char 841)"
+          },
+          {
+            "index": 2,
+            "correct": false,
+            "predicted": null,
+            "expected": "necessary-and-possible-claims",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 842 (char 841)"
+          },
+          {
+            "index": 3,
+            "correct": false,
+            "predicted": null,
+            "expected": "countermodel-witnesses",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 842 (char 841)"
+          },
+          {
+            "index": 4,
+            "correct": false,
+            "predicted": null,
+            "expected": "executable-inquiry",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 842 (char 841)"
+          },
+          {
+            "index": 5,
+            "correct": false,
+            "predicted": null,
+            "expected": "optimal-residual-ambiguity",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 842 (char 841)"
+          },
+          {
+            "index": 6,
+            "correct": false,
+            "predicted": null,
+            "expected": "minimal-inquiry-cost",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 842 (char 841)"
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 0,
+        "parse_error": "invalid-json-artifact: Extra data: line 1 column 842 (char 841)",
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 0
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-02",
+      "condition": "target-only",
+      "sample_index": 2,
+      "prompt_sha256": "6222c2737cfde3182dba72dadcd596b9613d55f565a9c5b2b745a6775e33b93c",
+      "correct": true,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 6253,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 2,
+        "residual_regret": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"withdraw\":[\"报馆稿\",\"工会稿\",\"外地电\",\"地方志\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"罢工\",\"请愿\",\"调停\",\"赔付\",\"撤令\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"罢工\",\"请愿\",\"调停\",\"赔付\",\"撤令\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"登报\",\"封港\"],\"yes\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前_舆论前\",\"诉求后_调停前_舆论前\"]},\"no\":{\"possible\":[\"诉求前_调停后_舆论前\",\"诉求后_调停后_舆论前\"]}},\"no\":{\"possible\":[\"诉求前_调停后_舆论后\",\"诉求后_调停后_舆论后\"]}}}",
+      "stored_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 2,
+          "residual_regret": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 2,
+          "residual_regret": 0
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-02",
+      "condition": "target-only",
+      "sample_index": 3,
+      "prompt_sha256": "6222c2737cfde3182dba72dadcd596b9613d55f565a9c5b2b745a6775e33b93c",
+      "correct": true,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 7272,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 2,
+        "residual_regret": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"withdraw\":[\"报馆稿\",\"工会稿\",\"外地电\",\"地方志\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"封港\",\"罢工\",\"登报\",\"请愿\",\"调停\",\"赔付\",\"撤令\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"封港\",\"罢工\",\"登报\",\"请愿\",\"调停\",\"赔付\",\"撤令\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"登报\",\"封港\"],\"yes\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前_舆论前\",\"诉求后_调停前_舆论前\"]},\"no\":{\"possible\":[\"诉求前_调停后_舆论前\",\"诉求后_调停后_舆论前\"]}},\"no\":{\"possible\":[\"诉求前_调停后_舆论后\",\"诉求后_调停后_舆论后\"]}}}",
+      "stored_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 2,
+          "residual_regret": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 2,
+          "residual_regret": 0
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-02",
+      "condition": "target-only",
+      "sample_index": 4,
+      "prompt_sha256": "6222c2737cfde3182dba72dadcd596b9613d55f565a9c5b2b745a6775e33b93c",
+      "correct": true,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 6882,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 2,
+        "residual_regret": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"withdraw\":[\"报馆稿\",\"工会稿\",\"外地电\",\"地方志\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"封港\",\"请愿\",\"罢工\",\"调停\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"罢工\",\"请愿\",\"调停\",\"赔付\",\"撤令\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"罢工\",\"请愿\",\"调停\",\"赔付\",\"撤令\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"登报\",\"封港\"],\"yes\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前_舆论前\",\"诉求后_调停前_舆论前\"]},\"no\":{\"possible\":[\"诉求前_调停后_舆论前\",\"诉求后_调停后_舆论前\"]}},\"no\":{\"possible\":[\"诉求前_调停后_舆论后\",\"诉求后_调停后_舆论后\"]}}}",
+      "stored_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 2,
+          "residual_regret": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 2,
+          "residual_regret": 0
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-02",
+      "condition": "with-source",
+      "sample_index": 0,
+      "prompt_sha256": "e11d790b1eab14b3ba282fda657b2570973be919bbe6e7da019d221848277c6a",
+      "correct": true,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 7784,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 2,
+        "residual_regret": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"withdraw\":[\"报馆稿\",\"工会稿\",\"外地电\",\"地方志\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"请愿\",\"罢工\",\"调停\",\"撤令\",\"赔付\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"请愿\",\"罢工\",\"调停\",\"撤令\",\"赔付\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"登报\",\"封港\"],\"yes\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前_舆论前\",\"诉求后_调停前_舆论前\"]},\"no\":{\"possible\":[\"诉求前_调停后_舆论前\",\"诉求后_调停后_舆论前\"]}},\"no\":{\"possible\":[\"诉求前_调停后_舆论后\",\"诉求后_调停后_舆论后\"]}}}",
+      "stored_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 2,
+          "residual_regret": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 2,
+          "residual_regret": 0
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-02",
+      "condition": "with-source",
+      "sample_index": 1,
+      "prompt_sha256": "e11d790b1eab14b3ba282fda657b2570973be919bbe6e7da019d221848277c6a",
+      "correct": true,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 6731,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 2,
+        "residual_regret": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"withdraw\":[\"报馆稿\",\"工会稿\",\"外地电\",\"地方志\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"罢工\",\"登报\",\"请愿\",\"调停\",\"赔付\",\"撤令\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"罢工\",\"登报\",\"请愿\",\"调停\",\"赔付\",\"撤令\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"罢工\",\"登报\",\"请愿\",\"调停\",\"赔付\",\"撤令\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"登报\",\"封港\"],\"yes\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前_舆论前\",\"诉求后_调停前_舆论前\"]},\"no\":{\"possible\":[\"诉求前_调停后_舆论前\",\"诉求后_调停后_舆论前\"]}},\"no\":{\"possible\":[\"诉求前_调停后_舆论后\",\"诉求后_调停后_舆论后\"]}}}",
+      "stored_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 2,
+          "residual_regret": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 2,
+          "residual_regret": 0
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-02",
+      "condition": "with-source",
+      "sample_index": 2,
+      "prompt_sha256": "e11d790b1eab14b3ba282fda657b2570973be919bbe6e7da019d221848277c6a",
+      "correct": true,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 7480,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 2,
+        "residual_regret": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"withdraw\":[\"《报馆稿》\",\"《工会稿》\",\"《外地电》\",\"《地方志》\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"登报\",\"请愿\",\"封港\",\"罢工\",\"调停\",\"撤令\",\"赔付\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":[\"封港\",\"罢工\",\"登报\",\"请愿\",\"调停\",\"撤令\",\"赔付\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"撤令\",\"赔付\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"登报\",\"封港\"],\"yes\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前_舆论前\",\"诉求后_调停前_舆论前\"]},\"no\":{\"possible\":[\"诉求前_调停后_舆论前\",\"诉求后_调停后_舆论前\"]}},\"no\":{\"possible\":[\"诉求前_调停后_舆论后\",\"诉求后_调停后_舆论后\"]}}}",
+      "stored_grade": {
+        "correct": false,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": false,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": "invalid-artifact-contract: invalid or duplicated provenance group"
+          },
+          {
+            "index": 1,
+            "correct": false,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": "invalid-artifact-contract: invalid or duplicated provenance group"
+          },
+          {
+            "index": 2,
+            "correct": false,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": "invalid-artifact-contract: invalid or duplicated provenance group"
+          },
+          {
+            "index": 3,
+            "correct": false,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": "invalid-artifact-contract: invalid or duplicated provenance group"
+          },
+          {
+            "index": 4,
+            "correct": false,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": "invalid-artifact-contract: invalid or duplicated provenance group"
+          },
+          {
+            "index": 5,
+            "correct": false,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": "invalid-artifact-contract: invalid or duplicated provenance group"
+          },
+          {
+            "index": 6,
+            "correct": false,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": "invalid-artifact-contract: invalid or duplicated provenance group"
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": "invalid-artifact-contract: invalid or duplicated provenance group",
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 2,
+          "residual_regret": 0
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-02",
+      "condition": "with-source",
+      "sample_index": 3,
+      "prompt_sha256": "e11d790b1eab14b3ba282fda657b2570973be919bbe6e7da019d221848277c6a",
+      "correct": false,
+      "failure_category": "format-or-contract",
+      "finish_reason": "stop",
+      "output_tokens": 7217,
+      "parse_error": "invalid-json-artifact: Extra data: line 1 column 850 (char 849)",
+      "artifact_metrics": {
+        "feasible": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"withdraw\":[\"《报馆稿》\",\"《工会稿》\",\"《外地电》\",\"《地方志》\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"罢工\",\"登报\",\"请愿\",\"调停\",\"赔付\",\"撤令\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"罢工\",\"登报\",\"请愿\",\"调停\",\"赔付\",\"撤令\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"登报\",\"封港\"],\"yes\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前_舆论前\",\"诉求后_调停前_舆论前\"]},\"no\":{\"possible\":[\"诉求前_调停后_舆论前\",\"诉求后_调停后_舆论前\"]}},\"no\":{\"possible\":[\"诉求前_调停后_舆论后\",\"诉求后_调停后_舆论后\"]}}}}",
+      "stored_grade": {
+        "correct": false,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": false,
+            "predicted": null,
+            "expected": "legal-chronology",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 850 (char 849)"
+          },
+          {
+            "index": 1,
+            "correct": false,
+            "predicted": null,
+            "expected": "minimum-repair",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 850 (char 849)"
+          },
+          {
+            "index": 2,
+            "correct": false,
+            "predicted": null,
+            "expected": "necessary-and-possible-claims",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 850 (char 849)"
+          },
+          {
+            "index": 3,
+            "correct": false,
+            "predicted": null,
+            "expected": "countermodel-witnesses",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 850 (char 849)"
+          },
+          {
+            "index": 4,
+            "correct": false,
+            "predicted": null,
+            "expected": "executable-inquiry",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 850 (char 849)"
+          },
+          {
+            "index": 5,
+            "correct": false,
+            "predicted": null,
+            "expected": "optimal-residual-ambiguity",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 850 (char 849)"
+          },
+          {
+            "index": 6,
+            "correct": false,
+            "predicted": null,
+            "expected": "minimal-inquiry-cost",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 850 (char 849)"
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 0,
+        "parse_error": "invalid-json-artifact: Extra data: line 1 column 850 (char 849)",
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": false,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": false,
+            "predicted": null,
+            "expected": "legal-chronology",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 850 (char 849)"
+          },
+          {
+            "index": 1,
+            "correct": false,
+            "predicted": null,
+            "expected": "minimum-repair",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 850 (char 849)"
+          },
+          {
+            "index": 2,
+            "correct": false,
+            "predicted": null,
+            "expected": "necessary-and-possible-claims",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 850 (char 849)"
+          },
+          {
+            "index": 3,
+            "correct": false,
+            "predicted": null,
+            "expected": "countermodel-witnesses",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 850 (char 849)"
+          },
+          {
+            "index": 4,
+            "correct": false,
+            "predicted": null,
+            "expected": "executable-inquiry",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 850 (char 849)"
+          },
+          {
+            "index": 5,
+            "correct": false,
+            "predicted": null,
+            "expected": "optimal-residual-ambiguity",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 850 (char 849)"
+          },
+          {
+            "index": 6,
+            "correct": false,
+            "predicted": null,
+            "expected": "minimal-inquiry-cost",
+            "reason": "invalid-json-artifact: Extra data: line 1 column 850 (char 849)"
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 0,
+        "parse_error": "invalid-json-artifact: Extra data: line 1 column 850 (char 849)",
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 0
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-02",
+      "condition": "with-source",
+      "sample_index": 4,
+      "prompt_sha256": "e11d790b1eab14b3ba282fda657b2570973be919bbe6e7da019d221848277c6a",
+      "correct": true,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 6249,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 2,
+        "residual_regret": 0
+      },
+      "answer": "{\"cost\":13,\"order\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"withdraw\":[\"报馆稿\",\"工会稿\",\"外地电\",\"地方志\"],\"claims\":{\"诉求先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"请愿\",\"调停\",\"封港\",\"罢工\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"]},\"调停先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"请愿\",\"调停\",\"罢工\",\"赔付\",\"撤令\",\"复工\"]},\"舆论先行\":{\"status\":\"undetermined\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":[\"封港\",\"登报\",\"请愿\",\"调停\",\"罢工\",\"赔付\",\"撤令\",\"复工\"]},\"补偿先行\":{\"status\":\"true\",\"true_world\":[\"登报\",\"罢工\",\"请愿\",\"调停\",\"封港\",\"赔付\",\"撤令\",\"复工\"],\"false_world\":null}},\"inquiry\":{\"ask\":[\"登报\",\"封港\"],\"yes\":{\"ask\":[\"调停\",\"封港\"],\"yes\":{\"possible\":[\"诉求前_调停前_舆论前\",\"诉求后_调停前_舆论前\"]},\"no\":{\"possible\":[\"诉求前_调停后_舆论前\",\"诉求后_调停后_舆论前\"]}},\"no\":{\"possible\":[\"诉求前_调停后_舆论后\",\"诉求后_调停后_舆论后\"]}}}",
+      "stored_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 2,
+          "residual_regret": 0
+        }
+      },
+      "regraded_grade": {
+        "correct": true,
+        "part_results": [
+          {
+            "index": 0,
+            "correct": true,
+            "predicted": "legal-chronology",
+            "expected": "legal-chronology",
+            "reason": null
+          },
+          {
+            "index": 1,
+            "correct": true,
+            "predicted": "minimum-repair",
+            "expected": "minimum-repair",
+            "reason": null
+          },
+          {
+            "index": 2,
+            "correct": true,
+            "predicted": "necessary-and-possible-claims",
+            "expected": "necessary-and-possible-claims",
+            "reason": null
+          },
+          {
+            "index": 3,
+            "correct": true,
+            "predicted": "countermodel-witnesses",
+            "expected": "countermodel-witnesses",
+            "reason": null
+          },
+          {
+            "index": 4,
+            "correct": true,
+            "predicted": "executable-inquiry",
+            "expected": "executable-inquiry",
+            "reason": null
+          },
+          {
+            "index": 5,
+            "correct": true,
+            "predicted": "optimal-residual-ambiguity",
+            "expected": "optimal-residual-ambiguity",
+            "reason": null
+          },
+          {
+            "index": 6,
+            "correct": true,
+            "predicted": "minimal-inquiry-cost",
+            "expected": "minimal-inquiry-cost",
+            "reason": null
+          }
+        ],
+        "expected_part_count": 7,
+        "parsed_part_count": 7,
+        "parse_error": null,
+        "matched_copy_probe": false,
+        "matched_lure_answer": false,
+        "artifact_metrics": {
+          "feasible": 1,
+          "repair_cost": 13,
+          "repair_regret": 0,
+          "correct_claims": 4,
+          "valid_claim_witnesses": 8,
+          "inquiry_feasible": 1,
+          "residual_stories": 2,
+          "worst_queries": 2,
+          "residual_regret": 0
+        }
+      }
+    }
+  ],
+  "interpretation": "Partial development snapshot, not a held-out test. Missing trials are unobserved, not wrong. A length finish denotes a token-budget limitation, not by itself reasoning failure. The requested temperature may be dropped by the provider; inspect parameter_adaptations. Token usage can include invisible reasoning. Compare source effects only with equal budgets and completed, paired samples; do not selectively rerun only failures. This matrix is now complete. All 20 frozen answers were regraded after a narrowly scoped typography fix, preserving every original score. Two remaining malformed JSON answers fail the official contract; diagnostic removal of one surplus closing brace verifies correct semantic plans but does not change their score. Neither archive case demonstrates observed semantic cold-start difficulty.",
+  "status": "complete",
+  "planned_trials": 20,
+  "transport_audit": {
+    "interruption": "After five saved trials the HTTPS proxy tunnel returned 503; the process stopped.",
+    "recovery": "Unauthenticated endpoint/tunnel checks returned 200. One same-ID resume, same dataset hash/configuration, skipped all five saved trials; completed the remaining fifteen. Proxy and credentials were not changed.",
+    "final_saved_trials": 20,
+    "final_missing_trials": 0,
+    "duplicate_saved_trials": 0
+  },
+  "syntax_diagnostics": [
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-02",
+      "condition": "target-only",
+      "sample_index": 1,
+      "original_answer_sha256": "30b6b8c60bee47e18dff7cf20f0145a740567759fab7c54d17a87931d621f175",
+      "operation": "remove exactly one final surplus closing brace from extracted answer; apply documented title normalization during semantic grading",
+      "diagnostic_only": true,
+      "official_correct": false,
+      "all_seven_semantic_criteria_pass_after_syntax_repair": true,
+      "metrics_after_syntax_repair": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 2,
+        "residual_regret": 0
+      }
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-02",
+      "condition": "with-source",
+      "sample_index": 3,
+      "original_answer_sha256": "283055659b8341b0ff6ae38ada389412b34951a8b9d0d2753bd9db94cdf111a6",
+      "operation": "remove exactly one final surplus closing brace from extracted answer; apply documented title normalization during semantic grading",
+      "diagnostic_only": true,
+      "official_correct": false,
+      "all_seven_semantic_criteria_pass_after_syntax_repair": true,
+      "metrics_after_syntax_repair": {
+        "feasible": 1,
+        "repair_cost": 13,
+        "repair_regret": 0,
+        "correct_claims": 4,
+        "valid_claim_witnesses": 8,
+        "inquiry_feasible": 1,
+        "residual_stories": 2,
+        "worst_queries": 2,
+        "residual_regret": 0
+      }
+    }
+  ],
+  "stored_score_summary": [
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-01",
+      "condition": "target-only",
+      "correct": 5,
+      "scored": 5
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-01",
+      "condition": "with-source",
+      "correct": 4,
+      "scored": 5
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-02",
+      "condition": "target-only",
+      "correct": 4,
+      "scored": 5
+    },
+    {
+      "case_id": "DEPTH-ARCHIVE-L4-02",
+      "condition": "with-source",
+      "correct": 3,
+      "scored": 5
+    }
+  ]
+}

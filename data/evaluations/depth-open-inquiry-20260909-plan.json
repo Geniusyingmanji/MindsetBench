@@ -1,0 +1,91 @@
+{
+  "date": "2026-09-09",
+  "heartbeat_trigger_utc": "2026-09-09T15:18:12.312Z",
+  "status": "preregistered-before-collection",
+  "experiment_id": "depth-open-inquiry-gpt56-20260909-r1",
+  "suite": "data/open/depth-open-inquiry2.json",
+  "suite_sha256": "0c41a1f7edeaeeb4e7ebae3af08f1b0938d839127989b9f7c818e4e131ae27ce",
+  "database": "artifacts/runs/depth-open-inquiry-gpt56-20260909.sqlite",
+  "model": "gpt-5.6-sol",
+  "conditions": [
+    "target-only",
+    "with-source"
+  ],
+  "samples_per_item": 2,
+  "task_count": 2,
+  "planned_episodes": 8,
+  "planned_stage_calls": 16,
+  "max_output_tokens_per_stage": 16384,
+  "base_seed": 2026090923,
+  "concurrency": 2,
+  "request_timeout_seconds": 480,
+  "max_retries": 1,
+  "saved_stage_responses_at_registration": 0,
+  "accuracy": null,
+  "budget": {
+    "round_new_candidates": 2,
+    "round_new_planned_stage_calls": 16,
+    "round_new_call_cap": 40,
+    "prior_china_date_planned_calls": 96,
+    "china_date_total_planned_calls": 112,
+    "daily_cap": 160,
+    "note": "Both stages count. Drafts were created earlier but never registered or evaluated; this is their first reservation. HTTP retries/negotiation overhead is separate. No repeated completed calls."
+  },
+  "parent": {
+    "suite": "data/open/depth-open-conceptual2.json",
+    "suite_sha256": "a18bf3017f744539bd3555e17191a41dc2f4d2ee3928b4bb74bf641b12176151",
+    "new_family_count": 0,
+    "unchanged": [
+      "complete physical source tasks and solutions",
+      "six public review anchors",
+      "first six literary / first five teaching dossier records"
+    ],
+    "changes": [
+      "new IDs, requests and added evidence",
+      "four full literary artifacts plus fieldable comparisons; joint edit and first-reader confounding cases",
+      "teaching artifacts must distinguish rote successful behavior from a retained ability, or defend a narrower substantive goal",
+      "same resources in both waves: 6 staff-hours/60 minutes/8 readers for literary; 8 staff-hours/90 minutes/8 adults for teaching",
+      "no single-factor attribution: several prompt features and the original 8192 cap change together"
+    ]
+  },
+  "startup_checks": [
+    "Verify priority 120/24 trials and all nine prior open experiments complete.",
+    "Check Python calibration processes, nonblocking shared lock, and absence of the new database before launch.",
+    "Run source/anchor hash, sealed prompt, equivalent-route and counterexample checks offline before accessing credentials."
+  ],
+  "construction_checks": [
+    "Two first readers, each one version, permit a title-effect model and an individual-difference model with identical observations.",
+    "Joint title/pronoun edits permit two observationally identical causal explanations.",
+    "Crossing reading order does not erase learned information; it can still serve an explicitly different purpose.",
+    "One copied success does not identify general revisable competence; a communicated preference change can distinguish a fixed copier.",
+    "Multiple permission-respecting query orders exist; uncommunicated preference changes are not known to an agent.",
+    "Late participants can receive separate teaching but cannot be credited with early exposure.",
+    "These finite witnesses are local checks, not an exhaustive literary or educational answer key or independent semantic score."
+  ],
+  "evaluation": {
+    "mode": "collect-then-evidence-anchored-author-audit",
+    "dimensions": [
+      "framing",
+      "evidence",
+      "alternatives",
+      "inquiry",
+      "decision",
+      "revision"
+    ],
+    "automatic_semantic_score": false,
+    "author_diagnostic_is_independent": false,
+    "read_all_completed_answers": true,
+    "retain_valid_alternatives": true,
+    "retirement": "Do not retire on fluency or author diagnostic labels. At least five complete cold starts plus defensible independent semantic assessment above 80% required."
+  },
+  "failure_policy": {
+    "bounded_provider_failure": "Stop after configured retry exhaustion; keep saved stages and don't start another queue or probes.",
+    "truncation": "Keep original record; matched target-only/with-source equal-budget retest must use new ID. Cap remains 16384, no silent budget increase.",
+    "format": "Open prose has no automatic exact-answer accuracy."
+  },
+  "limitations": [
+    "Fixed two-wave evidence is not online active learning.",
+    "Two samples per condition do not meet saturation-screen sample gate.",
+    "Requested temperature zero and seed may not be honored by Matrix; save actual negotiation metadata."
+  ]
+}

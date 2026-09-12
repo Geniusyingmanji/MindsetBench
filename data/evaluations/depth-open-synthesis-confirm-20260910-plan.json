@@ -1,0 +1,93 @@
+{
+  "date": "2026-09-10",
+  "heartbeat_trigger_utc": "2026-09-10T08:12:52.046Z",
+  "status": "preregistered-before-collection",
+  "experiment_id": "depth-open-synthesis-confirm-gpt56-20260910-r2",
+  "suite": "data/open/depth-open-synthesis2.json",
+  "suite_sha256": "f03aa0c98817d06a38649246a939c4467f1215c181040101f610977c2e504a97",
+  "database": "artifacts/runs/depth-open-synthesis-confirm-gpt56-20260910.sqlite",
+  "model": "gpt-5.6-sol",
+  "conditions": [
+    "target-only",
+    "with-source"
+  ],
+  "samples_per_item": 3,
+  "task_count": 2,
+  "planned_episodes": 12,
+  "planned_stage_calls": 24,
+  "max_output_tokens_per_stage": 16384,
+  "base_seed": 2026091016,
+  "concurrency": 2,
+  "request_timeout_seconds": 480,
+  "max_retries": 1,
+  "saved_stage_responses_at_registration": 0,
+  "accuracy": null,
+  "budget": {
+    "round_new_candidates": 0,
+    "round_new_planned_stage_calls": 24,
+    "round_new_call_cap": 40,
+    "prior_china_date_planned_calls": 40,
+    "china_date_total_planned_calls": 64,
+    "daily_cap": 160,
+    "note": "Full matched cohorts, not selected earlier failures. Two stages per episode count separately. Completed 40-stage reservations today are not reissued; HTTP negotiation/retry overhead is separate."
+  },
+  "replication": {
+    "original_plan": "data/evaluations/depth-open-synthesis-20260910-plan.json",
+    "original_experiment_id": "depth-open-synthesis-gpt56-20260910-r1",
+    "original_database": "artifacts/runs/depth-open-synthesis-gpt56-20260910.sqlite",
+    "original_base_seed": 2026091005,
+    "original_samples_per_task_condition": 2,
+    "additional_samples_per_task_condition": 3,
+    "pooled_samples_per_task_condition_if_complete": 5,
+    "new_family_count": 0,
+    "new_candidate_count": 0,
+    "unchanged": [
+      "entire OpenSuite, source, private calibration and public rubric",
+      "system and prompt template",
+      "model, endpoint, both conditions and stage cap",
+      "concurrency, timeout, retries and requested temperature"
+    ],
+    "changed": [
+      "new experiment ID and database",
+      "base seed with disjoint requested stage seeds",
+      "three new samples per condition"
+    ],
+    "pooling_note": "Pool only matching frozen suite/config/template/model, retain cohort identities, seeds, exact duplicates and parameter negotiation. Sample gate is not independent semantic assessment or independent sampling."
+  },
+  "parameter_provenance": {
+    "requested_temperature": 0,
+    "effective_temperature": null,
+    "seed_honored": null,
+    "note": "Prior cohort dropped temperature; requested seeds do not prove endpoint seed support."
+  },
+  "startup_checks": [
+    "Priority 120/24 and all twelve prior open queues confirmed ended in SQLite.",
+    "No calibration process, shared lock idle; new DB must be absent before launch.",
+    "Same frozen suite, equal budgets, disjoint requested seeds and existing construction tests must pass before provider calls."
+  ],
+  "evaluation": {
+    "automatic_semantic_score": false,
+    "author_diagnostic_is_independent": false,
+    "read_all_completed_answers": true,
+    "retain_effective_answers": true,
+    "focus": [
+      "retained claim versus complete support rule and claimed counterexample",
+      "persons, kitchens, households and evidence date boundaries",
+      "actual public artifact and unchanged resource budget",
+      "substantive rule compliance versus formal box filling",
+      "legitimate bounded guarantee and self-correction must not be forced into failure"
+    ],
+    "screening": "At least five complete cold starts is only a collection gate; independent semantic assessment remains necessary. No retirement or source-effect claim from author tags."
+  },
+  "failure_policy": {
+    "bounded_provider_failure": "Stop after configured retry exhaustion; retain saved stages, do not probe or start another queue.",
+    "truncation": "Keep original records. Any matched target-only/with-source retest uses a new ID and equal budgets, not only failed samples. Current cap remains 16384.",
+    "format": "Open prose has no automatic exact-answer accuracy."
+  },
+  "limitations": [
+    "Fixed two-wave evidence is not online active learning.",
+    "No lure added to the open protocol; executable four-condition denominators remain separate.",
+    "No certified high difficulty, stable source gain, independent draws or independent human review claim.",
+    "This repetition improves sampling coverage but does not resolve the existing independent-review bottleneck."
+  ]
+}

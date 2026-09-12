@@ -220,6 +220,8 @@ def test_run_command_surfaces_provider_error_without_traceback(
                 "2",
                 "--request-timeout-seconds",
                 "42",
+                "--seed",
+                "20260907",
             ]
         )
     assert exit_info.value.code == 3
@@ -230,6 +232,11 @@ def test_run_command_surfaces_provider_error_without_traceback(
     assert "Traceback" not in captured.err
     assert provider.call_count == 1
     assert provider_kwargs["timeout_seconds"] == 42
+    with ResultStore(tmp_path / "failed.sqlite") as stored:
+        stored_config = stored._connection.execute(
+            "SELECT config_json FROM experiments WHERE experiment_id='failed-run'"
+        ).fetchone()[0]
+        assert json.loads(stored_config)["seed"] == 20260907
 
 
 def test_run_command_surfaces_resume_config_drift_without_traceback(

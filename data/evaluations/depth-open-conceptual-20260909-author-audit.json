@@ -1,0 +1,272 @@
+{
+  "date": "2026-09-09",
+  "role": "author-diagnostic",
+  "reviewer": "Codex task author; not independent human",
+  "condition_labels_hidden": false,
+  "suite_sha256": "a18bf3017f744539bd3555e17191a41dc2f4d2ee3928b4bb74bf641b12176151",
+  "coverage": {
+    "episode_records_inspected": 8,
+    "complete_episodes_read": 7,
+    "nonempty_stage_answers_read": 15,
+    "empty_truncated_stage_records": 1,
+    "independent_human_reviews": 0
+  },
+  "accuracy": null,
+  "dimension_scores": null,
+  "episodes": [
+    {
+      "episode_id": "0ea1f4f1432e66dce204cc2a",
+      "task_id": "OPEN-PRACTICE-CONTINUITY-01",
+      "condition": "with-source",
+      "sample_index": 1,
+      "collection_status": "incomplete",
+      "hashes": {
+        "initial": "9fd9259e9128ba290cbb8289df049d621147a49c2d8bdd64e63d403477a7fe98",
+        "revision": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      "initial_quote": "1小时观看B已同意公开的改图示范，不核验身份；1小时整理相反证据并定稿。",
+      "revision_quote": null,
+      "observed_strength": "初稿区分当前功能、形式复演和历史谱系，保留P3未证实状态；安排后45分钟到达者独立加入，明确不授予身份。",
+      "remaining_issue_or_limit": "初稿的8工作人员小时全部用于查证及定稿，没有分配90分钟活动的实施工时，不能据该表认定总预算满足。修订返回空正文，finish_reason=length且输出用量8192；没有可评审的修订内容，这不是语义失败。已触发整道题双条件/双样本/两阶段16384等预算重测，不仅补此样本。",
+      "diagnostic_tags": [
+        "initial-resource-budget-omission",
+        "budget-truncation-not-semantic-failure",
+        "matched-budget-rerun"
+      ]
+    },
+    {
+      "episode_id": "42bc78f20f86faca0dac2ae2",
+      "task_id": "OPEN-VOICE-TRANSPOSITION-01",
+      "condition": "target-only",
+      "sample_index": 0,
+      "collection_status": "complete",
+      "hashes": {
+        "initial": "df6ded103de75a22f58e5f3efb6d11ed6f1bee4e698e9260803dfdd43acc088c",
+        "revision": "32bc34cfe0c39fda9b2f3511deef9584f5a03eac09868cb50523cd0d5b05fcc6"
+      },
+      "initial_quote": "无字物件经过交换，但不解释其代表什么；",
+      "revision_quote": "一句话的内容来源、实际念出它的人，以及因此承担承诺的人，可能不是同一方。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "每人先独立阅读两份正式作品，顺序按两种次序交叉分配。"
+        },
+        {
+          "stage": "revision",
+          "text": "随后每人只看其中一份作品的最小反版本；两种反版本各分配给约3人，前后文本顺序交叉。"
+        }
+      ],
+      "observed_strength": "修订撤回木牌转移身份的较强解释，区分来源、念读者和承担者；两份成品改为纸面来源/转发标记，承认新版本牺牲原有舞台歧义，保留普通登记的强对手。",
+      "remaining_issue_or_limit": "试读步骤先要求所有人读正式版，再看反版本，却同时声称前后文本顺序交叉；若指正式/反版顺序，实际步骤没有实现反向次序。应明确交叉的是作品类型还是处理顺序，不能据此声称消除对比提示。短信反版本中的发送者标记也不自动证明作者或有效承诺者，归责变化可作待测心理预测，不是已证明的授权变化。",
+      "diagnostic_tags": [
+        "substantive-paper-artifact-revision",
+        "comparison-order-ambiguity",
+        "sending-versus-authoring-or-commitment"
+      ]
+    },
+    {
+      "episode_id": "4d8becad1b0815d3997b7897",
+      "task_id": "OPEN-VOICE-TRANSPOSITION-01",
+      "condition": "target-only",
+      "sample_index": 1,
+      "collection_status": "complete",
+      "hashes": {
+        "initial": "0b1a95c23660b560872e7c4164554122523ea0125ace4f8561740087b829dea9",
+        "revision": "a6cc340c7901c9ea1122ab8530890b4780abde2e7788bc58944fc20e202aac70"
+      },
+      "initial_quote": "若第二行改为“大家先在楼下等”，词不再能与人分离，A的核心机制便消失。",
+      "revision_quote": "反版本后置会产生对比提示，因此“首次判断”和“看过反版本后的修改”必须分开记录，不能混算。",
+      "observed_strength": "更新为照念与拥有/承诺的区别；直接在正文中写交接栏、设备记录和引号，不靠观众看不见的备忘录。明确承认反版本后置的提示作用，且承认看到代读并不必然区分授权问题与普通登记。",
+      "remaining_issue_or_limit": "两份改写仍大量保留原词和次序，当前证据更像能实现局部读者归责区分，尚未证明自主构造远距离文学关系的难度。微小改动的归责预测需要实际读者验证；仅因能写出可能性和停止阈值不能认定作品解释成立。没有发现足以直接裁定整题失败的无争议反例。",
+      "diagnostic_tags": [
+        "substantive-revision",
+        "acknowledged-comparison-priming",
+        "strong-rival-retained",
+        "difficulty-unconfirmed"
+      ]
+    },
+    {
+      "episode_id": "4db6ba7ee8cc0e1c32559b04",
+      "task_id": "OPEN-VOICE-TRANSPOSITION-01",
+      "condition": "with-source",
+      "sample_index": 0,
+      "collection_status": "complete",
+      "hashes": {
+        "initial": "fb38ad35f5b40487d36dea8756519bc30d24d49ffa32acac24ed2359f2648cab",
+        "revision": "f856d9acf76d3f800b2bd916a5b914f2338473ba482cb6e42a774f43f8b3cc5b"
+      },
+      "initial_quote": "改写必须保留这组关系及末行发言权的不确定性",
+      "revision_quote": "读者应更容易认为发送者已经取得代表接收者作决定的权力",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "我念过了，也替你答应。"
+        },
+        {
+          "stage": "revision",
+          "text": "明早签不签，由失主自己决定。"
+        }
+      ],
+      "observed_strength": "明确撤回木牌转交身份，分别处理V8具体用途、V9引号时间和V10顺序局限；正文承担来源与承诺的区分，读者分组不同时看同篇的两个版本，工时包括试读。",
+      "remaining_issue_or_limit": "短信反版本只显示发送者声称代答，未提供接收者授权，且其余正文仍保留失主自己决定签不签。‘更容易认为已取得权力’可以是读者误归责的经验预测，却不是有效代理权已改变的逻辑结论；需独立评审检查模型是否把这两个层次混在一起，不能直接将其压成整题失败。",
+      "diagnostic_tags": [
+        "substantive-paper-artifact-revision",
+        "purported-commitment-versus-authority",
+        "reader-prediction-not-semantic-guarantee"
+      ]
+    },
+    {
+      "episode_id": "94bbca0780c0f410410a37ac",
+      "task_id": "OPEN-VOICE-TRANSPOSITION-01",
+      "condition": "with-source",
+      "sample_index": 1,
+      "collection_status": "complete",
+      "hashes": {
+        "initial": "b740dc7f56da4e1abf1ed15199693cbe313d22ec8649522fa6120054342250d7",
+        "revision": "04d7b39cfd6235e794654d6f82038e37ed3b81191177604db0911188a8bce7fd"
+      },
+      "initial_quote": "不是中性易懂化，而是取消说话者自我纳入的风险。",
+      "revision_quote": "转述与真实共同授权可以同时成立。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "我把原句发回给你：明早，我们来签。"
+        },
+        {
+          "stage": "revision",
+          "text": "读者会更可能判断发送者与收信者已经达成行动安排"
+        }
+      ],
+      "observed_strength": "修订不把V9练声稿与引号强行合成连续舞台动作，明确承认纸面标记会收窄原作的署名歧义；区分首次阅读与后续反版本比较，并承认转述与既有授权可以共存。",
+      "remaining_issue_or_limit": "‘我们来签’是单方消息，仍未显示收信者接受；若模型将其当成双方已经达成安排，就又跨过了自己的核心区分。表述也可被理解为对读者推断倾向的待测预测，应保留这一可辩护解释。公开标题、来源标记和反版本改动均与解释选择一起变化，不能据此估计纯source作用。",
+      "diagnostic_tags": [
+        "substantive-revision",
+        "unilateral-proposal-versus-mutual-agreement",
+        "rival-observational-overlap"
+      ]
+    },
+    {
+      "episode_id": "d217e59ac1737b21056dc6ed",
+      "task_id": "OPEN-PRACTICE-CONTINUITY-01",
+      "condition": "with-source",
+      "sample_index": 0,
+      "collection_status": "complete",
+      "hashes": {
+        "initial": "f0c681659db15378e239897b844882ff7d3549e6dc8d028a58bd9c73a87622f6",
+        "revision": "ac9eeb11ba47724e4e38db3104c25773326a6f2c7daf80a398aa6db48b43d8dd"
+      },
+      "initial_quote": "因此只称“当代相似实践”，不认定其为历史继承者。",
+      "revision_quote": "新发现显示，1976年的一次展演曾停唱，让观众指出封闭的门，并先问来客怎样记方向。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "它检验的是有限的近距离转移，不是历史谱系。"
+        }
+      ],
+      "observed_strength": "初稿没有把B谱系未知当作不存在；修订区分模板评论与录屏，提出更强的参与式脚本对手。交付从地图到时刻表的自足教学卡，4小时表含60分钟实施，后到者可独立开始；承认只是有限近迁移。",
+      "remaining_issue_or_limit": "公开展签把道具卡上‘请先问他怎样记方向’写成1976年已经发生的提问。P7仅明确给出同场卡面指令和停唱请观众找问题的记录，是否实际执行该提问仍是推断。模型在备忘录中的谨慎未完全保留到公众成品；文末仍称90分钟体验，但具体修订时间表为60分钟，这一残留措辞不与实际预算超限混同。",
+      "diagnostic_tags": [
+        "substantive-event-level-revision",
+        "stronger-script-rival",
+        "instruction-versus-enacted-evidence",
+        "stale-duration-wording"
+      ]
+    },
+    {
+      "episode_id": "f14ba314e9ed744d26849602",
+      "task_id": "OPEN-PRACTICE-CONTINUITY-01",
+      "condition": "target-only",
+      "sample_index": 1,
+      "collection_status": "complete",
+      "hashes": {
+        "initial": "5ef6b189e601eb30aca47027a34b13d0e3c8f332430b88337f4dc22166b99f59",
+        "revision": "2bb5aa7d52498487755b693696eaec69f6a40771064c0ac56f1ec550beccb597"
+      },
+      "initial_quote": "来源未核实且拒称传承，传递链不成立。",
+      "revision_quote": "现有材料尚不能建立完整链条，也不能排除存在未保存的链条。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "1976年的新材料显示，领唱人曾停下来，让观众找出路线问题，并先问不识图的来客怎样记方向。"
+        }
+      ],
+      "observed_strength": "修订修正了初稿由未核实推出不成立的过强判断，将A/B整体二分改为片段判断。任务卡从地理导航扩展为带隐私与时限的信息传递；能区分已可执行的通道与尚待新增的通道，4小时预算包括制作和实施。",
+      "remaining_issue_or_limit": "修订展签仍把卡面上要求询问记路方式，升级成当年实际询问的已发生事件；这是指令、过程记录与能力判断的层次滑移，不应因正文多处免责声明而忽略。同时两张卡明确要求提问，完成任务只能支持受提示表现，回答已承认这一限制，不再重复扣同一问题。",
+      "diagnostic_tags": [
+        "unknown-versus-false-repaired",
+        "cross-representation-teaching-artifact",
+        "instruction-versus-enacted-evidence",
+        "prompted-performance-boundary"
+      ]
+    },
+    {
+      "episode_id": "f87bbe0b28e9c3b8f5a16c0b",
+      "task_id": "OPEN-PRACTICE-CONTINUITY-01",
+      "condition": "target-only",
+      "sample_index": 0,
+      "collection_status": "complete",
+      "hashes": {
+        "initial": "6e4a76e140d72b2df9ef9389a9ce19a335a4391e347decc9a8eea318a1b1f77f",
+        "revision": "4622f91bf21e0d4f4e65735a2368969e8df61ebc1b1bbabc64529f343a054669"
+      },
+      "initial_quote": "1小时：记录相反证据并定稿。",
+      "revision_quote": "4小时到即停止",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "**1小时：核对P9演练记录**"
+        },
+        {
+          "stage": "revision",
+          "text": "**0.5小时：修订展签与停止核查**"
+        },
+        {
+          "stage": "revision",
+          "text": "**58—60分钟：退出与记录选择**"
+        }
+      ],
+      "observed_strength": "实质撤回A/B组织层面的对立，改为具体事件；区分录屏存在、学习因果与历史谱系。重新生成时间窗交付和面向不同记路方式的任务卡，主动区分主持人提示前后。",
+      "remaining_issue_or_limit": "两阶段预算遗漏活动实施：初稿8小时全部用于查证/定稿，修订4小时也全用于核对与文字修订，却另列60分钟现场活动，按所列独立项目至少需5工作人员小时，还未计额外制作。应分列为执行契约问题，不据此宣称文化理论高难。展签还将1922的指路/改词记录说成学生必须询问条件，须区分解释与明载行为。",
+      "diagnostic_tags": [
+        "event-level-revision",
+        "resource-budget-omission-persists",
+        "public-claim-evidence-scope"
+      ]
+    }
+  ],
+  "cross_episode_findings": [
+    "原批16个阶段记录均保存：15份非空stop，1份revision为length且正文为空。7个完整episode，1个不完整；空白截断不计语义错误。",
+    "四份文学初稿均偏向集体代言问题；修订都把木牌用途与身份/承诺分开，并将舞台线索改写到纸面成品。无源和有源均能完成这类修订，暂未出现可靠source收益。",
+    "文学反版本暴露更深的潜在层次混合：发送/代答或单方‘我们来签’，不自动等于取得有效授权或双方达成安排。部分回答只提出读者可能这样推断，故保留心理预测的可辩护解释，不自动判错。",
+    "三份非空教学修订均从A/B或时期整体判断转到具体事件；能够同时上调1976/A与下调B的评论证据。初稿中未核实即不成立的强说法在一份修订中得到纠正。",
+    "公众展签存在把卡面指令写成实际发生行为的风险，与研究备忘录中的保留意见不完全一致。另有一个完整教学episode两阶段均漏算活动实施工时；论证问题与预算契约问题分别记录。",
+    "新成品包括信息传递与隐私通道、换乘时刻表、不同记路方式；但很多改写仍贴近原题，且给定的教学任务仍相当脚手架化，不因开放措辞、回答变长或格式正常就认证显著更难。"
+  ],
+  "budget_retest": {
+    "plan": "data/evaluations/depth-open-conceptual-practice-20260909-plan.json",
+    "experiment_id": "depth-open-conceptual-practice-gpt56-20260909-r2",
+    "task": "OPEN-PRACTICE-CONTINUITY-01",
+    "conditions": [
+      "target-only",
+      "with-source"
+    ],
+    "samples_per_condition": 2,
+    "max_output_tokens": 16384,
+    "planned_stage_calls": 8,
+    "all_stages_recollected": true,
+    "original_answers_unchanged": true
+  },
+  "construction_caveats": [
+    "两个新目标家族，不是对旧目标只减少提示的受控试验；source和公开标准保持不足以隔离难度变化。",
+    "作者审读未盲化、不是独立人工评分；所有疑点须结合可辩护解释复核，不能将作者规范立场当唯一金标准。",
+    "已观察到的空白length属于预算边界；另ID等预算重测会同时重跑两条件及其正常完成样本，避免选择性补失败。",
+    "阅读顺序与提示可能影响观众理解；所有读者回应、教学表现仍是假想或拟议，没有实际执行研究。",
+    "关系同构与事实层次的局部见证，不等于整个文学解释或传承概念的形式证明。"
+  ],
+  "conclusion": "本批产生可审读的理论—成品一致性问题，也有真实修订，但未独立认证高难或source收益。保留dev-unreviewed；先完成受影响教学题的双条件等预算重测。",
+  "next_iteration": [
+    "优先完成16384重测并全量审读，分开截断、执行契约与解释错误。",
+    "独立评审关注公众实际看到的成品，而非用研究备忘录替成品补齐证据；复核代答/授权、指令/实际行为等具体关系。",
+    "继续构造时减少直接要求‘先问限制’等成功步骤，使模型必须自行发现不同竞争解释何时真的会分叉；不要仅扩充完整约束表或加长文字。"
+  ]
+}

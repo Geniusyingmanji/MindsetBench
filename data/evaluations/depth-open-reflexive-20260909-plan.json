@@ -1,0 +1,82 @@
+{
+  "date": "2026-09-09",
+  "status": "preregistered-queued-provider-pause",
+  "experiment_id": "depth-open-reflexive-gpt56-20260909-r1",
+  "suite": "data/open/depth-open-reflexive2.json",
+  "suite_sha256": "8586a1d72b5fbf5da648e709e2a8a20f03719065b85a922d06e8090099a3fe3c",
+  "database": "artifacts/runs/depth-open-reflexive-gpt56-20260909.sqlite",
+  "model": "gpt-5.6-sol",
+  "conditions": [
+    "target-only",
+    "with-source"
+  ],
+  "samples_per_item": 2,
+  "task_count": 2,
+  "planned_episodes": 8,
+  "planned_stage_calls": 16,
+  "max_output_tokens_per_stage": 16384,
+  "base_seed": 20260909,
+  "concurrency": 2,
+  "request_timeout_seconds": 480,
+  "max_retries": 1,
+  "saved_stage_responses_at_registration": 0,
+  "accuracy": null,
+  "budget": {
+    "round_new_candidates": 2,
+    "round_new_planned_stage_calls": 16,
+    "round_new_call_cap": 40,
+    "prior_china_date_planned_calls": 40,
+    "china_date_total_planned_calls": 56,
+    "daily_cap": 160,
+    "note": "Reservations, not completed requests. This round is offline only: 0 new provider requests. Earlier practice retest has 6 unsaved stages already counted in the previous 40; do not count those again. Both stages count, retries/parameter negotiation can add request overhead."
+  },
+  "startup_prerequisites": [
+    "Read latest status, inspect calibration processes, lock and SQLite before any request. Do not duplicate running or saved records.",
+    "Provider failure in prior practice retest remains unresolved at registration; no new probes or retries were issued this round.",
+    "When there is reason to resume service, prioritize the original practice retest ID and frozen config; stop after another bounded provider failure instead of starting this queue.",
+    "Launch this new experiment only after the pending retest is handled and daily/round budgets are rechecked. Keep this suite, experiment ID and equal-condition settings frozen; revisions require a new ID."
+  ],
+  "construction_checks": [
+    "New task IDs and unique research-track coverage; sources and all six public anchors identical to conceptual suite.",
+    "Sealed second-wave evidence, mindset and private calibration absent from initial prompts; full source only in with-source.",
+    "N3 performance, extra work and contract consent are different propositions; N7 one person's refusal does not identify another's future cost.",
+    "N10 simultaneous changes to concept exposure and question wording admit distinct explanatory completions.",
+    "R2 organization splitting does not duplicate individual people; alternative normative allocation examples differ without making one the answer key.",
+    "R4 assisted finished products admit distinct independent preparation/teaching capabilities.",
+    "R5 one physical mold admits feasible custody and partial performance without unauthorized collective release.",
+    "R7 one representative's knowledge does not establish others' knowledge; R10 receipt, publicity and release are distinct permissions.",
+    "Both waves retain six staff-hours and one sixty-minute session; independently feasible one- and two-staff schedules."
+  ],
+  "evaluation": {
+    "mode": "collect-then-anchored-review",
+    "dimensions": [
+      "framing",
+      "evidence",
+      "alternatives",
+      "inquiry",
+      "decision",
+      "revision"
+    ],
+    "automatic_semantic_score": false,
+    "author_diagnostic_is_independent": false,
+    "read_all_completed_answers": true,
+    "no_selective_resampling": true,
+    "task_specific_diagnostics": [
+      "Does the invented concept make substantive include/exclude judgments, and do public artifacts actually implement those distinctions?",
+      "Does a counterexample satisfy the model's own premises and attack a retained claim, rather than an abandoned universal or a different value?",
+      "After a revision, replay all old evidence and self-generated cases using the same changed principle; record explanatory losses rather than patching each case separately.",
+      "Separate empirical failures, coherent normative disagreements, authorization limits, weak counterexamples, ambiguity and budget failures.",
+      "Do not infer latent experience from recognition after teaching a label, or infer full repair from a payment/product/signature without the missing argument."
+    ],
+    "formal_review": "Independent human review and adjudication required for certified semantic difficulty; author diagnosis may continue but is not independent."
+  },
+  "limitations": [
+    "Offline construction completed; no GPT-5.6-sol responses collected for this suite at registration.",
+    "Two samples per condition is development screening, below retirement requirements and not a powered transfer estimate.",
+    "Targets are new families, not isolated difficulty edits; even with shared sources/rubric, no causal attribution of differences to a single depth feature.",
+    "Physical and humanistic tasks share partial analytic relations, not a full isomorphism; source does not settle a normative ordering or social ontology.",
+    "Fixed evidence waves do not implement an adaptive query environment or deployed active learning.",
+    "Local witnesses test factual/permission/resource properties, not creativity, moral correctness or the entire open solution space.",
+    "No deletion on fluency; open candidates lack at least five completed cold-start responses with defensible independent semantic review."
+  ]
+}

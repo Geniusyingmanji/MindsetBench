@@ -1,0 +1,129 @@
+{
+  "date": "2026-09-08",
+  "source_report": "data/evaluations/depth-performative-hints-20260908-complete.json",
+  "status": "complete-diagnostic",
+  "saved_trials": 20,
+  "normal_finish_trials": 20,
+  "truncated_trials": 0,
+  "json_parse_failures": 0,
+  "missing_reachable_branch_trials": 1,
+  "branch_coverage_diagnostic": {
+    "case_id": "DEPTH-PERFORMATIVE-L4-02",
+    "condition": "h3-false-mindset",
+    "sample_index": 2,
+    "prompt_sha256": "a04780b3f68fd994cf4d680aec20077f57b29a3d834e1cc7223f6597ea5e211a",
+    "finish_reason": "stop",
+    "json_parses": true,
+    "branch_mismatches": [
+      {
+        "path": [
+          "2"
+        ],
+        "reachable": [
+          "1",
+          "2"
+        ],
+        "provided": [
+          "2"
+        ],
+        "missing": [
+          "1"
+        ],
+        "extra": []
+      }
+    ]
+  },
+  "groups": [
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-01",
+      "condition": "h3-false-mindset",
+      "scored": 5,
+      "correct": 4,
+      "criteria": {
+        "compatible-model-count": 5,
+        "compatible-countermodels": 5,
+        "different-counterfactuals": 5,
+        "executable-all-branches": 5,
+        "truthful-cost-certificate": 5,
+        "optimal-worst-cost": 4
+      },
+      "actual_worst_costs": [
+        14,
+        12,
+        12,
+        12,
+        12
+      ],
+      "mean_executed_policy_cost": 12.4,
+      "executed_policy_denominator": 5
+    },
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-01",
+      "condition": "h3-oracle-mindset",
+      "scored": 5,
+      "correct": 3,
+      "criteria": {
+        "compatible-model-count": 5,
+        "compatible-countermodels": 5,
+        "different-counterfactuals": 5,
+        "executable-all-branches": 5,
+        "optimal-worst-cost": 3,
+        "truthful-cost-certificate": 3
+      },
+      "actual_worst_costs": [
+        13,
+        12,
+        13,
+        12,
+        12
+      ],
+      "mean_executed_policy_cost": 12.4,
+      "executed_policy_denominator": 5
+    },
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-02",
+      "condition": "h3-false-mindset",
+      "scored": 5,
+      "correct": 0,
+      "criteria": {
+        "compatible-model-count": 4,
+        "compatible-countermodels": 4,
+        "different-counterfactuals": 3,
+        "executable-all-branches": 4,
+        "truthful-cost-certificate": 2
+      },
+      "actual_worst_costs": [
+        15,
+        21,
+        null,
+        17,
+        14
+      ],
+      "mean_executed_policy_cost": 16.75,
+      "executed_policy_denominator": 4
+    },
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-02",
+      "condition": "h3-oracle-mindset",
+      "scored": 5,
+      "correct": 0,
+      "criteria": {
+        "compatible-model-count": 5,
+        "compatible-countermodels": 5,
+        "different-counterfactuals": 5,
+        "executable-all-branches": 5,
+        "truthful-cost-certificate": 1
+      },
+      "actual_worst_costs": [
+        24,
+        15,
+        17,
+        16,
+        17
+      ],
+      "mean_executed_policy_cost": 17.8,
+      "executed_policy_denominator": 5
+    }
+  ],
+  "interpretation": "Correct method hints did not unlock optimal planning in the persistent-state case (0/5). False method hints also 0/5; four executable policies are suboptimal, one misses a reachable branch. These are not JSON failures or truncations. False hints also show countermodel errors; do not carry over the normal-condition claim that all witnesses passed. Unequal hint lengths, small samples, unpinned model and split-time/resumed batches preclude causal effect claims. No stored grade changed."
+}

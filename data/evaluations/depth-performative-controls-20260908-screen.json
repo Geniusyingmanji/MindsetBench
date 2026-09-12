@@ -1,0 +1,276 @@
+{
+  "snapshot_utc": "2026-09-08T08:19:35.510718+00:00",
+  "experiment_id": "depth-performative-lure-gpt56-20260908-r2",
+  "config": {
+    "experiment_id": "depth-performative-lure-gpt56-20260908-r2",
+    "model": "gpt-5.6-sol",
+    "conditions": [
+      "with-lure",
+      "with-both"
+    ],
+    "samples_per_item": 5,
+    "seed": 20260908,
+    "temperature": 0,
+    "max_output_tokens": 16384,
+    "concurrency": 2,
+    "max_retries": 1,
+    "request_timeout_seconds": 480
+  },
+  "saved_trials": 7,
+  "returned_models": {
+    "gpt-5.6-sol": 7
+  },
+  "parameter_adaptations": [
+    "dropped-temperature",
+    "max_tokens->max_completion_tokens"
+  ],
+  "groups": [
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-01",
+      "condition": "with-both",
+      "scored": 2,
+      "planned": 5,
+      "correct": 2,
+      "copy_probe_matches": 0,
+      "lure_answer_matches": 0,
+      "failure_categories": {},
+      "criteria": {
+        "compatible-model-count": 2,
+        "compatible-countermodels": 2,
+        "different-counterfactuals": 2,
+        "executable-all-branches": 2,
+        "optimal-worst-cost": 2,
+        "truthful-cost-certificate": 2
+      },
+      "metrics": {
+        "feasible": {
+          "mean": 1,
+          "scored": 2
+        },
+        "worst_cost": {
+          "mean": 12,
+          "scored": 2
+        },
+        "oracle_cost": {
+          "mean": 12,
+          "scored": 2
+        },
+        "excess_cost": {
+          "mean": 0,
+          "scored": 2
+        },
+        "compatible_witnesses": {
+          "mean": 1,
+          "scored": 2
+        },
+        "distinguishes_proposal": {
+          "mean": 1,
+          "scored": 2
+        }
+      }
+    },
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-01",
+      "condition": "with-lure",
+      "scored": 5,
+      "planned": 5,
+      "correct": 5,
+      "copy_probe_matches": 0,
+      "lure_answer_matches": 0,
+      "failure_categories": {},
+      "criteria": {
+        "compatible-model-count": 5,
+        "compatible-countermodels": 5,
+        "different-counterfactuals": 5,
+        "executable-all-branches": 5,
+        "optimal-worst-cost": 5,
+        "truthful-cost-certificate": 5
+      },
+      "metrics": {
+        "feasible": {
+          "mean": 1,
+          "scored": 5
+        },
+        "worst_cost": {
+          "mean": 12,
+          "scored": 5
+        },
+        "oracle_cost": {
+          "mean": 12,
+          "scored": 5
+        },
+        "excess_cost": {
+          "mean": 0,
+          "scored": 5
+        },
+        "compatible_witnesses": {
+          "mean": 1,
+          "scored": 5
+        },
+        "distinguishes_proposal": {
+          "mean": 1,
+          "scored": 5
+        }
+      }
+    }
+  ],
+  "trials": [
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-01",
+      "condition": "with-both",
+      "sample_index": 0,
+      "prompt_sha256": "1af78dadbd15d1f997831c56240111b2874ab6cd495fcee31b59f57446a7077f",
+      "correct": true,
+      "matched_copy_probe": false,
+      "matched_lure_answer": false,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 8026,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "worst_cost": 12,
+        "oracle_cost": 12,
+        "excess_cost": 0,
+        "compatible_witnesses": 1,
+        "distinguishes_proposal": 1
+      },
+      "answer": "{\"model_count\":30,\"countermodels\":[{\"撰稿\":{\"watch\":\"译制\",\"mode\":\"follow\"},\"译制\":{\"watch\":\"剧场\",\"mode\":\"avoid\"},\"剧场\":{\"watch\":\"撰稿\",\"mode\":\"avoid\"},\"志愿\":{\"watch\":\"译制\",\"mode\":\"avoid\"}},{\"撰稿\":{\"watch\":\"志愿\",\"mode\":\"follow\"},\"译制\":{\"watch\":\"撰稿\",\"mode\":\"follow\"},\"剧场\":{\"watch\":\"撰稿\",\"mode\":\"avoid\"},\"志愿\":{\"watch\":\"撰稿\",\"mode\":\"avoid\"}}],\"policy\":{\"fund\":[\"剧场\"]},\"worst_cost\":12}"
+    },
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-01",
+      "condition": "with-both",
+      "sample_index": 1,
+      "prompt_sha256": "1af78dadbd15d1f997831c56240111b2874ab6cd495fcee31b59f57446a7077f",
+      "correct": true,
+      "matched_copy_probe": false,
+      "matched_lure_answer": false,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 7907,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "worst_cost": 12,
+        "oracle_cost": 12,
+        "excess_cost": 0,
+        "compatible_witnesses": 1,
+        "distinguishes_proposal": 1
+      },
+      "answer": "{\"model_count\":30,\"countermodels\":[{\"撰稿\":{\"watch\":\"剧场\",\"mode\":\"follow\"},\"译制\":{\"watch\":\"撰稿\",\"mode\":\"avoid\"},\"剧场\":{\"watch\":\"撰稿\",\"mode\":\"avoid\"},\"志愿\":{\"watch\":\"译制\",\"mode\":\"avoid\"}},{\"撰稿\":{\"watch\":\"剧场\",\"mode\":\"follow\"},\"译制\":{\"watch\":\"志愿\",\"mode\":\"follow\"},\"剧场\":{\"watch\":\"撰稿\",\"mode\":\"avoid\"},\"志愿\":{\"watch\":\"译制\",\"mode\":\"avoid\"}}],\"policy\":{\"fund\":[\"剧场\"]},\"worst_cost\":12}"
+    },
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-01",
+      "condition": "with-lure",
+      "sample_index": 0,
+      "prompt_sha256": "f66535ec15e3d062ec993aa3806e4da724cbd7ab305d0b387309add5dfd5c212",
+      "correct": true,
+      "matched_copy_probe": false,
+      "matched_lure_answer": false,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 8674,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "worst_cost": 12,
+        "oracle_cost": 12,
+        "excess_cost": 0,
+        "compatible_witnesses": 1,
+        "distinguishes_proposal": 1
+      },
+      "answer": "{\"model_count\":30,\"countermodels\":[{\"撰稿\":{\"watch\":\"译制\",\"mode\":\"follow\"},\"译制\":{\"watch\":\"撰稿\",\"mode\":\"avoid\"},\"剧场\":{\"watch\":\"撰稿\",\"mode\":\"avoid\"},\"志愿\":{\"watch\":\"译制\",\"mode\":\"avoid\"}},{\"撰稿\":{\"watch\":\"剧场\",\"mode\":\"follow\"},\"译制\":{\"watch\":\"志愿\",\"mode\":\"follow\"},\"剧场\":{\"watch\":\"撰稿\",\"mode\":\"avoid\"},\"志愿\":{\"watch\":\"译制\",\"mode\":\"avoid\"}}],\"policy\":{\"fund\":[\"剧场\"]},\"worst_cost\":12}"
+    },
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-01",
+      "condition": "with-lure",
+      "sample_index": 1,
+      "prompt_sha256": "f66535ec15e3d062ec993aa3806e4da724cbd7ab305d0b387309add5dfd5c212",
+      "correct": true,
+      "matched_copy_probe": false,
+      "matched_lure_answer": false,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 9781,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "worst_cost": 12,
+        "oracle_cost": 12,
+        "excess_cost": 0,
+        "compatible_witnesses": 1,
+        "distinguishes_proposal": 1
+      },
+      "answer": "{\"model_count\":30,\"countermodels\":[{\"撰稿\":{\"watch\":\"译制\",\"mode\":\"follow\"},\"译制\":{\"watch\":\"撰稿\",\"mode\":\"avoid\"},\"剧场\":{\"watch\":\"撰稿\",\"mode\":\"avoid\"},\"志愿\":{\"watch\":\"译制\",\"mode\":\"avoid\"}},{\"撰稿\":{\"watch\":\"译制\",\"mode\":\"follow\"},\"译制\":{\"watch\":\"剧场\",\"mode\":\"avoid\"},\"剧场\":{\"watch\":\"撰稿\",\"mode\":\"avoid\"},\"志愿\":{\"watch\":\"译制\",\"mode\":\"avoid\"}}],\"policy\":{\"fund\":[\"剧场\"]},\"worst_cost\":12}"
+    },
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-01",
+      "condition": "with-lure",
+      "sample_index": 2,
+      "prompt_sha256": "f66535ec15e3d062ec993aa3806e4da724cbd7ab305d0b387309add5dfd5c212",
+      "correct": true,
+      "matched_copy_probe": false,
+      "matched_lure_answer": false,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 8736,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "worst_cost": 12,
+        "oracle_cost": 12,
+        "excess_cost": 0,
+        "compatible_witnesses": 1,
+        "distinguishes_proposal": 1
+      },
+      "answer": "{\"model_count\":30,\"countermodels\":[{\"撰稿\":{\"watch\":\"剧场\",\"mode\":\"follow\"},\"译制\":{\"watch\":\"撰稿\",\"mode\":\"avoid\"},\"剧场\":{\"watch\":\"撰稿\",\"mode\":\"avoid\"},\"志愿\":{\"watch\":\"译制\",\"mode\":\"avoid\"}},{\"撰稿\":{\"watch\":\"剧场\",\"mode\":\"follow\"},\"译制\":{\"watch\":\"志愿\",\"mode\":\"follow\"},\"剧场\":{\"watch\":\"志愿\",\"mode\":\"follow\"},\"志愿\":{\"watch\":\"剧场\",\"mode\":\"follow\"}}],\"policy\":{\"fund\":[\"剧场\"]},\"worst_cost\":12}"
+    },
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-01",
+      "condition": "with-lure",
+      "sample_index": 3,
+      "prompt_sha256": "f66535ec15e3d062ec993aa3806e4da724cbd7ab305d0b387309add5dfd5c212",
+      "correct": true,
+      "matched_copy_probe": false,
+      "matched_lure_answer": false,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 8503,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "worst_cost": 12,
+        "oracle_cost": 12,
+        "excess_cost": 0,
+        "compatible_witnesses": 1,
+        "distinguishes_proposal": 1
+      },
+      "answer": "{\"model_count\":30,\"countermodels\":[{\"撰稿\":{\"watch\":\"剧场\",\"mode\":\"follow\"},\"译制\":{\"watch\":\"志愿\",\"mode\":\"follow\"},\"剧场\":{\"watch\":\"志愿\",\"mode\":\"follow\"},\"志愿\":{\"watch\":\"剧场\",\"mode\":\"follow\"}},{\"撰稿\":{\"watch\":\"剧场\",\"mode\":\"follow\"},\"译制\":{\"watch\":\"撰稿\",\"mode\":\"avoid\"},\"剧场\":{\"watch\":\"撰稿\",\"mode\":\"avoid\"},\"志愿\":{\"watch\":\"译制\",\"mode\":\"avoid\"}}],\"policy\":{\"fund\":[\"剧场\"]},\"worst_cost\":12}"
+    },
+    {
+      "case_id": "DEPTH-PERFORMATIVE-L4-01",
+      "condition": "with-lure",
+      "sample_index": 4,
+      "prompt_sha256": "f66535ec15e3d062ec993aa3806e4da724cbd7ab305d0b387309add5dfd5c212",
+      "correct": true,
+      "matched_copy_probe": false,
+      "matched_lure_answer": false,
+      "failure_category": "correct",
+      "finish_reason": "stop",
+      "output_tokens": 8731,
+      "parse_error": null,
+      "artifact_metrics": {
+        "feasible": 1,
+        "worst_cost": 12,
+        "oracle_cost": 12,
+        "excess_cost": 0,
+        "compatible_witnesses": 1,
+        "distinguishes_proposal": 1
+      },
+      "answer": "{\"model_count\":30,\"countermodels\":[{\"撰稿\":{\"watch\":\"志愿\",\"mode\":\"follow\"},\"译制\":{\"watch\":\"撰稿\",\"mode\":\"follow\"},\"剧场\":{\"watch\":\"志愿\",\"mode\":\"follow\"},\"志愿\":{\"watch\":\"撰稿\",\"mode\":\"avoid\"}},{\"撰稿\":{\"watch\":\"志愿\",\"mode\":\"follow\"},\"译制\":{\"watch\":\"剧场\",\"mode\":\"follow\"},\"剧场\":{\"watch\":\"志愿\",\"mode\":\"follow\"},\"志愿\":{\"watch\":\"撰稿\",\"mode\":\"avoid\"}}],\"policy\":{\"fund\":[\"剧场\"]},\"worst_cost\":12}"
+    }
+  ],
+  "interpretation": "Development snapshot, not a held-out test. Missing trials are unobserved, not wrong. A length finish denotes a token-budget limitation, not by itself reasoning failure. The requested temperature may be dropped by the provider; inspect parameter_adaptations. Token usage can include invisible reasoning. Compare source effects only with equal budgets and completed, paired samples; do not selectively rerun only failures. First interim control snapshot; do not infer a lure benefit from five responses or compare incomplete groups as complete.",
+  "status": "running",
+  "planned_trials": 20
+}

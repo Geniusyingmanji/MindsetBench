@@ -1,0 +1,5 @@
+{
+  "name": "depth-archive2",
+  "description": "Uncalibrated archival abduction, countermodels and state-changing inquiry candidates.",
+  "datasets": ["../v1/depth-archive.yaml"]
+}

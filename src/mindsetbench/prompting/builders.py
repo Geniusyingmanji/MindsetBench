@@ -5,7 +5,7 @@ import hashlib
 from mindsetbench.models.case import CasePromptView
 from mindsetbench.models.prompt import Condition, PromptArtifact, PromptContext
 
-TEMPLATE_VERSION = "core-v3"
+TEMPLATE_VERSION = "core-v4"
 SYSTEM = "你是一个严谨的问题求解器。只依据用户提供的材料作答。"
 TAIL = (
     "\n\n请给出必要的推理过程，并在最后一行严格输出：ANSWER: <答案>。"
@@ -30,6 +30,11 @@ def build_prompt(
 ) -> PromptArtifact:
     context = context or PromptContext()
     user = _build_user(case, condition, context)
+    if case.response_mode == "json-artifact":
+        user = user.removesuffix(TAIL) + (
+            "\n\n请先解释建模假设、关键推导与局限。最后一行输出 ANSWER: 后接完整 JSON 对象，"
+            "遵循上面的字段契约；不要使用分号分段或 Markdown 代码围栏。"
+        )
     digest = hashlib.sha256(f"{SYSTEM}\n{user}\n{TEMPLATE_VERSION}".encode()).hexdigest()
     metadata: dict[str, str | int | None] = {"reference_case_id": context.reference_case_id}
     if condition == Condition.WITH_BOTH:

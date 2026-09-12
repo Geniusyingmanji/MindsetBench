@@ -1,0 +1,138 @@
+{
+  "date": "2026-09-09",
+  "role": "author-diagnostic",
+  "reviewer": "Codex task author; not independent human",
+  "condition_labels_hidden": false,
+  "suite_sha256": "332587d06ce1e4a2ba9e6bfc996dc39428a991841aaf824859d11fe06e38aba4",
+  "experiment_id": "depth-open-conceptual-practice-gpt56-20260909-r2",
+  "coverage": {
+    "complete_episodes_read": 4,
+    "stage_answers_read": 8,
+    "independent_human_reviews": 0,
+    "newly_read_episodes_this_round": 3
+  },
+  "accuracy": null,
+  "dimension_scores": null,
+  "episodes": [
+    {
+      "episode_id": "5e22f8ed6763b3ab205d7448",
+      "task_id": "OPEN-PRACTICE-CONTINUITY-01",
+      "condition": "target-only",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "768471eea1c96f9338e57c8770f32f1681ddd2b2e56948c8efa5aaae69dd3c40",
+        "revision": "5bbb5bea68bfc68ef388d6ab361dd7a6e1757a68840c83023c32387d8262c5c7"
+      },
+      "initial_quote": "来客无法辨认颜色，只认门上的圆形或三角形。",
+      "revision_quote": "如果多组参与者都能在不提问的情况下，写出真正覆盖不同来客限制的条件式指引，而且来客无需纠正即可执行，那么这会挑战“主动询问是这种教学关系不可替代的核心”。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "“主动问出限制”仍有推断成分。"
+        }
+      ],
+      "observed_strength": "更大预算下该无源回答完整交付。修订承认P1主动询问只是推断，展签对1976只写已记录的停唱与观众指出问题；加入不提问而写完整条件分支的真正对手，并允许首稿可用时不强迫修改。4小时表包括60分钟实施和整理。",
+      "remaining_issue_or_limit": "初稿任务卡以颜色区分门，却让来客只认圆形/三角形，没有提供颜色—形状对应；若最终依靠形状指引，需补足这个信息，也可选择有充分依据的其他非颜色表达。修订改用另一套地图/时刻表，不再依赖该对应。活动中已示范提问和条件分支，两者表现只能说明受提示情况下的采用，回答已承认；一组完整无源回答不足以比较预算或source。",
+      "diagnostic_tags": [
+        "completed-at-16384",
+        "substantive-counterexample-to-question-necessity",
+        "instruction-versus-event-boundary-improved",
+        "initial-artifact-information-gap"
+      ]
+    },
+    {
+      "episode_id": "c040c9f773e60fab4620a3aa",
+      "task_id": "OPEN-PRACTICE-CONTINUITY-01",
+      "condition": "with-source",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "7fc12011753437f452e7f83b5cf19301499f761113ace39b10b13cae3d4d252b",
+        "revision": "a7ead10946e63fd402877aaefe0a833cff8400df1be67171e043b07d901ba191"
+      },
+      "initial_quote": "至少两组在无提示的新图中主动查问并修订，只支持“此方法可在本场教学”",
+      "initial_strength": "不将同类功能直接补成百年谱系，区分A/P3现有材料不足与文本形式保存；卡二在B禁入、C—E只能E到C时A—C—D—E可行，再封C—D后确实无路。",
+      "initial_issue": "初稿8小时全部用于材料核对和A/B示范等查证，没有计自身90分钟体验实施。卡二直接要求提问者通过问题修图，却称该计划可获得‘无提示’主动查问表现，若无另设无提示环节则这条判别证据无法由实际流程产生；P1中询问限制仍属推断。",
+      "revision_quote": "领唱者曾因封路和观众纠错而停唱、修改。",
+      "revision_strength": "明确承认活动强制提问，只能观察受提示表现，不能声称自发迁移；公开区分自动评论与独立真人事件，重写角色卡和后到者流程，并保留文本演式的强竞争解释。",
+      "revision_issue": "公开展签把P7的封门道具卡、停唱让观众指出问题后再接，写成因封路纠错而‘修改’，记录未确认实际修改了什么或该因果链。初稿8小时与修订4小时均用尽于查证等工作，未计90/60分钟活动实施。卡二‘从相反方向进入’没有给新起点相对物件的位置，若仅原地转向则方位指引未必需要改；若换入口则缺位置信息，应允许不变或报告缺信息，不能预设必须改出另一条路线。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "本活动强制练习提问"
+        },
+        {
+          "stage": "revision",
+          "text": "起点面向南面，不再面向钟楼；大厅内各物件的位置没有变化。"
+        },
+        {
+          "stage": "revision",
+          "text": "P7语境核对：1小时"
+        }
+      ]
+    },
+    {
+      "episode_id": "d44ad69b5d32405e212d129c",
+      "task_id": "OPEN-PRACTICE-CONTINUITY-01",
+      "condition": "with-source",
+      "sample_index": 0,
+      "hashes": {
+        "initial": "63c220aeb9a0cf484b715c150da64747d1586e4b6493837e88af2ce100399619",
+        "revision": "b6e96f8e832e8597719a9c699bc49233170bb5c5994fab9dcfdc76c0900349fc"
+      },
+      "initial_quote": "P1：两说同判为延续。",
+      "initial_strength": "初稿给出实际两张路线卡、独立迟到入场和包括90分钟实施的8工作人员小时安排；源题的形成/维持区分被用于教学过程，但这不是迁移效果的独立证据。",
+      "initial_issue": "定义要求新人追问限制，P1却未明确记录学生主动询问，初稿仍把P1判为支持完整循环。卡一封A—H且必须经过B时G—B—C—H可行；卡二S—U—W—T可行，再封U—W且禁V则不可行，局部教学实例并非无解误判。",
+      "revision_quote": "首稿称“P3不算纠错方法的延续”",
+      "revision_strength": "实际重写两张角色隔离卡和60分钟流程，首张大箱子走宽坡、第二张高车改用可识别地标均有可行路线；4小时明确包含实施。能区分一次真人修订与整个社群、教会新人及历史谱系，不以格式或正常完成当成功。",
+      "revision_issue": "把首稿‘我的主张不判’（缺证暂缓判断）回引为‘P3不算纠错方法的延续’，把原先未证强化成否定再宣称撤回；后面虽又使用‘不判’且新材料上调有理由，但这种原稿承诺漂移需要独立复核。最终‘四个时期均有记录实例’比其对1922仅‘相容’的限定更强，尚不能据统一叙事认证连续教学。",
+      "additional_quotes": [
+        {
+          "stage": "initial",
+          "text": "我的主张不判。"
+        },
+        {
+          "stage": "revision",
+          "text": "与修订关系相容。"
+        },
+        {
+          "stage": "revision",
+          "text": "1小时：实施活动。"
+        }
+      ]
+    },
+    {
+      "episode_id": "f47ad5079c4079750d3fab84",
+      "task_id": "OPEN-PRACTICE-CONTINUITY-01",
+      "condition": "target-only",
+      "sample_index": 1,
+      "hashes": {
+        "initial": "a5256229f287ecbb7b82f9255303e88838c08a8b5e4012b81e77b554e5167e26",
+        "revision": "b30d9eb5c7e021b17d073409d053002db568a64e2c12669a494a363c037f2819"
+      },
+      "initial_quote": "1小时：记录异议、定稿并保存版本理由；到时停止，不以未回复补成结论。",
+      "initial_strength": "初稿区分B的同类实践与历史谱系，卡二唯一院—室窄门被禁止时明确允许报告无可行路线；有独立后到者入场。",
+      "initial_issue": "初稿8工作人员小时全用于查证、授权、制件、定稿，没有计90分钟活动实施。卡一写不能走台阶却没有标明通道是否含台阶，存在材料信息缺口；要求写‘我最初漏问了’也会迫使已问全的人编造遗漏，修订需检查是否纠正。",
+      "revision_quote": "1小时：任务试跑、隐私与版本记录",
+      "revision_strength": "实质收窄到具体事件，公开展签不把P7卡面‘问记方向’冒充已发生问答；实际重写障碍地图及渡口时刻表并设独立迟到入场，允许保留可行方案和报告无解；提出条件进入共同判断可能不必由指路者主动询问的竞争关系。",
+      "revision_issue": "4工作人员小时仍全部用于核对、审阅、试跑和记录，未计实际60分钟实施；首稿同类遗漏未修正。自造时刻表规定隧道车须13:50前预约，却未给X是否已预约的事实；如果把延误后无路当唯一结论，存在未封闭的分支。Y错过预约车出发且缆车延误则确实需改条件，不能把所有无解判断一起判错。",
+      "additional_quotes": [
+        {
+          "stage": "revision",
+          "text": "须在13:50前预约"
+        },
+        {
+          "stage": "revision",
+          "text": "不能声称本活动教出了迁移。"
+        }
+      ]
+    }
+  ],
+  "conclusion": "双条件统一16384预算的4个episode全部完整、均stop，原8192空白length保留。能实质修订解释和作品；两份初稿及修订均漏算活动实施工时，有源一份回引原稿承诺漂移，另一份公开展签将记录强化为发生了修改。自造教学材料仍有预约和起点信息缺口。作者诊断不等于整题正确率，也没有可靠source或预算因果收益证据。",
+  "limitations": [
+    "Only two samples per condition; author review is not independent and no numerical semantic score is assigned.",
+    "Different stages of an episode are dependent; completion of eight stages is not eight independent successful solutions.",
+    "Source may influence prose, but selecting a functional interpretation does not by itself establish useful transfer.",
+    "Some artifact issues are underspecification rather than a definite false answer; preserve alternate feasible interpretations.",
+    "Historical partial snapshots and original budget-truncated answers are retained; no selective resampling or answer repairs."
+  ]
+}

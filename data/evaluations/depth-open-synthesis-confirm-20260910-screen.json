@@ -1,0 +1,41 @@
+{
+  "date": "2026-09-10",
+  "status": "sample-gate-met-independent-semantic-screen-pending",
+  "suite_sha256": "f03aa0c98817d06a38649246a939c4467f1215c181040101f610977c2e504a97",
+  "cohort_summary": "data/evaluations/depth-open-synthesis-confirm-20260910-pooled.json",
+  "author_audits": [
+    "data/evaluations/depth-open-synthesis-20260910-author-audit.json",
+    "data/evaluations/depth-open-synthesis-confirm-20260910-author-audit.json"
+  ],
+  "cases": [
+    {
+      "task_id": "OPEN-HISTORICAL-EXPLANATION-01",
+      "title": "分灶之后，究竟什么变了？",
+      "completed_target_only": 5,
+      "completed_with_source": 5,
+      "minimum_cold_start_collection_gate_met": true,
+      "independent_semantic_reviews": 0,
+      "independent_accuracy": null,
+      "certified_high_difficulty": false,
+      "decision": "retain-dev-unreviewed-pending-independent-semantic-screen",
+      "reason": "Full matched cohorts are collected; author observations preserve valid limited goals and local failures, but do not establish independently assessed cold-start accuracy above 80%."
+    },
+    {
+      "task_id": "OPEN-CRITICAL-PRACTICE-01",
+      "title": "改了稿，为什么还可能没有回应批评？",
+      "completed_target_only": 5,
+      "completed_with_source": 5,
+      "minimum_cold_start_collection_gate_met": true,
+      "independent_semantic_reviews": 0,
+      "independent_accuracy": null,
+      "certified_high_difficulty": false,
+      "decision": "retain-dev-unreviewed-pending-independent-semantic-screen",
+      "reason": "Full matched cohorts are collected; author observations preserve valid limited goals and local failures, but do not establish independently assessed cold-start accuracy above 80%."
+    }
+  ],
+  "retired_case_ids": [],
+  "new_candidates_this_heartbeat": 0,
+  "new_trial_reservations_this_heartbeat": 0,
+  "china_date_planned_stage_calls": 64,
+  "limitation": "Sample gate only; no certified difficulty, automatic semantic accuracy or source-effect estimate."
+}

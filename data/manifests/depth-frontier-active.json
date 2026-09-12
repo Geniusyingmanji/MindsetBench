@@ -1,0 +1,8 @@
+{
+  "name": "depth-frontier-active",
+  "description": "First depth batch excluding empirically saturated cases; full evaluation snapshot remains in depth-frontier6.json.",
+  "datasets": ["depth-frontier6.json"],
+  "case_ids": [
+    "DEPTH-CASCADE-L3-02"
+  ]
+}
