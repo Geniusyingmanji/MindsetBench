@@ -70,4 +70,5 @@ def _load_builtin_verifiers() -> None:
         hss_institutional_mechanism,
         hss_norm_precedent,
         smoke_cases,
+        transfer_cases,
     )
