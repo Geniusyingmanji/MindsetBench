@@ -9,6 +9,7 @@ from fractions import Fraction
 
 from mindsetbench.models.case import CaseGoldView
 from mindsetbench.models.run import GradeResult, PartGrade
+from mindsetbench.verification import transfer_worlds
 from mindsetbench.verification.allocation_worlds import allocation_assess
 from mindsetbench.verification.archive_worlds import CRITERIA as ARCHIVE_CRITERIA
 from mindsetbench.verification.archive_worlds import archive_assess
@@ -28,6 +29,7 @@ from mindsetbench.verification.performative_worlds import CRITERIA as PERFORMATI
 from mindsetbench.verification.performative_worlds import assess as performative_assess
 
 CRITERIA = {
+    "transfer-plan": transfer_worlds.CRITERIA,
     "performative-policy": PERFORMATIVE_CRITERIA,
     "archive-inquiry": ARCHIVE_CRITERIA,
     "cascade-plan": ("legal-purchase", "optimal-worst-case", "optimal-scenario-total"),
@@ -107,7 +109,11 @@ def _near(left, right):
     return abs(left - right) <= Fraction(1, 10**6)
 
 
-def assess_artifact(kind: str, variant: str, value: dict):
+def assess_artifact(kind: str, variant: str, value: dict, *, case_id: str | None = None):
+    if kind == "transfer-plan":
+        if case_id not in transfer_worlds.IDS:
+            raise ValueError("unknown transfer case")
+        return transfer_worlds.assess(case_id, value)
     if kind == "performative-policy":
         return performative_assess(value, variant)
     if kind == "archive-inquiry":
@@ -205,7 +211,7 @@ def grade_artifact(gold: CaseGoldView, extracted: str | None, error: str | None)
                     else:
                         lure_match = match
             try:
-                passed, metrics = assess_artifact(spec.kind, spec.variant, parsed)
+                passed, metrics = assess_artifact(spec.kind, spec.variant, parsed, case_id=gold.id)
             except (ValueError, TypeError, KeyError, ZeroDivisionError, RecursionError) as exc:
                 error = f"invalid-artifact-contract: {exc}"
     parts = [

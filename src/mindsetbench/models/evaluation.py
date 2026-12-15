@@ -15,6 +15,7 @@ class ArtifactEvaluation(BaseModel):
         "allocation-certificate",
         "archive-inquiry",
         "performative-policy",
+        "transfer-plan",
     ]
     variant: Literal["base", "frontier"]
     version: Literal["1"] = "1"
