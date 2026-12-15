@@ -116,3 +116,15 @@ Matrix凭据通过`MINDSETBENCH_API_KEY`提供，不写入仓库。以下是新�
 - [开放任务协议](docs/OPEN_DEPTH.md)／[独立评审指南](docs/OPEN_REVIEW_GUIDE.md)
 - [总体计划](PLAN.md)／[任务规范](docs/SPEC.md)／[远域协议](docs/FAR_TRANSFER_PROTOCOL.md)
 - [历史校准复盘](docs/far50-calibration-report.md)／[研究轨道索引](data/research-tracks.json)
+## 迁移能力开发集（2026-12-16）
+
+以下模块独立于下方研究快照，均未完成真实模型校准。不要将任务实例、题对和重复实验条件相加作为独立题数。
+
+| 入口 | 研究问题 | 规模 |
+|---|---|---|
+| [Lenses](data/lenses/README.md) | 能否自己找出有用的源题，选对后能否用于解题？ | 12类思维，48个图式，192道目标 |
+| [Recognition](data/recognition/README.md) | 能否直接辨认同构、建立映射、按结构分组？ | 489条自动评分输入，另有72条自由归纳 |
+| [Ultra](data/ultra/README.md) | 能否随关键前提或临时规则变化而调整？ | 8组配对题；独立规则实验24组，每组6条件 |
+| [CrossMind](data/crossmind100/README.md) | 同一种思路能否迁移至代码、视觉、交互和开放任务？ | 100个目标，20个设计图式 |
+
+## 研究快照（2026-09-12）

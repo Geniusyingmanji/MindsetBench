@@ -1,0 +1,55 @@
+{
+  "counts": {
+    "pair": 261,
+    "map": 72,
+    "schema": 72,
+    "retrieve": 72,
+    "cluster": 12
+  },
+  "pair_labels": {
+    "异类": 87,
+    "同构": 87,
+    "近类": 87
+  },
+  "lexical_top1_correct_nonempty": 2,
+  "nonempty": 54,
+  "lexical_top1_foil": 66,
+  "retrieval_sizes": {
+    "0": 18,
+    "3": 18,
+    "2": 18,
+    "1": 18
+  },
+  "position_hits": {
+    "B": 11,
+    "E": 10,
+    "J": 10,
+    "H": 11,
+    "A": 11,
+    "I": 11,
+    "F": 11,
+    "C": 11,
+    "D": 11,
+    "G": 11
+  },
+  "retrieval_queries": 72,
+  "unique_prompts": 489,
+  "mapping_permutations": 24,
+  "labels_by_surface": {
+    "same_surface": {
+      "同构": 12,
+      "异类": 12,
+      "近类": 12
+    },
+    "cross_surface": {
+      "异类": 72,
+      "同构": 72,
+      "近类": 72
+    },
+    "legacy": {
+      "近类": 3,
+      "同构": 3,
+      "异类": 3
+    }
+  }
+}
